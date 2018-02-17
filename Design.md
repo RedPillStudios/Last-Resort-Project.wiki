@@ -1,4 +1,7 @@
-* Narrative structure: Description of the background storyline for the game
+# Narrative structure: 
+The history of “LAST RESORT” take us to a faraway future in which the humanity has done incredible technological advances which has allowed to the human race to start the colonization of the space. After the construction of an important space station in the earth, the electronic system of this highly armed space station suffer a computer attack which exposes all the system to a virus which makes the defence system and the attack system go crazy and try to destroy the earth, also the occupants of this macro station are on the virus side and they attempt to invade the earth. The last hope of the humanity resides in two combat spaceships that will try to destroy the powerful and well-defended central computer. Our heroes (Both players controlling the two spaceships), will have to fight with the army of invaders that try to destroy them to save the central computer station.
+
+
 * Analysis of each level: difficulty, items/powerups, enemies/bosses. Collision layout.
 * Gameplay: Describe the mechanics of how the player actually plays the game. What rules
 does the game implement? What objects need to be defined, what events need to be raised,
