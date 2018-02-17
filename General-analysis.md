@@ -11,7 +11,7 @@ The genre's origins can be traced back to Spacewar!, developed in 1962. Later in
 Other similar games to Last resort are R-Type, Katakis,**(...)**.
 
 * R-Type was produced by [Irem](http://gaming.wikia.com/wiki/Irem) in 1987. The player controls a space fighter named the R-9 to defend humanity against a mysterious powerful alien life-form known as the "Bydo".
- The player controls a small spacecraft and must navigate terrain and fight enemies using the various ship weapons.The player's spacecraft has, by default, a weak but rapid-firing main gun; and a more powerful gun called a wave cannon also you can obtain an auxiliary device called a Force.That can be attached to the front or back of the player's spacecraft, or detached to fly freely. When you change between the different positions of the _Force_ the use of this one change as well, between use it as a gun or a shield.
+ The player controls a small spacecraft and must navigate terrain and fight enemies using the various ship weapons.The player's spacecraft has, by default, a weak but rapid-firing main gun; and a more powerful gun called a wave cannon also you can obtain an auxiliary device called a Force. This resembles a glowing orange ball. That can be attached to the front or back of the player's spacecraft, or detached to fly freely. When you change between the different positions of the _Force_ the use of this one change as well, between use it as a gun or a shield.
 
    
 ![](https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/b5/27/e9/b527e99e-66e5-0fb9-a704-734cbd82919c/pr_source.jpg/643x0w.jpg)
@@ -30,21 +30,6 @@ Katakis has a very similar theme as the game R-Type, with multiple levels, power
 
 
 ` * Technical profile: hardware used (spu, memory), original resolution, fps, etc.`
-#Technical Profile 
-## CPU: Central processor: Motorola 68000 [more info]( https://es.wikipedia.org/wiki/Motorola_68000)
-## Operative system: 
-###MVS system developed by :[IBM]( https://en.wikipedia.org/wiki/IBM) and was used in:
--PRO-B0, PRO-C0, LSPC-A0 (used in first models)
--NEO-MGA-T, NEO-GRC (In upgrades of first models)
--NEO-B1, LSPC2-A2 (in upgrades of early models)
-###Neo-Geo CD system:
-- NEO-GRC, NEO-OFC
-- NEO-GRZ (used in the CDZ model and in some upgrades of the arcade system MVS) 
-##Memory
-##Ram:
-##Original resolution
-##fFps
-##Colors:
 
 ` * History of the game: Original creators, date of release, hardware, history of versions, etc.`
 
