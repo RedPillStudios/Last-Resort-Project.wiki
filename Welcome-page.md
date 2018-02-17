@@ -1,7 +1,9 @@
 # RedPill Studios: Last resort
 
-**logo here**
 
+![](https://image.spreadshirtmedia.com/image-server/v1/mp/designs/1001877406,width=178,height=178/red-pill-caps.png)
+
+**provisional until we create our own logo**
 
 RedPill Studios logo
 
@@ -16,13 +18,45 @@ The object of the game is to fight through five stages and destroy the end stage
 ![](http://www.texturemonkey.com/HCG/blog/LastResort_%2814%29.png)
 ![](http://www.texturemonkey.com/HCG/blog/LastResort_%2815%29.jpeg)
 
-Who is involved in this project? Link here:[<--->](https://github.com/AdrianFR99/RedPill-Project1/wiki/Who-are-we%3F) 
+##  Team members
+Jaume Avinyó
 
-* The students involved (names and github accounts) and their responsibilities.
-* And the index of sections (right bar does not count).
-* Team photo.
+*  Code
+*  [Jaumeavinyo](https://github.com/Jaumeavinyo)
+
+Adrián Font
+
+* Q&A 
+* [AdrianFR99](https://github.com/AdrianFR99) 
+
+ Roger Leon
+
+* Art/Design
+* [rleonborras](https://github.com/rleonborras)
+
+ Lucho Suaya
+
+*  Managment
+* [lucho1](https://github.com/lucho1)
 
 
-(biography: https://en.wikipedia.org/wiki/Last_Resort_(video_game)#Cultural_reference 
+## Index
+1.[General analysis](https://github.com/AdrianFR99/RedPill-Project1/wiki/General-analysis) 
 
-https://www.gamasutra.com/blogs/RonAlpert/20100113/86380/Retro_Game_of_the_Day_Last_Resort.php)
+2.[Design](https://github.com/AdrianFR99/RedPill-Project1/wiki/Design)
+
+3.[UI](https://github.com/AdrianFR99/RedPill-Project1/wiki/UI)
+
+4.[Audio](https://github.com/AdrianFR99/RedPill-Project1/wiki/Audio)  
+
+5.[Art](https://github.com/AdrianFR99/RedPill-Project1/wiki/Art) 
+
+## Team photo
+
+![](https://www.agilizing.us/wp-content/uploads/2016/12/SHTT-Lead-image-suits.jpg)
+
+### biography(first page):
+
+`https://en.wikipedia.org/wiki/Last_Resort_(video_game)#Cultural_reference `
+
+`https://www.gamasutra.com/blogs/RonAlpert/20100113/86380/Retro_Game_of_the_Day_Last_Resort.php`
