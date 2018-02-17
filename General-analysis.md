@@ -15,7 +15,7 @@ Other similar games to Last resort are R-Type,**(...)**.
 
 `* Genre, similar games, market positioning.`
 
-DFGDFGDFGDFGDFGFGDFGDFGDFGDFGFGDFGDFGDFGDFG
+
 
 
 ` * Technical profile: hardware used (spu, memory), original resolution, fps, etc.`
