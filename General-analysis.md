@@ -30,6 +30,22 @@ Katakis has a very similar theme as the game R-Type, with multiple levels, power
 
 
 ` * Technical profile: hardware used (spu, memory), original resolution, fps, etc.`
+#Technical Profile 
+## CPU: Central processor: Motorola 68000 [more info]( https://es.wikipedia.org/wiki/Motorola_68000)
+## Operative system: 
+###MVS system developed by :[IBM]( https://en.wikipedia.org/wiki/IBM) and was used in:
+-PRO-B0, PRO-C0, LSPC-A0 (used in first models)
+-NEO-MGA-T, NEO-GRC (In upgrades of first models)
+-NEO-B1, LSPC2-A2 (in upgrades of early models)
+###Neo-Geo CD system:
+- NEO-GRC, NEO-OFC
+- NEO-GRZ (used in the CDZ model and in some upgrades of the arcade system MVS) 
+##Memory
+##Ram:
+##Original resolution
+##fFps
+##Colors:
+
 ` * History of the game: Original creators, date of release, hardware, history of versions, etc.`
 
 biography:
