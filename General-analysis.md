@@ -6,11 +6,15 @@ Is a subgenre of the shooter genre of video games, where the character moves for
 
 The genre's origins can be traced back to Spacewar!, developed in 1962. Later in the 1970s, games such as [Space Invaders](https://en.wikipedia.org/wiki/Space_Invaders) and [Asteroids](https://en.wikipedia.org/wiki/Asteroids_(video_game)) popularized the genre. 
 
-## Similar games
+# Similar games
 
 Other similar games to Last resort are R-Type,**(...)**.
 
 * R-Type was produced by [Irem](http://gaming.wikia.com/wiki/Irem) in 1987. The player controls a space fighter named the R-9 to defend humanity against a mysterious powerful alien life-form known as the "Bydo".
+
+* The player controls a small spacecraft and must navigate terrain and fight enemies using the various ship weapons.The player's spacecraft has, by default, a weak but rapid-firing main gun; and a more powerful gun called a wave cannon also the player can obtain an auxiliary device called a Force. This resembles a glowing orange ball. That can be attached to the front or back of the player's spacecraft, or detached to fly freely. When attached, the Force provides one of three different powerful weapons and When detached, these weapons cannot be used, but the Force will instead resort to a secondary set of guns, which can be fired by the player even if the Force is at a distance from the spacecraft. The Force has a secondary use as a shield; it is completely indestructible and can block most things fired at it, as well as damage or destroy enemies on contact.
+
+
 
 
 `* Genre, similar games, market positioning.`
