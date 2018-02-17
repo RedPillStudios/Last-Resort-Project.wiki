@@ -10,7 +10,7 @@ RedPill Studios logo
 ## Game Title
 ![](https://upload.wikimedia.org/wikipedia/en/1/14/Last_Resort_Neo_Geo_cover.jpg)
 
-Who is involved in this project? Link here:[-->](https://github.com/AdrianFR99/RedPill-Project1/wiki/Who-we-are%3F) 
+Who is involved in this project? Link here:[<--->](https://github.com/AdrianFR99/RedPill-Project1/wiki/Who-we-are%3F) 
 
 * The students involved (names and github accounts) and their responsabilities.
 * And the index of sections (right bar does not count).
