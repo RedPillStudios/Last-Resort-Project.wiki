@@ -56,6 +56,7 @@ Adrián Font
 ![](https://www.agilizing.us/wp-content/uploads/2016/12/SHTT-Lead-image-suits.jpg)
 
 ### biography(first page):
+`http://www.culturaneogeo.com/reviews/lastresortrev.htm
 
 `https://en.wikipedia.org/wiki/Last_Resort_(video_game)#Cultural_reference `
 
