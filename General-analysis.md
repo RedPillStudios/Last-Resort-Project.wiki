@@ -16,9 +16,12 @@ Other similar games to Last resort are R-Type, Katakis,**(...)**.
    
 ![](https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/b5/27/e9/b527e99e-66e5-0fb9-a704-734cbd82919c/pr_source.jpg/643x0w.jpg)
 
-* Katakis developed for the [Commodore 64](https://en.wikipedia.org/wiki/Commodore_64) by [Rainbow Arts](https://www.giantbomb.com/rainbow-arts-software/3010-1631/) in 1987 and converted to the [Commodore Amiga](https://en.wikipedia.org/wiki/Amiga) by [Factor 5](http://www.factor5.de/index.php?page=chome) in 1988. It was re-released as Denaris in 1989.  
+* Katakis developed for the [Commodore 64](https://en.wikipedia.org/wiki/Commodore_64) by [Rainbow Arts](https://www.giantbomb.com/rainbow-arts-software/3010-1631/) in 1987 and converted to the [Commodore Amiga](https://en.wikipedia.org/wiki/Amiga) by [Factor 5](http://www.factor5.de/index.php?page=chome) in 1988. It was re-released as Denaris in 1989.
+The game takes place on the planet Katakis, a human colony in deep space. There, scientists developed machinery with advanced artificial intelligence capabilities. However, the machines eventually evolved beyond the control of their human creators and overtook the planet. The humans attempted to retaliate through the use of nuclear ballistic missiles, but the machines survived.
 
+The colonists' remaining plan is to use a series of DS-H75 Eagle Fighter space gliders to attack the machines and retake the planet.  
 
+Katakis has a very similar theme as the game R-Type, with multiple levels, power-ups and various end-bosses. Players must eliminate enemy opponents to reach various end bosses. One major innovation is the fact that the two-player mode features the second player controlling the Force module
 
 
 `* Genre, similar games, market positioning.`
