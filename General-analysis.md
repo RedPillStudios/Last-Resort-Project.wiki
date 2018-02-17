@@ -44,8 +44,7 @@ Katakis has a very similar theme as the game R-Type, with multiple levels, power
 - NEO-GRZ (used in the CDZ model and in some upgrades of the arcade system MVS) 
 ## Memory
 - Console storage: 2 KB.
-
-### Memory Card: [More Info](https://en.wikipedia.org/wiki/Memory_card)
+-  Memory Card: [More Info](https://en.wikipedia.org/wiki/Memory_card)
 ### Ram Memory: [More Info](https://en.wikipedia.org/wiki/Random-access_memory)
 - Ram to work: 64KB.
 - Ram for the video: 68KB.
