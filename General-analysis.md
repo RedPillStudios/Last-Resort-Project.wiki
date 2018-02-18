@@ -68,6 +68,20 @@ Katakis has a very similar theme as the game R-Type, with multiple levels, power
 - DC 9 V adapter - 5 W 
 
 
+
+
+# History of the game
+
+The game was released in 1992 by SNK, a Japanese video game hardware, and software company, originally founded on  July 22, 1978 by Eikichi Kawasaki. Initially called Shin Nihon Kikaku, the name was informally shortened to SNK Corporation in 1981 until becoming the company's official name in 1986. 
+
+  
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/SNK_logo.svg/400px-SNK_logo.svg.png)
+
+
+SNK is one of the companies best well known as the creator of the  Neo Geo family of arcade, home. In 2001 financial troubles forced SNK to close, but Kawasaki founded Playmore Corporation, due to he anticipated the end of the company. Playmore acquired all the intellectual property of the SNK Corporation, and then rename Playmore Corporation to SNK Playmore Corporation(he established as the successor to the SNK brand and legacy).
+
+
+
 ` * History of the game: Original creators, date of release, hardware, history of versions, etc.`
 
 
