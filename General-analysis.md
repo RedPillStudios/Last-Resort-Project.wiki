@@ -106,6 +106,8 @@ There had been some ports to consoles, as we said, to Neo-Geo systems(Neo-Geo CD
 ` * History of the game: Original creators, date of release, hardware, history of versions, etc.`
 
 
+go to [Welcome Page](https://github.com/AdrianFR99/RedPill-Project1/wiki/Welcome-page)
+
 biography:
 
 https://en.wikipedia.org/wiki/R-Type
