@@ -24,6 +24,8 @@ The colonists' remaining plan is to use a series of DS-H75 Eagle Fighter space g
 Katakis has a very similar theme as the game R-Type, with multiple levels, power-ups and various end-bosses. Players must eliminate enemy opponents to reach various end bosses. One major innovation is the fact that the two-player mode features the second player controlling the Force module
 
 
+![](https://upload.wikimedia.org/wikipedia/en/thumb/4/4e/Katakis_Coverart.png/200px-Katakis_Coverart.png)
+
 `* Genre, similar games, market positioning.`
 
 
