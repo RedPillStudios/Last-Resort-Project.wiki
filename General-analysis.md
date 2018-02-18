@@ -25,7 +25,7 @@ Katakis has a very similar theme as the game R-Type, with multiple levels, power
 
 
 ![](https://upload.wikimedia.org/wikipedia/en/thumb/4/4e/Katakis_Coverart.png/200px-Katakis_Coverart.png)
-
+![](http://www.shmups.com/reviews/katakisc64/katakis052.gif)
 
 
 # Technical Profile 
