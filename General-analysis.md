@@ -80,6 +80,9 @@ The game was released in 1992 by SNK, a Japanese video game hardware, and softwa
 
 SNK is one of the companies best well known as the creator of the  Neo Geo family of arcade, home. In 2001 financial troubles forced SNK to close, but Kawasaki founded Playmore Corporation, due to he anticipated the end of the company. Playmore acquired all the intellectual property of the SNK Corporation, and then rename Playmore Corporation to SNK Playmore Corporation(he established as the successor to the SNK brand and legacy).
 
+For more information about SNK click [here](https://en.wikipedia.org/wiki/SNK)
+
+
 
 
 ` * History of the game: Original creators, date of release, hardware, history of versions, etc.`
