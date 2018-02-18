@@ -26,9 +26,6 @@ Katakis has a very similar theme as the game R-Type, with multiple levels, power
 
 ![](https://upload.wikimedia.org/wikipedia/en/thumb/4/4e/Katakis_Coverart.png/200px-Katakis_Coverart.png)
 
-`* Genre, similar games, market positioning.`
-
-
 
 
 # Technical Profile 
@@ -73,6 +70,11 @@ Katakis has a very similar theme as the game R-Type, with multiple levels, power
 
 ` * History of the game: Original creators, date of release, hardware, history of versions, etc.`
 
+
 biography:
+
 https://en.wikipedia.org/wiki/R-Type
+
 https://en.wikipedia.org/wiki/Katakis
+
+http://gaming.wikia.com/wiki/Shoot_%27em_up_video_games
