@@ -108,7 +108,7 @@ There had been some ports to consoles, as we said, to Neo-Geo systems(Neo-Geo CD
 
 go to [Welcome Page](https://github.com/AdrianFR99/RedPill-Project1/wiki/Welcome-page)
 
-biography:
+### biography:
 
 https://en.wikipedia.org/wiki/R-Type
 
