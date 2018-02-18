@@ -83,6 +83,24 @@ SNK is one of the companies best well known as the creator of the  Neo Geo famil
 For more information about SNK click [here](https://en.wikipedia.org/wiki/SNK)
 
 
+Last resort was released at first for the arcades, but then was also released for the Neo-Geo and Neo Geo CD systems, as well as SNK Arcade Classics Vol. 1 for the PS2, PSP, and Wii.
+
+
+![](https://www.arcadeworks.net/image/data/original_neo_geo_arcade_machine.jpg)
+
+
+There had been some ports to consoles, as we said, to Neo-Geo systems(Neo-Geo CD/AES,...), PS2, PSP, and Wii. Here you have the models of the game for the different platforms: 
+
+[JP] SNK Neo-Geo AES (apr.24, 1992; "Last Resort [Model NGH-024]")
+
+[US] Sony PS2 may.05, 2008 "SNK Arcade Classics Vol.1 [Model SLUS-21724]"
+
+[US] Sony PSP may.05, 2008 "SNK Arcade Classics Vol.1 [Model ULUS-10338]"
+
+[US] Nintendo Wii jul.29, 2008 "SNK Arcade Classics Vol.1 [Model RVL-P-RNCE]"
+
+(For more ports and his specification click [here](https://www.arcade-history.com/?n=last-resort&page=detail&id=1361))
+
 
 
 ` * History of the game: Original creators, date of release, hardware, history of versions, etc.`
@@ -95,3 +113,5 @@ https://en.wikipedia.org/wiki/R-Type
 https://en.wikipedia.org/wiki/Katakis
 
 http://gaming.wikia.com/wiki/Shoot_%27em_up_video_games
+
+https://www.arcade-history.com/?n=last-resort&page=detail&id=1361
