@@ -53,7 +53,7 @@ Adrián Font
 
 ## Team photo
 
-![](https://www.agilizing.us/wp-content/uploads/2016/12/SHTT-Lead-image-suits.jpg)
+![](https://drive.google.com/drive/u/0/my-drive)
 
 ### biography(first page):
 
