@@ -53,7 +53,7 @@ Adrián Font
 
 ## Team photo
 
-![](https://drive.google.com/drive/u/0/my-drive)
+![](https://prnt.sc/ih13os)
 
 ### biography(first page):
 
