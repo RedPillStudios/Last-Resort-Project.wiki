@@ -53,7 +53,7 @@ Adrián Font
 
 ## Team photo
 
-![](https://prnt.sc/ih14aq)
+![](https://plus.google.com/photos/photo/108828044521286727477/6524368139311139106?authkey=COi1koj0y63aSQ)
 
 ### biography(first page):
 
