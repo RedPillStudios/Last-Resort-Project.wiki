@@ -8,7 +8,7 @@
 RedPill Studios logo
 
 
-## Game title
+## LAST RESORT
 ![](https://upload.wikimedia.org/wikipedia/en/1/14/Last_Resort_Neo_Geo_cover.jpg)   
 
 Last Resort is an arcade shoot 'em up(a horizontal scrolling shooter) that plays similarly to [R-Type](https://en.wikipedia.org/wiki/R-Type) developed by [SNK](https://en.wikipedia.org/wiki/SNK) and released in 1992 for the Neo-Geo and Neo Geo CD systems, as well as SNK Arcade Classics Vol. 1 for the PS2, PSP, and Wii. 
