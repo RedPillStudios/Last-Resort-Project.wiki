@@ -53,7 +53,7 @@ Adrián Font
 
 ## Team photo
 
-![RedPill Studios team](https://drive.google.com/open?id=1E0qxTTMeLSu8DFLzV4wqGhYCdLvDy9fK)
+![](https://raw.githubusercontent.com/AdrianFR99/RedPill-Project1/master/b16f35d8-8ca2-4e00-bf74-b592587ac36d.jpg)
 
 ### biography(first page):
 
