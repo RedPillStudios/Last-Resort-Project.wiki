@@ -11,21 +11,22 @@
 
 As we comment on the Welcome page Last Resort is a Shoot 'em up(STG), and what is a shoot 'em up?
 
-Is a subgenre of the shooter genre of video games, where the character moves forward automatically, in a flying vehicle such as a spacecraft or aircraft, shooting huge numbers of enemies while dodging obstacles. This genre requires fast reactions, memorize levels and enemy attack patterns. 
+where the character has to move forward(usually in a spaceship or any kind of flying vehicle) while shooting and dodging a number of determined enemies which will be increasing progressive. This type of genres requires reflexes and memorize levels and enemy behavior.
 
-The genre's origins can be traced back to Spacewar!, developed in 1962. Later in the 1970s, games such as [Space Invaders](https://en.wikipedia.org/wiki/Space_Invaders) and [Asteroids](https://en.wikipedia.org/wiki/Asteroids_(video_game)) popularized the genre. 
+The genre's origins comes from the video game developed in 1962, Spacewar!,then the games such [Space Invaders](https://en.wikipedia.org/wiki/Space_Invaders) and [Asteroids](https://en.wikipedia.org/wiki/Asteroids_(video_game)) popularized the genre. 
 
 # Similar games
 
 Other similar games to Last resort are R-Type, Katakis,**(...)**.
 
-* R-Type was produced by [Irem](http://gaming.wikia.com/wiki/Irem) in 1987. The player controls a space fighter named the R-9 to defend humanity against a mysterious powerful alien life-form known as the "Bydo".
- The player controls a small spacecraft and must navigate terrain and fight enemies using the various ship weapons.The player's spacecraft has, by default, a weak but rapid-firing main gun; and a more powerful gun called a wave cannon also you can obtain an auxiliary device called a Force. This resembles a glowing orange ball. That can be attached to the front or back of the player's spacecraft, or detached to fly freely. When you change between the different positions of the _Force_ the use of this one change as well, between use it as a gun or a shield.
 
-   
+
+* R-Type was produced by [Irem](http://gaming.wikia.com/wiki/Irem) in 1987.The player drives a fighter named R-9 to fight against an alien life-form known as "Bydo". The user controls a spacecraft an has to move above the terrain and fight enemies with the spaceship guns.One of the similarities with Last Resort is an orange ball named _Force_ that can be moved around and use it as the robot drone of Last Resort.
+
 ![](https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/b5/27/e9/b527e99e-66e5-0fb9-a704-734cbd82919c/pr_source.jpg/643x0w.jpg)
 
-* Katakis developed for the [Commodore 64](https://en.wikipedia.org/wiki/Commodore_64) by [Rainbow Arts](https://www.giantbomb.com/rainbow-arts-software/3010-1631/) in 1987 and converted to the [Commodore Amiga](https://en.wikipedia.org/wiki/Amiga) by [Factor 5](http://www.factor5.de/index.php?page=chome) in 1988. It was re-released as Denaris in 1989.
+* Katakis developed for the [Commodore 64](https://en.wikipedia.org/wiki/Commodore_64) by [Rainbow Arts](https://www.giantbomb.com/rainbow-arts-software/3010-1631/) 
+
 The game takes place on the planet Katakis, a human colony in deep space. There, scientists developed machinery with advanced artificial intelligence capabilities. However, the machines eventually evolved beyond the control of their human creators and overtook the planet. The humans attempted to retaliate through the use of nuclear ballistic missiles, but the machines survived.
 
 The colonists' remaining plan is to use a series of DS-H75 Eagle Fighter space gliders to attack the machines and retake the planet.  
