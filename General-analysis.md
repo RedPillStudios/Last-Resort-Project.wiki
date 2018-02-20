@@ -1,3 +1,12 @@
+#INDEX
+
+
+
+
+
+
+
+
 # Genre
 
 As we comment on the Welcome page Last Resort is a Shoot 'em up(STG), and what is a shoot 'em up?
