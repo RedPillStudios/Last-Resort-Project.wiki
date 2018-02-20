@@ -8,7 +8,7 @@ The history of “LAST RESORT” take us to a faraway future in which the humani
 
 # Gameplay
 
-The goal of the game to pass all levels, in concrete 5 of them, and kill the bosses in the end f each level. The player drives a cyber jet and an indestructible robot drone which is use as a shield against small projectiles or as a weapon with multi-directional fire and a concussion launch capabilities. The drone can be control to stop it in any position around the yet or rotate it around the jet.
+The goal of the game is to pass all levels, in concrete 5 of them, and kill the bosses in the end f each level. The player drives a cyber jet and an indestructible robot drone which is use as a shield against small projectiles or as a weapon with multi-directional fire and a concussion launch capabilities. The drone can be control to stop it in any position around the yet or rotate it around the jet.
 The jet is can be upgraded in three different types of firepower and speed, those upgrades are archive collecting powerups.    
 
 
