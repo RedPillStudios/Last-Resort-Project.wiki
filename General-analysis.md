@@ -31,7 +31,7 @@ Katakis has a very similar theme as the game R-Type, with multiple levels, power
 # Technical Profile 
 ## CPU: 
 ### Central processor: 
-Motorola 68000 running at 12 MHz [more info]( https://en.wikipedia.org/wiki/Motorola_68000)![](https://www.google.es/search?biw=1280&bih=726&tbm=isch&sa=1&ei=nx2MWuPFJMP2Ur_NsvAO&q=Motorola+68000&oq=Motorola+68000&gs_l=psy-ab.3...503453.516247.0.516925.0.0.0.0.0.0.0.0..0.0....0...1c.1.64.psy-ab..0.0.0....0.8USes_52Rxs#imgrc=v37G9jQAEAxchM:)
+Motorola 68000 running at 12 MHz [more info]( https://en.wikipedia.org/wiki/Motorola_68000)
 ## Operative system: 
 ### 1st: MVS system developed by [IBM]( https://en.wikipedia.org/wiki/IBM) and was used in: [Image](https://es.wikipedia.org/wiki/Neo-Geo#/media/File:Neogeoguts.JPG)
 - PRO-B0, PRO-C0, LSPC-A0 (used in first models)
