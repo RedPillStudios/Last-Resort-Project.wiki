@@ -21,7 +21,7 @@ Other similar games to Last resort are R-Type, Katakis,**(...)**.
 
 
 
-* R-Type was produced by [Irem](http://gaming.wikia.com/wiki/Irem) in 1987.The player drives a fighter named R-9 to fight against an alien life-form known as "Bydo". The user controls a spacecraft an has to move above the terrain and fight enemies with the spaceship guns.One of the similarities with Last Resort is an orange ball named _Force_ that can be moved around and use it as the robot drone of Last Resort.
+* R-Type was produced by [Irem](http://gaming.wikia.com/wiki/Irem) in 1987.The player drives a space fighter named R-9 to fight against an alien life-form known as "Bydo". The user controls a spacecraft an has to move above the terrain and fight enemies with the spaceship guns.One of the similarities with Last Resort is an orange ball named _Force_ that can be moved around and use it as the robot drone of Last Resort.
 
 ![](https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/b5/27/e9/b527e99e-66e5-0fb9-a704-734cbd82919c/pr_source.jpg/643x0w.jpg)
 
