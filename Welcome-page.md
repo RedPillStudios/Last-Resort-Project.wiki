@@ -54,4 +54,4 @@ Adrián Font
 
 ## Team photo
 
-![](https://raw.githubusercontent.com/AdrianFR99/RedPill-Project1/master/b16f35d8-8ca2-4e00-bf74-b592587ac36d.jpg)
+![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/gh-pages/Wiki%20Files/Images/b16f35d8-8ca2-4e00-bf74-b592587ac36d.jpg)
