@@ -11,7 +11,7 @@
 
 As we comment on the Welcome page Last Resort is a Shoot 'em up(STG), and what is a shoot 'em up?
 
-where the character has to move forward(usually in a spaceship or any kind of flying vehicle) while shooting and dodging a number of determined enemies which will be increasing progressive. This type of genres requires reflexes and memorize levels and enemy behavior.
+A shoot 'em up is a genre where the character has to move forward(usually in a spaceship or any kind of flying vehicle) while shooting and dodging a number of determined enemies which will be increasing progressive. This type of genres requires reflexes and memorize levels and enemy behavior.
 
 The genre's origins comes from the video game developed in 1962, Spacewar!,then the games such [Space Invaders](https://en.wikipedia.org/wiki/Space_Invaders) and [Asteroids](https://en.wikipedia.org/wiki/Asteroids_(video_game)) popularized the genre. 
 
@@ -27,11 +27,10 @@ Other similar games to Last resort are R-Type, Katakis,**(...)**.
 
 * Katakis developed for the [Commodore 64](https://en.wikipedia.org/wiki/Commodore_64) by [Rainbow Arts](https://www.giantbomb.com/rainbow-arts-software/3010-1631/) 
 
-The game takes place on the planet Katakis, a human colony in deep space. There, scientists developed machinery with advanced artificial intelligence capabilities. However, the machines eventually evolved beyond the control of their human creators and overtook the planet. The humans attempted to retaliate through the use of nuclear ballistic missiles, but the machines survived.
+The game is about a human colony located in space, which is in a planet named Katakis. There the humans created machines with advanced AI, and such thing drives to the intent of the machines to control the humans and conquer the planet. After some attacks from the humans the machines survived, and so the last chance for the colonists is to send an Eagle Fighter space glider to attack the machines and take control of the planet again. 
 
-The colonists' remaining plan is to use a series of DS-H75 Eagle Fighter space gliders to attack the machines and retake the planet.  
 
-Katakis has a very similar theme as the game R-Type, with multiple levels, power-ups and various end-bosses. Players must eliminate enemy opponents to reach various end bosses. One major innovation is the fact that the two-player mode features the second player controlling the Force module
+Katakis, similar to R-Type, has, multiple levels, power-ups and final bosses at the end of each level. The innovation of katakis was that they brought a new feature where two players were able to play at the same time, one controlling the ship and the other the _Force_ module 
 
 
 ![](https://upload.wikimedia.org/wikipedia/en/thumb/4/4e/Katakis_Coverart.png/200px-Katakis_Coverart.png)
@@ -83,13 +82,12 @@ Motorola 68000 running at 12 MHz [more info]( https://en.wikipedia.org/wiki/Moto
 
 # History of the game
 
-The game was released in 1992 by SNK, a Japanese video game hardware, and software company, originally founded on  July 22, 1978 by Eikichi Kawasaki. Initially called Shin Nihon Kikaku, the name was informally shortened to SNK Corporation in 1981 until becoming the company's official name in 1986. 
-
-  
+SNK released Last Resort in 1992,the company is a japanese video game hardware(and software), this one was founded on July 22,1978 by Eikichi Kawasaki. 
+ 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/SNK_logo.svg/400px-SNK_logo.svg.png)
 
 
-SNK is one of the companies best well known as the creator of the  Neo Geo family of arcade, home. In 2001 financial troubles forced SNK to close, but Kawasaki founded Playmore Corporation, due to he anticipated the end of the company. Playmore acquired all the intellectual property of the SNK Corporation, and then rename Playmore Corporation to SNK Playmore Corporation(he established as the successor to the SNK brand and legacy).
+SNK is one of the companies best well known as the creator of the  Neo Geo family of the arcade, home. Unluckily SNK was forced to close due to financial problems but kawasaki anticipated and founded Playmore Corporation, acquiring all the intellectual properties of SNK Corporation, establishing SNK Playmore Corporation (the new company) as the new successor of the brand and legacy of SNK. 
 
 For more information about SNK click [here](https://en.wikipedia.org/wiki/SNK)
 
@@ -112,9 +110,6 @@ There had been some ports to consoles, as we said, to Neo-Geo systems(Neo-Geo CD
 
 (For more ports and his specification click [here](https://www.arcade-history.com/?n=last-resort&page=detail&id=1361))
 
-
-
-` * History of the game: Original creators, date of release, hardware, history of versions, etc.`
 
 
 go to [Welcome Page](https://github.com/AdrianFR99/RedPill-Project1/wiki/Welcome-page)
