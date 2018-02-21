@@ -55,10 +55,3 @@ Adrián Font
 ## Team photo
 
 ![](https://raw.githubusercontent.com/AdrianFR99/RedPill-Project1/master/b16f35d8-8ca2-4e00-bf74-b592587ac36d.jpg)
-
-### biography(first page):
-
-
-`https://en.wikipedia.org/wiki/Last_Resort_(video_game)#Cultural_reference `
-
-`https://www.gamasutra.com/blogs/RonAlpert/20100113/86380/Retro_Game_of_the_Day_Last_Resort.php`
