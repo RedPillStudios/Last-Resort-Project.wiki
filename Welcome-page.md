@@ -1,7 +1,7 @@
 # RedPill Studios: Last resort
 
 
-![](https://image.spreadshirtmedia.com/image-server/v1/mp/designs/1001877406,width=178,height=178/red-pill-caps.png)
+![](https://image.spreadshirtmedia.com/image-server/v1/mp/designs/1001877406,width=178,height=178/red-pill-caps.jpg)
 
 **provisional until we create our own logo**
 
