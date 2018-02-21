@@ -118,15 +118,15 @@ There had been some ports to consoles, as we said, to Neo-Geo systems(Neo-Geo CD
 
 
 
+### External links:
+` https://en.wikipedia.org/wiki/R-Type`
+
+ `https://en.wikipedia.org/wiki/Katakis `
+
+ `http://gaming.wikia.com/wiki/Shoot_%27em_up_video_games `
+
+ `https://www.arcade-history.com/?n=last-resort&page=detail&id=1361`
+
+***
 
 > Return to [Welcome Page](https://github.com/AdrianFR99/RedPill-Project1/wiki/Welcome-page)
-
-### biography:
-
-https://en.wikipedia.org/wiki/R-Type
-
-https://en.wikipedia.org/wiki/Katakis
-
-http://gaming.wikia.com/wiki/Shoot_%27em_up_video_games
-
-https://www.arcade-history.com/?n=last-resort&page=detail&id=1361
