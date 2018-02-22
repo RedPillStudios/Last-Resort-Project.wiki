@@ -1,14 +1,14 @@
-##RedPill Studios Project 1: Last resort
+#RedPill Studios Project 1: Last resort
 
 ![](https://image.spreadshirtmedia.com/image-server/v1/mp/designs/1001877406,width=178,height=178/red-pill-caps.jpg)
 
 RedPill Studios logo
 
-# Team photo
+## Team photo
 
 ![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/gh-pages/Wiki%20Files/b16f35d8-8ca2-4e00-bf74-b592587ac36d.jpg)
 
-# LAST RESORT
+## LAST RESORT
 ![](https://upload.wikimedia.org/wikipedia/en/1/14/Last_Resort_Neo_Geo_cover.jpg)   
 
 Last Resort is an arcade shoot 'em up (a horizontal scrolling shooter) developed by [SNK](https://en.wikipedia.org/wiki/SNK) and released in 1992 for the [Neo-Geo](https://es.wikipedia.org/wiki/Neo-Geo) and Neo Geo CD systems, as well as SNK Arcade Classics Vol. 1. 
@@ -19,7 +19,7 @@ In order to beat your enemies, the player will drive a jet along with a robot ba
 ![](http://www.texturemonkey.com/HCG/blog/LastResort_%2814%29.png)
 ![](http://www.texturemonkey.com/HCG/blog/LastResort_%2815%29.jpeg)
 
-#  Team members
+##  Team members
 Jaume Avinyó
 
 *  Code
@@ -41,7 +41,7 @@ Lucho Suaya
 * [lucho1](https://github.com/lucho1)
 
 
-# Index
+## Index
 1.[General analysis](https://github.com/AdrianFR99/RedPill-Project1/wiki/General-analysis) 
 
 2.[Design](https://github.com/AdrianFR99/RedPill-Project1/wiki/Design)
