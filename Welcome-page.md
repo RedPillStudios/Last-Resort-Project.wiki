@@ -1,14 +1,9 @@
-# RedPill Studios: Last resort
-
+## RedPill Studios Project 1: Last resort
 
 ![](https://image.spreadshirtmedia.com/image-server/v1/mp/designs/1001877406,width=178,height=178/red-pill-caps.jpg)
-
-**provisional until we create our own logo**
-
 RedPill Studios logo
 
-
-## LAST RESORT
+# LAST RESORT
 ![](https://upload.wikimedia.org/wikipedia/en/1/14/Last_Resort_Neo_Geo_cover.jpg)   
 
 Last Resort is an arcade shoot 'em up (a horizontal scrolling shooter) that plays similarly to [R-Type](https://en.wikipedia.org/wiki/R-Type) developed by [SNK](https://en.wikipedia.org/wiki/SNK) and released in 1992 for the Neo-Geo and Neo Geo CD systems, as well as SNK Arcade Classics Vol. 1. 
