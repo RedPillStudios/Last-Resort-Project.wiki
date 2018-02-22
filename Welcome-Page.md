@@ -1,4 +1,4 @@
-#RedPill Studios Project 1: Last resort
+# RedPill Studios Project 1: Last resort
 
 ![](https://image.spreadshirtmedia.com/image-server/v1/mp/designs/1001877406,width=178,height=178/red-pill-caps.jpg)
 
