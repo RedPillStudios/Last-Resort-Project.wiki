@@ -7,7 +7,7 @@
 
 4.[History of the game](#history-of-the-game)
 
-[Genre](#genre)
+[CPU:](##cpu:)
 
 
 
