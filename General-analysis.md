@@ -1,4 +1,4 @@
-[](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/lresort5.jpg)
+![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/lresort5.jpg)
 
 # Index
 1.[Genre](#genre)
