@@ -11,7 +11,7 @@ RedPill Studios logo
 ## LAST RESORT
 ![](https://upload.wikimedia.org/wikipedia/en/1/14/Last_Resort_Neo_Geo_cover.jpg)   
 
-Last Resort is an arcade shoot 'em up(a horizontal scrolling shooter) that plays similarly to [R-Type](https://en.wikipedia.org/wiki/R-Type) developed by [SNK](https://en.wikipedia.org/wiki/SNK) and released in 1992 for the Neo-Geo and Neo Geo CD systems, as well as SNK Arcade Classics Vol. 1. 
+Last Resort is an arcade shoot 'em up (a horizontal scrolling shooter) that plays similarly to [R-Type](https://en.wikipedia.org/wiki/R-Type) developed by [SNK](https://en.wikipedia.org/wiki/SNK) and released in 1992 for the Neo-Geo and Neo Geo CD systems, as well as SNK Arcade Classics Vol. 1. 
 
 The objective of the game os to fight against a huge number of enemies at the same time that you move forward on the map, passing through different stages and his corresponded levels. At the end of each level, you will have to destroy an end-boss, and which progressively the difficulty of each level along with the enemies will be tougher.
 In order to beat your enemies, the player will drive a jet along with a robot ball which will help the player attacks and defend from the enemies.       
