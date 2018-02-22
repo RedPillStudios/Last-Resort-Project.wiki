@@ -1,3 +1,5 @@
+[](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/lresort5.jpg)
+
 # Index
 1.[Genre](#genre)
 
@@ -6,10 +8,6 @@
 3.[Technical Profile](#technical-profile)
 
 4.[History of the game](#history-of-the-game)
-
-
-
-
 
 
 
