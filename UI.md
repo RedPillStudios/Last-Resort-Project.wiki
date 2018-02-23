@@ -2,7 +2,7 @@
 *HUD Analysis: each area of the ingame UI explained.
 * Spritesheet of all the UI elements: typos, buttons, bars, icons, etc.
 
-# Start & Main Menu
+## Start & Main Menu
 
 - When you enter to the game, the first thing you can see is the NEO-GEO logo and the model of the machine in which you are playing.
 []()
@@ -12,6 +12,7 @@
 []()
 - As soon as you enter enought coins to play, if you press the "Enter" key you will be redirected to the tutorial screen where the game show you the main controls like moving and shooting in game.
 []()
+## In Game UI
 - If you press the shooting key while you are in the last menu we talk about in the past photo, you will have an in-engine video of the game for introducing you to the action.
 []()
 - While you play this game you can die. If you die one or two times you will see the following screen and you will start again playing from the last check-point in few seconds.
