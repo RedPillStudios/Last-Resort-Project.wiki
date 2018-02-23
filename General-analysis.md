@@ -1,6 +1,6 @@
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/lresort5.jpg)
 
-# Index
+# Page Content
 1.[Genre](#genre)
 
 2.[Similar games](#similar-games)
@@ -9,27 +9,21 @@
 
 4.[History of the game](#history-of-the-game)
 
-
-
 # Genre
 
-As we comment on the Welcome page Last Resort is a Shoot 'em up(STG), and what is a shoot 'em up?
-
-A shoot 'em up is a genre where the character has to move forward(usually in a spaceship or any kind of flying vehicle) while shooting and dodging a number of determined enemies which will be increasing progressive. This type of genres requires reflexes and memorize levels and enemy behavior.
+Last Resort is a sci-fi horizontally scrolling Shoot 'em up game, which means that the character moves forward automatically (in a horizontal direction in this case) - usually in a spaceship or any kind of flying vehicle - while shooting large numbers of enemies and dodging their attacks. This type of genre requires reflexes, fast answers and memorize levels and enemy behavior.
 
 The genre's origins comes from the video game developed in 1962, Spacewar!,then the games such [Space Invaders](https://en.wikipedia.org/wiki/Space_Invaders) and [Asteroids](https://en.wikipedia.org/wiki/Asteroids_(video_game)) popularized the genre. 
 
 # Similar games
 
-Other similar games to Last resort are R-Type, Katakis,**(...)**.
+Other similar games to Last resort are R-Type (in which Last Resort is inspired), Katakis,**(...)**.
 
-
-
-* R-Type was produced by [Irem](http://gaming.wikia.com/wiki/Irem) in 1987.The player drives a space fighter named R-9 to fight against an alien life-form known as "Bydo". The user controls a spacecraft an has to move above the terrain and fight enemies with the spaceship guns.One of the similarities with Last Resort is an orange ball named _Force_ that can be moved around and use it as the robot drone of Last Resort.
+* R-Type was produced by [Irem](http://gaming.wikia.com/wiki/Irem) in 1987.The player drives a space fighter named R-9 to fight against an alien life-form known as "Bydo". The user controls a spacecraft and has to move above the terrain and fight enemies with the spaceship guns. The gameplay of Last Resort was inspired in the gameplay of R-Type, specially, the orange ball named _Force_  (in R-Type) and _High Orbital Unit_ (in Last Resort) that can be moved around and use it as a robot drone.
 
 ![](https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/b5/27/e9/b527e99e-66e5-0fb9-a704-734cbd82919c/pr_source.jpg/643x0w.jpg)
 
-* Katakis developed for the [Commodore 64](https://en.wikipedia.org/wiki/Commodore_64) by [Rainbow Arts](https://www.giantbomb.com/rainbow-arts-software/3010-1631/) 
+* Katakis was developed for the [Commodore 64](https://en.wikipedia.org/wiki/Commodore_64) by [Rainbow Arts](https://www.giantbomb.com/rainbow-arts-software/3010-1631/) 
 
 The game is about a human colony located in space, which is in a planet named Katakis. There the humans created machines with advanced AI, and such thing drives to the intent of the machines to control the humans and conquer the planet. After some attacks from the humans the machines survived, and so the last chance for the colonists is to send an Eagle Fighter space glider to attack the machines and take control of the planet again. 
 
