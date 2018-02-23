@@ -5,7 +5,7 @@
 ## Start & Main Menu
 
 - When you enter to the game, the first thing you can see is the NEO-GEO logo and the model of the machine in which you are playing.
-[](6efb959fd3f1f2e9ea709ffd9ddf73fda58b8f83)
+![](6efb959fd3f1f2e9ea709ffd9ddf73fda58b8f83)
 - Just after this image, the firts thing you see from the game is the main menu which is just an insert coin screen with the title of the game: "LAST RESORT"
 []()
 - If you wait with out entering eny coin, you will be redirected to the gameplay video where you can see what is going to be about to play the game. This video was very usefull in arcade machines to give the user an idea of what was he going to pay for.
