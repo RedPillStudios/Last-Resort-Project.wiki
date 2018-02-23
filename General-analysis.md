@@ -126,6 +126,9 @@ There had been some ports to consoles, as we said, to Neo-Geo systems(Neo-Geo CD
 
  `https://www.arcade-history.com/?n=last-resort&page=detail&id=1361`
 
+` https://en.wikipedia.org/wiki/SNK`
+
+
 ***
 
 > Return to [Welcome Page](https://github.com/AdrianFR99/RedPill-Project1/wiki/Welcome-page)
