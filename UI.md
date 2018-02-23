@@ -22,10 +22,10 @@
 ![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/6efb959fd3f1f2e9ea709ffd9ddf73fda58b8f83/Screenshots/Captura%20de%20pantalla%20(47).png)
 ## Come Back to the Main Menu
 - If you don't press the enter key after filling the machine with new coins, a "GAME OVER" screen like this will apear and you will be redirected to the best scores table
-[]()
-[]()
+![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/6efb959fd3f1f2e9ea709ffd9ddf73fda58b8f83/Screenshots/Captura%20de%20pantalla%20(53).png)
+![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/6efb959fd3f1f2e9ea709ffd9ddf73fda58b8f83/Screenshots/Captura%20de%20pantalla%20(54).png)
 - After this cicle you will come back to the main menu.
-[]()
+[](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/6efb959fd3f1f2e9ea709ffd9ddf73fda58b8f83/Screenshots/Captura%20de%20pantalla%20(31).png)
 - If you don't die and you pass the level you are playing, it will apear the "stage completed" screen before letting you to play the next stage.
 []()
 - If you win the entire game a screen like this will apear and after this last screen, you will be redirected to the score table.
