@@ -128,6 +128,8 @@ There had been some ports to consoles, as we said, to Neo-Geo systems(Neo-Geo CD
 
 ` https://en.wikipedia.org/wiki/SNK`
 
+`https://www.arcade-history.com/?n=last-resort&page=detail&id=1361`
+
 
 ***
 
