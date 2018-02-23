@@ -41,7 +41,7 @@ Lucho Suaya
 * [lucho1](https://github.com/lucho1)
 
 
-## Index
+## Sections Index
 1.[General analysis](https://github.com/AdrianFR99/RedPill-Project1/wiki/General-analysis) 
 
 2.[Design](https://github.com/AdrianFR99/RedPill-Project1/wiki/Design)
