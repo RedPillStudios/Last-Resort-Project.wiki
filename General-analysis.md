@@ -35,10 +35,15 @@ Katakis, similar to R-Type, has, multiple levels, power-ups and final bosses at 
 ![](http://www.shmups.com/reviews/katakisc64/katakis052.gif)
 
 
-# Technical Profile 
+# Technical Profile
+The Neo-Geo machine had the next hardware:
 ## CPU: 
-### Central processor: 
-Motorola 68000 running at 12 MHz [more info]( https://en.wikipedia.org/wiki/Motorola_68000)  
+Central Processor [Motorola 68000]( https://en.wikipedia.org/wiki/Motorola_68000) running at 12MHz and Coprocessor [Zilog](https://es.wikipedia.org/wiki/Zilog_Z80) Z80 at 4MHz.
+
+![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/gh-pages/Wiki%20Files/Neomb.jpg)
+
+Neo-Geo Motherboard.
+
 ## Operative system: 
 ### 1st: MVS system developed by [IBM]( https://en.wikipedia.org/wiki/IBM) and was used in: [Image](https://es.wikipedia.org/wiki/Neo-Geo#/media/File:Neogeoguts.JPG)
 - PRO-B0, PRO-C0, LSPC-A0 (used in first models)
@@ -55,7 +60,7 @@ Motorola 68000 running at 12 MHz [more info]( https://en.wikipedia.org/wiki/Moto
 ### Ram Memory: [More Info](https://en.wikipedia.org/wiki/Random-access_memory)
 - Ram to work: 64KB.
 - Ram for the video: 68KB.
-- Ram dedicated to the [Z80](https://en.wikipedia.org/wiki/Zilog_Z80): 2KB
+- Ram dedicated to the Z80: 2KB
 
 ## Original resolution (Neo-Geo CD):
 - 320x224 in mode [NTSC](https://www.adobe.com/devnet/flash/learning_guide/video/part06.html) and 320x256 in mode [PAL](https://www.adobe.com/devnet/flash/learning_guide/video/part06.html)
