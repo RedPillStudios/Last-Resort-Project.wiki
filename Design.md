@@ -7,31 +7,50 @@ The history of “LAST RESORT” take us to a faraway future in which the humani
 
 The game have five levels in total, let's analyze all five!
 
-## Level 1
+## Level 1: City Wasteland
+
+### Items(power-Up's)
+
+| Sprites       | Name          |Points | Description | 
+| ------------- |:-------------:|:-----:| -----------:|
+|   power up L  |    L power    |   -   |Provides to the player laser beams| 
+|     speed     |    S power    |   -   |Provides to the player a speed boost|
+|   power up G  |    G power    |   -   |Provides to the player two flying missiles|
+ 
+### Enemies
+
+| Sprites       | Name          |Hits       | points      | description|
+| ------------- |:-------------:|:---------:|:-----------:|-----------:|
+|  Cars         |    Cars       |     1     |             |            | 
+| 1 mini boss   |    ?          |     ?     |  1000       |            |
+|  wasp         |    ?          |     1     |   100       |            |
+|dinos          | ?             |1 hit ball/?|   300      |            |
+|zigzag         | ?             |1 hit      |   100       |            |
+|suicide        | ?             |1 hit      |   100       |The grey ones which disapear|
+|Tank           | ?             | ?         |   2000      |  2nd mini boss|
+|hunters        | ?             | 8?        |  300        | The ones that follow you   |
+|hunters boss   | ?             |?          |   300      |same as hunters but in red |
+|final boss     | ?             |?          |   5000     | end boss level           |
+
+## Level 2: Flooded Wasteland
 
 ### Items(power-Up's)
 
 ### Enemies
 
-## Level 2
+## Level 3: Cave Lair
 
 ### Items(power-Up's)
 
 ### Enemies
 
-## Level 3
+## Level 4: Volcano Lair
 
 ### Items(power-Up's)
 
 ### Enemies
 
-## Level 4
-
-### Items(power-Up's)
-
-### Enemies
-
-## Level 5
+## Level 5: Outer Space
 
 ### Items(power-Up's)
 
@@ -46,20 +65,67 @@ The game have five levels in total, let's analyze all five!
 
 
 
-
+* Analysis of each level: difficulty, items/powerups, enemies/bosses. Collision layout.
 # Gameplay
 
 The goal of the game is to pass all levels, in concrete 5 of them, and kill the bosses in the end f each level. The player drives a cyber jet and an indestructible robot drone which is use as a shield against small projectiles or as a weapon with multi-directional fire, a concussion launch capabilities. The drone can be control to stop it in any position around the yet or rotate it around the jet.
 The jet is can be upgraded in three different types of firepower and speed, those upgrades are archive collecting powerups.    
 
+>      2.5  Ship Levels
+> -------------------------------------------------------------------------------
+
+> Level 1 - Just the ship with no orb.
+> Level 2 - The orb and its green bullets.
+> Level 3 - The orb and some lasers or missiles, depending on the power.
+> Level 4 - The orb with maxed out lasers or missiles.
+
+> Blue vs. Red power
+> ===================
+> The blue orb rebounds off walls, while the red orb rolls along walls and hit
+> anything in the way.
+
+> H power
+> ========
+> The H pick-up gives you cluster missiles.
+
+> L power
+> ========
+> The L pick-up gives you lasers.
+
+> G power
+> ========
+> The G power is two missiles that fly above and below you.
+
+> S power
+> ========
+> This will boost your speed and maneuverability.
+
+> Z power
+> ========
+> This will slow you down, so avoid it.
 
 
-* Analysis of each level: difficulty, items/powerups, enemies/bosses. Collision layout.
+
 * Gameplay: Describe the mechanics of how the player actually plays the game. What rules
 does the game implement? What objects need to be defined, what events need to be raised,
 and what actions are fired for each event? It may be useful to break the objects down into
 subcategories - player character, 'non-player characters' (e.g. 'monsters'), room objects
 (walls, doors), scoring/health objects (treasure, fuel pellets, first aid kits etc.), controller
 objects etc.
+
+# Controls
+
+Press Start to begin the game.
+
+> Command           |  Action
+>   ----------------------------------------------------------------
+>   Start             |  Begin the game
+>   Joystick          |  Move the ship
+>   A button          |  Shoot, hold it down to charge the orb
+>   B button          |  Lock the orb in it's current position
+
+
+
+
 Controls: Describe the user controls and how these relate to user actions
 (keyboard/mouse/gamepad)
