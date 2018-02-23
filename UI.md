@@ -2,7 +2,7 @@
 *HUD Analysis: each area of the ingame UI explained.
 * Spritesheet of all the UI elements: typos, buttons, bars, icons, etc.
 
-#GAME WORKFLOW
+# GAME WORKFLOW
 ## Start & Main Menu
 
 - When you enter to the game, the first thing you can see is the NEO-GEO logo and the model of the machine in which you are playing.
