@@ -19,6 +19,7 @@
 []()
 - If you die more than three times you will see a screen where the game ask you if you want to cotinue playing. You have nine seconds of time to refeel coins into the machine if you want to continue playing.
 []()
+## Come Back to the Main Menu
 - If you don't press the enter key after filling the machine with new coins, a "GAME OVER" screen like this will apear and you will be redirected to the best scores table
 []()
 []()
