@@ -18,7 +18,7 @@
 - While you play this game you can die. If you die one or two times you will see the following screen and you will start again playing from the last check-point in few seconds.
  ![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/6efb959fd3f1f2e9ea709ffd9ddf73fda58b8f83/Screenshots/Captura%20de%20pantalla%20(46).png)
 - If you die more than three times you will see a screen where the game ask you if you want to cotinue playing. You have nine seconds of time to refeel coins into the machine if you want to continue playing.
-[]()
+![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/6efb959fd3f1f2e9ea709ffd9ddf73fda58b8f83/Screenshots/Captura%20de%20pantalla%20(47).png)
 ## Come Back to the Main Menu
 - If you don't press the enter key after filling the machine with new coins, a "GAME OVER" screen like this will apear and you will be redirected to the best scores table
 []()
