@@ -5,6 +5,47 @@ The history of “LAST RESORT” take us to a faraway future in which the humani
 
 # Analysis of each level
 
+The game have five levels in total, let's analyze all five!
+
+## Level 1
+
+### Items(power-Up's)
+
+### Enemies
+
+## Level 2
+
+### Items(power-Up's)
+
+### Enemies
+
+## Level 3
+
+### Items(power-Up's)
+
+### Enemies
+
+## Level 4
+
+### Items(power-Up's)
+
+### Enemies
+
+## Level 5
+
+### Items(power-Up's)
+
+### Enemies
+
+
+
+ 
+
+
+
+
+
+
 
 # Gameplay
 
