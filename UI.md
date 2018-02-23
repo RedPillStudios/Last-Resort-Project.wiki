@@ -29,5 +29,6 @@
 - If you don't die and you pass the level you are playing, it will apear the "stage completed" screen before letting you to play the next stage.
 []()
 - If you win the entire game a screen like this will apear and after this last screen, you will be redirected to the score table.
+## Game User Interface Analysis
 
 
