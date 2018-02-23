@@ -1,6 +1,6 @@
 # RedPill Studios Project 1: Last resort
 
-![](https://image.spreadshirtmedia.com/image-server/v1/mp/designs/1001877406,width=178,height=178/red-pill-caps.jpg)
+![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Logo_RedpillSutdios.png)
 
 *RedPill Studios logo*
 
