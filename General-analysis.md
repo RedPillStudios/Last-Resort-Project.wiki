@@ -63,7 +63,7 @@ Neo-Geo Motherboard.
 - Ram dedicated to the Z80: 2KB
 
 ## Original resolution (Neo-Geo CD):
-- 320x224 in mode [NTSC](https://www.adobe.com/devnet/flash/learning_guide/video/part06.html) and 320x256 in mode [PAL](https://www.adobe.com/devnet/flash/learning_guide/video/part06.html)
+- 320x224 in mode [NTSC](https://www.adobe.com/devnet/flash/learning_guide/video/part06.html) and 320x256 in mode [PAL](https://www.adobe.com/devnet/flash/learning_guide/video/part06.html) (two systems of analog TV).
 - Aspect: 4:3.
 ## Sprites :
 ### Maximun sprites simultaneously in screen:
@@ -72,7 +72,9 @@ Neo-Geo Motherboard.
 - Minimun size: 1x2.
 - Maximun size: 16x512.
 ## Frames per second:
----------- !!!!!!  ???????   !!!!!!!   ------------
+
+
+
 ## Colors:
 -  65,536 (16-bit) (not RGB565, but RGB666, where the lowest bit of each channel is shared with one bit)
 ## Sound:
@@ -85,12 +87,12 @@ Neo-Geo Motherboard.
 
 # History of the game
 
-SNK released Last Resort in 1992,the company is a japanese video game hardware(and software), this one was founded on July 22,1978 by Eikichi Kawasaki. 
+SNK released Last Resort in 1992,the company is a japanese video game hardware (and software), this one was founded on July 22,1978 by Eikichi Kawasaki. 
  
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/SNK_logo.svg/400px-SNK_logo.svg.png)
 
 
-SNK is one of the companies best well known as the creator of the  Neo Geo family of the arcade, home. Unluckily SNK was forced to close due to financial problems but kawasaki anticipated and founded Playmore Corporation, acquiring all the intellectual properties of SNK Corporation, establishing SNK Playmore Corporation (the new company) as the new successor of the brand and legacy of SNK. 
+SNK is one of the companies best well known as the creator of the  Neo Geo family of the arcade, home. Unluckily SNK was forced to close due to financial problems but Kawasaki anticipated and founded Playmore Corporation, acquiring all the intellectual properties of SNK Corporation, establishing SNK Playmore Corporation (the new company) as the new successor of the brand and legacy of SNK. 
 
 For more information about SNK click [here](https://en.wikipedia.org/wiki/SNK)
 
