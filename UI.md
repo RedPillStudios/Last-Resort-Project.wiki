@@ -9,12 +9,12 @@
 - Just after this image, the firts thing you see from the game is the main menu which is just an insert coin screen with the title of the game: "LAST RESORT"
 ![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/6efb959fd3f1f2e9ea709ffd9ddf73fda58b8f83/Screenshots/Captura%20de%20pantalla%20(31).png)
 - If you wait with out entering eny coin, you will be redirected to the gameplay video where you can see what is going to be about to play the game. This video was very usefull in arcade machines to give the user an idea of what was he going to pay for.
-[]()
+![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/6efb959fd3f1f2e9ea709ffd9ddf73fda58b8f83/Screenshots/Captura%20de%20pantalla%20(35).png)
 - As soon as you enter enought coins to play, if you press the "Enter" key you will be redirected to the tutorial screen where the game show you the main controls like moving and shooting in game.
-[]()
+![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/6efb959fd3f1f2e9ea709ffd9ddf73fda58b8f83/Screenshots/Captura%20de%20pantalla%20(37).png)
 ## In Game UI
 - If you press the shooting key while you are in the last menu we talk about in the past photo, you will have an in-engine video of the game for introducing you to the action.
-[]()
+![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/6efb959fd3f1f2e9ea709ffd9ddf73fda58b8f83/Screenshots/Captura%20de%20pantalla%20(39).png)
 - While you play this game you can die. If you die one or two times you will see the following screen and you will start again playing from the last check-point in few seconds.
 []()
 - If you die more than three times you will see a screen where the game ask you if you want to cotinue playing. You have nine seconds of time to refeel coins into the machine if you want to continue playing.
