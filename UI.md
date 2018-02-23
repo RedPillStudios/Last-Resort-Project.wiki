@@ -1,3 +1,30 @@
 * Workflow of menus: attract player, high scores, end game, etc.
 *HUD Analysis: each area of the ingame UI explained.
 * Spritesheet of all the UI elements: typos, buttons, bars, icons, etc.
+
+# Start & Main Menu
+
+When you enter to the game, the first thing you can see is the NEO-GEO logo and the model of the machine in which you are playing.
+[]()
+Just after this image, the firts thing you see from the game is the main menu which is just an insert coin screen with the title of the game: "LAST RESORT"
+[]()
+If you wait with out entering eny coin, you will be redirected to the gameplay video where you can see what is going to be about to play the game. This video was very usefull in arcade machines to give the user an idea of what was he going to pay for.
+[]()
+As soon as you enter enought coins to play, if you press the "Enter" key you will be redirected to the tutorial screen where the game show you the main controls like moving and shooting in game.
+[]()
+If you press the shooting key while you are in the last menu we talk about in the past photo, you will have an in-engine video of the game for introducing you to the action.
+[]()
+While you play this game you can die. If you die one or two times you will see the following screen and you will start again playing from the last check-point in few seconds.
+[]()
+If you die more than three times you will see a screen where the game ask you if you want to cotinue playing. You have nine seconds of time to refeel coins into the machine if you want to continue playing.
+[]()
+If you don't press the enter key after filling the machine with new coins, a "GAME OVER" screen like this will apear and you will be redirected to the best scores table
+[]()
+[]()
+After this cicle you will come back to the main menu.
+[]()
+If you don't die and you pass the level you are playing, it will apear the "stage completed" screen before letting you to play the next stage.
+[]()
+If you win the entire game a screen like this will apear and after this last screen, you will be redirected to the score table.
+
+
