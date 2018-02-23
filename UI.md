@@ -9,7 +9,7 @@
 - Just after this image, the firts thing you see from the game is the main menu which is just an insert coin screen with the title of the game: "LAST RESORT"
 ![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/6efb959fd3f1f2e9ea709ffd9ddf73fda58b8f83/Screenshots/Captura%20de%20pantalla%20(31).png)
 - If you wait with out entering eny coin, you will be redirected to the gameplay video where you can see what is going to be about to play the game. This video was very usefull in arcade machines to give the user an idea of what was he going to pay for.
-![]()
+![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/6efb959fd3f1f2e9ea709ffd9ddf73fda58b8f83/Screenshots/Captura%20de%20pantalla%20(59).png)
 - As soon as you enter enought coins to play, if you press the "Enter" key you will be redirected to the tutorial screen where the game show you the main controls like moving and shooting in game.
 ![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/6efb959fd3f1f2e9ea709ffd9ddf73fda58b8f83/Screenshots/Captura%20de%20pantalla%20(35).png)
 ## In Game UI
