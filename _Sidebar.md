@@ -1,4 +1,4 @@
-1.[Home](https://github.com/AdrianFR99/RedPill-Project1/wiki/Welcome-page)
+1.[Home](https://github.com/AdrianFR99/RedPill-Project1/wiki/Home)
 
 2.[General analysis](https://github.com/AdrianFR99/RedPill-Project1/wiki/General-analysis)
 
