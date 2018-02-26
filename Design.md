@@ -191,14 +191,20 @@ objects etc.
 
 # Controls
 
-Press Start to begin the game.
+With four simple buttons, we are able to play Last Resort!, which are:
 
-> Command           |  Action
->   ----------------------------------------------------------------
->   Start             |  Begin the game
->   Joystick          |  Move the ship
->   A button          |  Shoot, hold it down to charge the orb
->   B button          |  Lock the orb in it's current position
+* Start 
+* Joystick 
+* Two buttons(A and B).
+
+First of all, if we press the button start, the game will begin, from here we will just use the joystick to move around with our jet and along with the movement of the jet, the rotation of the orb will we trigger, remember the game mechanics!, then, enemies will come to kill us, so in order to destroy them we have to press the A button, which will shot. Finally, if we want to lock the orb we just have to press the second and last button, the B one.
+
+ |buttons          |  Action|
+ |:----------------:|:---------------|
+ |  Start           |  The game starts|
+ |  Joystick        |  movement of the jet|
+ | A button         |  Shoot (hold to charge the orb)|
+ |  B button        |   It locks the orb in a position |
 
 
 
