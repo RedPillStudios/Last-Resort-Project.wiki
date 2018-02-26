@@ -51,4 +51,3 @@ Lucho Suaya
 4.[Audio](https://github.com/AdrianFR99/RedPill-Project1/wiki/Audio)  
 
 5.[Art](https://github.com/AdrianFR99/RedPill-Project1/wiki/Art) 
-
