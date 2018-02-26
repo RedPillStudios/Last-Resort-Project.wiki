@@ -43,4 +43,6 @@
 
 ## Game User Interface Analysis
 ![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/UI/Screenshots/Sin%20t%C3%ADtulo-1.jpg)
-
+- Painted in green color: "Life points" or "quantity of spaceships" before the "Continue?" screen in which you decide if you whant to continue playing.
+- In yellow color whe have the "charge bar" that is a bar to control how much charged is our atack and control when we just whant to shoot or to throw the shield forward and destroy the enemies with this super attack.
+- In blue color we have the amount of credits we have to continue playing
