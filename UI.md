@@ -13,7 +13,7 @@
 ![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/6efb959fd3f1f2e9ea709ffd9ddf73fda58b8f83/Screenshots/Captura%20de%20pantalla%20(59).png)
 - As soon as you enter enought coins to play, if you press the "Enter" key you will be redirected to the tutorial screen where the game show you the main controls like moving and shooting in game.
 ![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/6efb959fd3f1f2e9ea709ffd9ddf73fda58b8f83/Screenshots/Captura%20de%20pantalla%20(35).png)
-## In Game UI
+## In Game Screens
 - If you press the shooting key while you are in the last menu we talk about in the past photo, you will have an in-engine video of the game for introducing you to the action.
 ![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/6efb959fd3f1f2e9ea709ffd9ddf73fda58b8f83/Screenshots/Captura%20de%20pantalla%20(37).png)
 - While you play this game you can die. If you die one or two times you will see the following screen and you will start again playing from the last check-point in few seconds.
