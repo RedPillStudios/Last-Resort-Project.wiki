@@ -27,7 +27,7 @@
 - After this cicle you will come back to the main menu.
 ![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/6efb959fd3f1f2e9ea709ffd9ddf73fda58b8f83/Screenshots/Captura%20de%20pantalla%20(31).png)
 - If you don't die and you pass the level you are playing, it will apear the "stage completed" screen before letting you to play the next stage.
-[]()
+![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/UI/Screenshots/Captura%20de%20pantalla%20(66)%20-%20copia.png)
 - If you win the entire game a screen like this will apear and after this last screen, you will be redirected to the score table.
 ## Game User Interface Analysis
 
