@@ -21,14 +21,16 @@
 - If you die more than three times you will see a screen where the game ask you if you want to cotinue playing. You have nine seconds of time to refeel coins into the machine if you want to continue playing.
 ![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/6efb959fd3f1f2e9ea709ffd9ddf73fda58b8f83/Screenshots/Captura%20de%20pantalla%20(47).png)
 ## Come Back to the Main Menu
-- If you don't press the enter key after filling the machine with new coins, a "GAME OVER" screen like this will apear and you will be redirected to the best scores table
+- If you don't press the enter key after filling the machine with new coins, a "GAME OVER" screen like this will apear and you will be redirected to the hight scores table
 ![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/6efb959fd3f1f2e9ea709ffd9ddf73fda58b8f83/Screenshots/Captura%20de%20pantalla%20(53).png)
 ![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/6efb959fd3f1f2e9ea709ffd9ddf73fda58b8f83/Screenshots/Captura%20de%20pantalla%20(54).png)
 - After this cicle you will come back to the main menu.
 ![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/6efb959fd3f1f2e9ea709ffd9ddf73fda58b8f83/Screenshots/Captura%20de%20pantalla%20(31).png)
 - If you don't die and you pass the level you are playing, it will apear the "stage completed" screen before letting you to play the next stage.
 ![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/UI/Screenshots/Captura%20de%20pantalla%20(66)%20-%20copia.png)
-- If you win the entire game a screen like this will apear and after this last screen, you will be redirected to the score table.
+- If you win the entire game a screen like this will apear.
+![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/UI/Screenshots/Captura%20de%20pantalla%20(73).png)
+- After this screen,
 ## Game User Interface Analysis
 
 
