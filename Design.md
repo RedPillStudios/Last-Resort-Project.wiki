@@ -199,15 +199,17 @@ With four simple buttons, we are able to play Last Resort!, which are:
 
 First of all, if we press the button start, the game will begin, from here we will just use the joystick to move around with our jet and along with the movement of the jet, the rotation of the orb will we trigger, remember the game mechanics!, then, enemies will come to kill us, so in order to destroy them we have to press the A button, which will shot. Finally, if we want to lock the orb we just have to press the second and last button, the B one.
 
+
+![](https://stopxwhispering.files.wordpress.com/2013/03/neo-geo-x-gold-limited-edition-arcade-joystick.jpg)
+
+
+
  |buttons          |  Action|
  |:----------------:|:---------------|
  |  Start           |  The game starts|
- |  Joystick        |  movement of the jet|
+ | Joystick         |  movement of the jet|
  | A button         |  Shoot (hold to charge the orb)|
  |  B button        |   It locks the orb in a position |
 
 
 
-
-Controls: Describe the user controls and how these relate to user actions
-(keyboard/mouse/gamepad)
