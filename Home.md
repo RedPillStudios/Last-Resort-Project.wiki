@@ -1,6 +1,6 @@
 # RedPill Studios Project 1: Last resort
 
-![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/gh-pages/Wiki%20Files/Logo_RedpillSutdios.png)
+![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/gh-pages/Wiki%20Files/RedPill%20Logo%20Redimensioned.png)
 
 *RedPill Studios logo*
 
