@@ -26,13 +26,13 @@ After the tutorial, by pressing the shooting button, an introductory video will 
 
 ![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/6efb959fd3f1f2e9ea709ffd9ddf73fda58b8f83/Screenshots/Captura%20de%20pantalla%20(37).png)
 
-While you play this game you can die. If you die one or two times you will see the following screen and you will start again playing from the last check-point in few seconds. This screen also appears when you change of stage after wining one.  **//NEEDS REVISION AFTER PLAYING**
+If the player's ship is destroyed but he has more lives to spend, the following screen emerge and he can keep playing from the last check-point in few seconds. This screen also appears when there's a change of stage after winning the previous one.
 
  ![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/6efb959fd3f1f2e9ea709ffd9ddf73fda58b8f83/Screenshots/Captura%20de%20pantalla%20(46).png)
 
 ### Back to the Main Menu
 
-From the main gameplay screen, it appears the following screen if the ship of the user (or the ship of both users) is destroyed more than three times -that is the amount of lives that the player have for each stage-. If the player has enough credits and press continue he will play again from the begining of the stage. Else, he will move to the "Game Over" screen. The countdown are the seconds (9) available to put more coins -if there aren't enough- and to press the shoot button to continue. **//REVISION AFTER PLAYING**
+From the main gameplay screen, it appears the following screen if the ship of the user (or the ship of both users) is destroyed and he has no more lives. If the player has enough credits and press continue he will play again from the begining of the stage. Else, he will move to the "Game Over" screen. The countdown are the seconds (9) available to put more coins -if there aren't enough- and to press the shoot button to continue. **//REVISION AFTER PLAYING**
 
 ![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/6efb959fd3f1f2e9ea709ffd9ddf73fda58b8f83/Screenshots/Captura%20de%20pantalla%20(47).png)
 
