@@ -12,7 +12,7 @@ Just after this image, the main menu shows up (the first element is the game tit
 
 ![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/6efb959fd3f1f2e9ea709ffd9ddf73fda58b8f83/Screenshots/Captura%20de%20pantalla%20(31).png)
 
-Then, if the user waits without entering any coin, a gameplay video will be shown. It can be seen how the game is, as if someone is playing. This video isvery usefull in to give an idea of what the user is going to pay for. **//2 PLAYERS?**
+Then, if the user waits without entering any coin, a gameplay video will be shown. It can be seen how the game is, as if someone is playing. This video is very usefull in to give an idea of what the user is going to pay for. **//2 PLAYERS?**
 
 ![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/6efb959fd3f1f2e9ea709ffd9ddf73fda58b8f83/Screenshots/Captura%20de%20pantalla%20(59).png)
 
