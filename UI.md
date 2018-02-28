@@ -8,7 +8,7 @@ When the player enters to the game, the first screen it can see is the NEO-GEO l
 
 
 
-Just after this image, the main menu shows up (the first element is the game title appearing with a transition effect, and then, all the elements together). Is just an insert coin screen with the title of the game: "LAST RESORT", the SNK logo and a copyright text. The insert coin text twinkles.  **//POSSIBLE VIDEO**
+Just after this image, the main menu shows up (the first element is the game title appearing with a transition effect, and then, all the elements together). Is just an insert coin screen with the title of the game: "LAST RESORT", the SNK logo and a copyright text. The insert coin text twinkles.
 
 ![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/6efb959fd3f1f2e9ea709ffd9ddf73fda58b8f83/Screenshots/Captura%20de%20pantalla%20(31).png)
 
