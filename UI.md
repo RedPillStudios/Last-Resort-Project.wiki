@@ -4,6 +4,7 @@
 
 When the player enters to the game, the first screen it can see is the NEO-GEO logo and the model of the machine in which you are playing. This screen is actually a video where every element appears with a transition effect while the video goes forward.
 
+[![IMAGE ALT TEXT](https://github.com/RedPillStudios/Last-Resort-Project/blob/UI/Screenshots/Captura%20de%20pantalla%20(27).png?raw=true)](https://www.youtube.com/watch?v=D9ioyEvdggk "Video Title")
 ![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/6efb959fd3f1f2e9ea709ffd9ddf73fda58b8f83/Screenshots/Captura%20de%20pantalla%20(27).png)
 
 
