@@ -2,10 +2,10 @@
 ## GAME WORKFLOW
 ### Start & Main Menu
 
-When the player enters to the game, the first screen it can see is the NEO-GEO logo and the model of the machine in which you are playing. This screen is actually a video where every element appears with a transition effect while the video goes forward.
+When the player enters to the game, the first screen it can see is the NEO-GEO logo and the model of the machine in which you are playing. This screen is actually a video where every element appears with a transition effect while the video goes forward. Clicking on the next image will redirect you to a video showing all the introduction from Neo-Geo logo until Main Menu.
 
 [![IMAGE ALT TEXT](https://github.com/RedPillStudios/Last-Resort-Project/blob/UI/Screenshots/Captura%20de%20pantalla%20(27).png?raw=true)](https://www.youtube.com/watch?v=D9ioyEvdggk "Video Title")
-![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/6efb959fd3f1f2e9ea709ffd9ddf73fda58b8f83/Screenshots/Captura%20de%20pantalla%20(27).png)
+
 
 
 Just after this image, the main menu shows up (the first element is the game title appearing with a transition effect, and then, all the elements together). Is just an insert coin screen with the title of the game: "LAST RESORT", the SNK logo and a copyright text. The insert coin text twinkles.  **//POSSIBLE VIDEO**
