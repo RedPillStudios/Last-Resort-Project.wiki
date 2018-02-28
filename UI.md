@@ -77,9 +77,9 @@ Then, the credits will start rolling
 
 ## Game User Interface Analysis
 
-![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/UI/Screenshots/Sin%20t%C3%ADtulo-1.jpg)
+![](https://github.com/RedPillStudios/Last-Resort-Project/blob/UI/Screenshots/Gameplay%20Marked.png)
 
-- Green Color: "Life points". Quantity of times that the player's ship can be destroyed before the "Continue?" screen. It 
-                also can be seen the number of points **[...]** **//ACLARIR AIXÒ xD**
+- Green Color: "Life points". Quantity of times that the player's ship can be destroyed before the "Continue?" screen.
 - Yellow Color: "Charge bar". Bar to control how strong is the ball thrown (a measurer to a special attack).
 - Blue Color: Amount of credits left.
+- Violet Color:  Number of points **[...]** **//ACLARIR AIXÒ xD (punts de què? Top? del jugador en el moment?...**
