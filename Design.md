@@ -148,6 +148,7 @@ The goal of the game is to pass all levels, in concrete 5 of them, and kill the 
 The jet can be upgraded in three different types of firepower and speed, those upgrades are archive collecting powerups.    
 
 To start with, we are going to talk about the gameplay on the cyber jet, so let's begin:
+(If you want to know more about the mechanics of the enemies check the different levels design were we describe all of them.)
 
 ## Control mechanics:
 ### Movement
@@ -155,7 +156,6 @@ When moving the joystick the jet moves around freely, but, with the second level
 
 There are different enemies, which means, different movements. Some of them will just move in a straight line, as are the first enemies you come across with, the [wasps](##level-1) others like the [rinhos](##level-1) move as sinus function, the [hunters](##level-1) and [suicide](##level-1) which track your position and harass you, the [zig-zag](##level-1), this will move as a simple zigzag movement, and of course, the bosses and mini-bosses, which each one has is own movement mechanic.
 
-If you want to know more about the mechanics of the enemies check the different levels design were we describe all of them.
 
 ### Shooting
 We have two type of shoot without counting the [powerups](#powerups), the first and basic, which the jet has as a default. The other shoot will we a projectile, the cyber robot ball, the player has to charge the shoot in order to have more firepower.
@@ -170,12 +170,12 @@ powers that are at the level. There are 4 levels:
  |3      |The orb and lasers/missiles(depends on power)|
  |4      |The orb with max.level of lasers/missiles|
 
-### Power
+### Powers
 The powers that are distributed in all the game are indispensable if you want to pass the game, here 
 we show you the different types and his characteristics.
 
 |Power |Description|
-|:----:|:---------:|
+|:----:|:---------|
 |Blue  |The blue orb rebounds off walls|
 |Red   |Red orb rolls along walls and hit anything in the way|
 |H     |Gives you cluster missiles|
@@ -184,7 +184,10 @@ we show you the different types and his characteristics.
 | S    |Boost your speed and maneuverability|
 |Z     |will slow you down, careful!!|
 
+### Hit points, score, and lives
 
+
+### Walls
 
 
 * Gameplay: Describe the mechanics of how the player actually plays the game. What rules
@@ -215,4 +218,3 @@ First of all, if we press the button start, the game will begin, from here we wi
  | Joystick         |  movement of the jet|
  | A button         |  Shoot (hold to charge the orb)|
  |  B button        |   It locks the orb in a position |
-
