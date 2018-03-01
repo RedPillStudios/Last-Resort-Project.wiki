@@ -159,41 +159,31 @@ If you want to know more about the mechanics of the enemies check the different 
 
 ### Shooting
 We have two type of shoot without counting the [powerups](#powerups), the first and basic, which the jet has as a default. The other shoot will we a projectile, the cyber robot ball, the player has to charge the shoot in order to have more firepower.
-### Powerups   
+### Ship
+The ship can be upgraded along the match, to obtain the different upgrades you only have to pick the 
+powers that are at the level. There are 4 levels:
 
+ | Levels|Description|
+ |:-----:|:----------|
+ |1      |The ship without orb(default)|
+ |2      |The orb and its green bullets|
+ |3      |The orb and lasers/missiles(depends on power)|
+ |4      |The orb with max.level of lasers/missiles|
 
-      2.5  Ship Levels
- -------------------------------------------------------------------------------
+### Power
+The powers that are distributed in all the game are indispensable if you want to pass the game, here 
+we show you the different types and his characteristics.
 
-> Level 1 - Just the ship with no orb.
-> Level 2 - The orb and its green bullets.
-> Level 3 - The orb and some lasers or missiles, depending on the power.
-> Level 4 - The orb with maxed out lasers or missiles.
+|Power |Description|
+|:----:|:---------:|
+|Blue  |The blue orb rebounds off walls|
+|Red   |Red orb rolls along walls and hit anything in the way|
+|H     |Gives you cluster missiles|
+| L    |Gives you lasers|
+| G    |Two missiles that fly above and below you|
+| S    |Boost your speed and maneuverability|
+|Z     |will slow you down, careful!!|
 
-> Blue vs. Red power
-> ===================
-> The blue orb rebounds off walls, while the red orb rolls along walls and hit
-> anything in the way.
-
-> H power
-> ========
-> The H pick-up gives you cluster missiles.
-
-> L power
-> ========
-> The L pick-up gives you lasers.
-
-> G power
-> ========
-> The G power is two missiles that fly above and below you.
-
-> S power
-> ========
-> This will boost your speed and maneuverability.
-
-> Z power
-> ========
-> This will slow you down, so avoid it.
 
 
 
@@ -225,6 +215,4 @@ First of all, if we press the button start, the game will begin, from here we wi
  | Joystick         |  movement of the jet|
  | A button         |  Shoot (hold to charge the orb)|
  |  B button        |   It locks the orb in a position |
-
-
 
