@@ -159,7 +159,8 @@ There are different enemies, which means, different movements. Some of them will
 
 
 ### Shooting
-We have two type of shoot without counting the [powerups](#powerups), the first and basic, which the jet has as a default. The other shoot will we a projectile, the cyber robot ball, the player has to charge the shoot in order to have more firepower.
+We have two type of shoot without counting the [powerups](#powerups), the first and basic, which the jet has as a default. The other shoot will we a projectile, the cyber robot ball, the player has to charge the shoot in order to have more firepower. This second power shoot it's very powerful, can kill almost all the enemies whit a single hit.
+ 
 ### Ship
 The ship can be upgraded along the match, to obtain the different upgrades you only have to pick the 
 powers that are at the level. There are 4 levels:
@@ -191,13 +192,13 @@ Last Resort is not an easy game, indeed you need to die a lot in order to be goo
 helps this fact is the health of your player and number of enemies on screen trying to kill you.
 
 
-The player has a determined number of lifes, that are shown in left-upper part of the screen, every time
-you get killed, you will lose a life obviously, and start again at the beginning of the level you are.
+The player has a determined number of lifes, that are shown in upper-left part of the screen, every time
+you get killed, you will lose a life, obviously, and start again at the beginning of the level you are.
 
 If you receive one hit by a shoot of an enemy or crash with a wall or any objects in the game(enemies also)
-you die. On the other hand, some enemies will need more than one hit to get the kill, especially the bosses,
-Killing an enemy will grant you points, depending on the enemy you kill the number of points will vary between 
-100-?(5000). At the end of every level you will see the total score you archive, and at the end of the match your result can be seen in a score list with other players. The more points the better you are.
+you die. On the other hand, some enemies will need more than one hit to get kill, especially the bosses, but
+killing an enemy will grant you points, depending on the enemy you kill the number of points will vary between 
+100-?(5000). At the end of every level you will see the total score you archive, and at the end of the match, your result can be seen in a score list with the other players scores. The more points the better you are.
     
 
 
