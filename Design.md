@@ -1,5 +1,5 @@
 # Narrative structure: 
-The history of “LAST RESORT” take us to a faraway future in which the humanity has done incredible technological advances which has allowed to the human race to start the colonization of the space. After the construction of an important space station in the earth, the electronic system of this highly armed space station suffer a computer attack which exposes all the system to a virus which makes the defence system and the attack system go crazy and try to destroy the earth, also the occupants of this macro station are on the virus side and they attempt to invade the earth. The last hope of the humanity resides in two combat spaceships that will try to destroy the powerful and well-defended central computer. Our heroes (Both players controlling the two spaceships), will have to fight with the army of invaders that try to destroy them to save the central computer station.
+The history of “LAST RESORT” take us to a faraway future in which the humanity has done incredible technological advances which has allowed to the human race to start the colonization of the space. After the construction of an important space station in the earth, the electronic system of this highly armed space station, suffers a computer attack which exposes all the system to a virus which makes the defence system and the attack system go crazy and try to destroy the earth, also the occupants of this macro station are on the virus side and they attempt to invade the earth. The last hope of the humanity resides in two combat spaceships that will try to destroy the powerful and well-defended central computer. Our heroes (Both players controlling the two spaceships), will have to fight with the army of invaders that try to destroy them to save the central computer station.
 
 ![](http://www.neogeofun.com/thumbs/lresort.png)
 
@@ -141,14 +141,26 @@ The game have five levels in total, let's analyze all five!
 
 
 
-* Analysis of each level: difficulty, items/powerups, enemies/bosses. Collision layout.
+*Collision layout.
 # Gameplay
 
-The goal of the game is to pass all levels, in concrete 5 of them, and kill the bosses in the end f each level. The player drives a cyber jet and an indestructible robot drone which is use as a shield against small projectiles or as a weapon with multi-directional fire, a concussion launch capabilities. The drone can be control to stop it in any position around the yet or rotate it around the jet.
-The jet is can be upgraded in three different types of firepower and speed, those upgrades are archive collecting powerups.    
+The goal of the game is to pass all levels, in concrete 5 of them, and kill the bosses in the end f each level. The player drives a cyber jet and an indestructible robot drone which is use as a shield against small projectiles or as a weapon with multi-directional fire, a concussion launch capabilities. The drone can be controlled to stop and move it in any position around the yet.
+The jet can be upgraded in three different types of firepower and speed, those upgrades are archive collecting powerups.    
 
->      2.5  Ship Levels
-> -------------------------------------------------------------------------------
+To start with, we are going to talk about the gameplay on the cyber jet, so let's begin:
+
+## Control mechanics:
+### Movement
+When moving the joystick the jet moves around freely, but, in the second level of the ship (when you obtain the cyber robot ball) the cyber robot rotates around the yet as you move, meaning that if you move up, the ball will rotate in the opposite direction, the same rule is apply for other directions. At first, it's a little bit difficult to get us to, don't worry it's just a matter of practice !.
+
+There are different enemies, which means, different movements. Some of them will just move in a straight linea as are the first enemies you come across the [wasps]
+
+### Shooting
+ 
+
+
+      2.5  Ship Levels
+ -------------------------------------------------------------------------------
 
 > Level 1 - Just the ship with no orb.
 > Level 2 - The orb and its green bullets.
@@ -197,7 +209,7 @@ With four simple buttons, we are able to play Last Resort!, which are:
 * Joystick 
 * Two buttons(A and B).
 
-First of all, if we press the button start, the game will begin, from here we will just use the joystick to move around with our jet and along with the movement of the jet, the rotation of the orb will we trigger, remember the game mechanics!, then, enemies will come to kill us, so in order to destroy them we have to press the A button, which will shot. Finally, if we want to lock the orb we just have to press the second and last button, the B one.
+First of all, if we press the button start, the game will begin, from here we will just use the joystick to move around with our jet and along with the movement of the jet, the rotation of the orb will we trigger, remember the game mechanics!, then, enemies will come to kill us, so in order to destroy them we have to press the A button, which will allow us to shot(holding A will charge the cyber ball, the when you stop pressing the button the ball will be thrown). Finally, if we want to lock the orb we just have to press the second and last button, the B one.
 
 
 ![](https://stopxwhispering.files.wordpress.com/2013/03/neo-geo-x-gold-limited-edition-arcade-joystick.jpg)
