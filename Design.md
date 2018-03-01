@@ -151,12 +151,15 @@ To start with, we are going to talk about the gameplay on the cyber jet, so let'
 
 ## Control mechanics:
 ### Movement
-When moving the joystick the jet moves around freely, but, in the second level of the ship (when you obtain the cyber robot ball) the cyber robot rotates around the yet as you move, meaning that if you move up, the ball will rotate in the opposite direction, the same rule is apply for other directions. At first, it's a little bit difficult to get us to, don't worry it's just a matter of practice !.
+When moving the joystick the jet moves around freely, but, with the second level of the ship (when you obtain the cyber robot ball) the cyber robot rotates around the yet as you move, meaning that if you move up, the ball will rotate in the opposite direction, the same rule applies for other directions. At first, it's a little bit difficult to get us to, don't worry it's just a matter of practice !.
 
-There are different enemies, which means, different movements. Some of them will just move in a straight linea as are the first enemies you come across the [wasps]
+There are different enemies, which means, different movements. Some of them will just move in a straight line, as are the first enemies you come across with, the [wasps](##level-1) others like the [rinhos](##level-1) move as sinus function, the [hunters](##level-1) and [suicide](##level-1) which track your position and harass you, the [zig-zag](##level-1), this will move as a simple zigzag movement, and of course, the bosses and mini-bosses, which each one has is own movement mechanic.
+
+If you want to know more about the mechanics of the enemies check the different levels design were we describe all of them.
 
 ### Shooting
- 
+We have two type of shoot without counting the [powerups](#powerups), the first and basic, which the jet has as a default. The other shoot will we a projectile, the cyber robot ball, the player has to charge the shoot in order to have more firepower.
+### Powerups   
 
 
       2.5  Ship Levels
