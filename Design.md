@@ -148,7 +148,8 @@ The goal of the game is to pass all levels, in concrete 5 of them, and kill the 
 The jet can be upgraded in three different types of firepower and speed, those upgrades are archive collecting powerups.    
 
 To start with, we are going to talk about the gameplay on the cyber jet, so let's begin:
-(If you want to know more about the mechanics of the enemies check the different levels design were we describe all of them.)
+
+(If you want to know more about the mechanics of the enemies check the different levels design where we describe all of them.)
 
 ## Control mechanics:
 ### Movement
