@@ -23,8 +23,8 @@ Similar games to Last resort are R-Type (in which Last Resort is inspired), Kata
 
 ![](https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/b5/27/e9/b527e99e-66e5-0fb9-a704-734cbd82919c/pr_source.jpg/643x0w.jpg)
 
-* Katakis was developed for the [Commodore 64](https://en.wikipedia.org/wiki/Commodore_64) by [Rainbow Arts](https://www.giantbomb.com/rainbow-arts-software/3010-1631/). The game is about a human colony located in space, which is in a planet named Katakis. There the humans created machines with advanced AI, and such thing drives to the intent of the machines to control the humans and conquer the planet. After some attacks from the humans the machines survived, and so, the last chance for the colonists is to send an Eagle Fighter space glider to attack the machines and take control of the planet again. 
-Katakis, similar to R-Type, has, multiple levels, power-ups and final bosses at the end of each level. The innovation of katakis was that they brought a new feature where two players were able to play at the same time, one controlling the ship and the other the _Force_ module 
+* Katakis was developed for the [Commodore 64](https://en.wikipedia.org/wiki/Commodore_64) by [Rainbow Arts](https://www.giantbomb.com/rainbow-arts-software/3010-1631/). The game is about a human colony located in space, which is in a planet named Katakis. There, the scientists created machines with advanced Artificial Intelligence, and such thing drives to the intent to control the humans and conquer the planet. The humans tried to hit back, but the machines survived, and so, the last chance for the colonists is to send an space glider to take control of the planet again. 
+Katakis, similar to R-Type, has, multiple levels, power-ups and final bosses at the end of each level. The innovation of katakis was that they brought a new feature where two players were able to play at the same time, one controlling the ship and the other one the _Force_ module. Also, we will see that the stories are similar.
 
 
 ![](https://upload.wikimedia.org/wikipedia/en/thumb/4/4e/Katakis_Coverart.png/200px-Katakis_Coverart.png)
