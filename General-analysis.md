@@ -17,7 +17,7 @@ The genre's origins come from the video game developed in 1962, Spacewar! Then t
 
 # Similar games
 
-Other similar games to Last resort are R-Type (in which Last Resort is inspired), Katakis,**(...)**.
+Similar games to Last resort are R-Type (in which Last Resort is inspired), Katakis,**(...)**.
 
 * R-Type was produced by [Irem](http://gaming.wikia.com/wiki/Irem) in 1987.The player drives a space fighter named R-9 to fight against an alien life-form known as "Bydo". The user controls a spacecraft and has to move above the terrain and fight enemies with the spaceship guns. The gameplay of Last Resort was inspired in the gameplay of R-Type, especially, the orange ball named _Force_  (in R-Type) and _High Orbital Unit_ (in Last Resort) that can be moved around and use it as a robot drone.
 
