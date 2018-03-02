@@ -32,31 +32,22 @@ Katakis, similar to R-Type, has, multiple levels, power-ups and final bosses at 
 
 
 # Technical Profile
-The Neo-Geo machine had the next hardware:
-## CPU: 
-Central Processor [Motorola 68000]( https://en.wikipedia.org/wiki/Motorola_68000) running at 12MHz and Coprocessor [Zilog](https://es.wikipedia.org/wiki/Zilog_Z80) Z80 at 4MHz.
+**CPU:** Central Processor [Motorola 68000](https://en.wikipedia.org/wiki/Motorola_68000) running at 12MHz and Coprocessor [Zilog](https://en.wikipedia.org/wiki/Zilog_Z80) Z80 at 4MHz.
 
 ![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/gh-pages/Wiki%20Files/Neomb.jpg)
 
 Neo-Geo Motherboard.
 
-## Operative system: 
-### 1st: MVS system developed by [IBM]( https://en.wikipedia.org/wiki/IBM) and was used in: [Image](https://es.wikipedia.org/wiki/Neo-Geo#/media/File:Neogeoguts.JPG)
-- PRO-B0, PRO-C0, LSPC-A0 (used in first models)
-- NEO-MGA-T, NEO-GRC (In upgrades of first models)
-- NEO-B1, LSPC2-A2 (in upgrades of early models)
-### 2nd: AES system: [Image](https://es.wikipedia.org/wiki/Neo-Geo#/media/File:Neomb.jpg)
-- NEO-B1, LSPC2-A2
-### 3rd: Neo-Geo CD system: [Image](https://en.wikipedia.org/wiki/Neo_Geo_CD#/media/File:Neo-Geo-CDZ-wController-FL.jpg)
-- NEO-GRC, NEO-OFC
-- NEO-GRZ (used in the CDZ model and in some upgrades of the arcade system MVS) 
-## Memory:
-- Console storage: 2 KB.
--  Memory Card: [More Info](https://en.wikipedia.org/wiki/Memory_card)
-### Ram Memory: [More Info](https://en.wikipedia.org/wiki/Random-access_memory)
-- Ram to work: 64KB.
-- Ram for the video: 68KB.
-- Ram dedicated to the Z80: 2KB
+**Memory:** Memory Card of 8Kb, 64Kb of RAM to work, 68Kb of RAM for the video and 2Kb of RAM dedicated to the Z80.
+
+![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/gh-pages/Wiki%20Files/800px-Neo-Geo-Memory-Card.jpg)
+
+Neo-Geo AES Memory Card
+
+**Sound:** Sound chip [Yamaha YM2610](https://en.wikipedia.org/wiki/Yamaha_YM2610) working also with [Yamaha YM3016](https://es.wikipedia.org/wiki/Yamaha_YM3016) sound chip.
+
+
+
 
 ## Original resolution (Neo-Geo CD):
 - 320x224 in mode [NTSC](https://www.adobe.com/devnet/flash/learning_guide/video/part06.html) and 320x256 in mode [PAL](https://www.adobe.com/devnet/flash/learning_guide/video/part06.html) (two systems of analog TV).
@@ -69,15 +60,24 @@ Neo-Geo Motherboard.
 - Maximun size: 16x512.
 ## Frames per second:
 
-
-
 ## Colors:
 -  65,536 (16-bit) (not RGB565, but RGB666, where the lowest bit of each channel is shared with one bit)
-## Sound:
-- Sound chip: [Yamaha YM2610](https://en.wikipedia.org/wiki/Yamaha_YM2610)
+
 ## Power:
 - DC 9 V adapter - 5 W 
 
+
+
+## Operative system: 
+### 1st: MVS system developed by [IBM]( https://en.wikipedia.org/wiki/IBM) and was used in: [Image](https://es.wikipedia.org/wiki/Neo-Geo#/media/File:Neogeoguts.JPG)
+- PRO-B0, PRO-C0, LSPC-A0 (used in first models)
+- NEO-MGA-T, NEO-GRC (In upgrades of first models)
+- NEO-B1, LSPC2-A2 (in upgrades of early models)
+### 2nd: AES system: [Image](https://es.wikipedia.org/wiki/Neo-Geo#/media/File:Neomb.jpg)
+- NEO-B1, LSPC2-A2
+### 3rd: Neo-Geo CD system: [Image](https://en.wikipedia.org/wiki/Neo_Geo_CD#/media/File:Neo-Geo-CDZ-wController-FL.jpg)
+- NEO-GRC, NEO-OFC
+- NEO-GRZ (used in the CDZ model and in some upgrades of the arcade system MVS) 
 
 
 
