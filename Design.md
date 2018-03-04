@@ -5,7 +5,7 @@ The history of “LAST RESORT” take us to a faraway future in which the humani
 
 # Analysis of each level
 
-The game have five levels in total, let's analyze all five!
+The game have five levels in total, let's analyze all of them!
 
 ## Level 1: City Wasteland
 
