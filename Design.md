@@ -48,24 +48,26 @@ The game have five levels in total, let's analyze all of them!
 
 | Sprites       | Name          |Points | Description | 
 | ------------- |:-------------:|:-----:| -----------:|
-|   ?           |    ?          |   -   |?            | 
-|     ?         |   ?           |   -   |?            | 
-|   ?           |    ?          |   -   |?            |
+|   Power H     |    ?          |   -   |?            | 
+| Power L       |   ?           |   -   |?            | 
+|  Speed bost   |    ?          |   -   |?            |
 
 ### Enemies
 
 | Sprites       | Name          |Hits       | points      | description|
 | ------------- |:-------------:|:---------:|:-----------:|-----------:|
-|  ?            |    ?          |    ?      |             |      ?     | 
-| ?             |    ?          |     ?     |  ?          |      ?     |
-| ?             |    ?          |     ?     |  ?          |      ?     |
-|?              | ?             |?          |  ?          |     ?      |
-|?              | ?             |?          |   ?         |     ?      |
-|?              | ?             |?          |   ?         |?           |
-|?              | ?             | ?         |  ?          |  ?         |
-|?              | ?             | ?         |  ?          |?           |
-|?              | ?             |?          |  ?          |?           |
-|           ?   | ?             |?          |  ?          | ?          |
+|  wasp         |    ?          |     1     |   100       |            |
+|dinos          | ?             |1 hit ball/?|   300      |            |
+|zigzag         | ?             |1 hit      |   100       |            |
+|EnemyShip(human| ?             |1          |  100        |     ?      |
+|EnemyShip2(brown| ?            |1?         |   100?      |     ?      |
+|worm           | ?             |?          |   1000      |?           |
+|RotatorsPlat.  | ?             | ?         |  100        |  ?         |
+|minTurrets     | ?             | ?         |  100        |?           |
+|hunters boss   | ?             |?          |   300       |same as hunters but in red |
+|mini-Tank   | ?             |?          |  300        | ?          |
+| boss protectors| ?             |?          |  ?         |enemies which a aside the boss(two)|
+|final boss     | ?             |?          |   1500      | end boss level           |
 
 ## Level 3: Cave Lair
 
@@ -73,25 +75,27 @@ The game have five levels in total, let's analyze all of them!
 
 | Sprites       | Name          |Points | Description | 
 | ------------- |:-------------:|:-----:| -----------:|
-|   ?           |    ?          |   -   |?            | 
-|     ?         |   ?           |   -   |?            | 
-|   ?           |    ?          |   -   |?            |
+| Power L           |    ?          |   -   |?            | 
+| Power H       |   ?           |   -   |?            | 
+| Power G       |    ?          |   -   |?            |
+| Speed boost   |    ?          |   -   |?            |
 
 ### Enemies
 
 | Sprites       | Name          |Hits       | points      | description|
 | ------------- |:-------------:|:---------:|:-----------:|-----------:|
-|  ?            |    ?          |    ?      |             |      ?     | 
-| ?             |    ?          |     ?     |  ?          |      ?     |
-| ?             |    ?          |     ?     |  ?          |      ?     |
-|?              | ?             |?          |  ?          |     ?      |
-|?              | ?             |?          |   ?         |     ?      |
-|?              | ?             |?          |   ?         |?           |
-|?              | ?             | ?         |  ?          |  ?         |
-|?              | ?             | ?         |  ?          |?           |
-|?              | ?             |?          |  ?          |?           |
-|           ?   | ?             |?          |  ?          | ?          |
-
+|zigzag         | ?             |1 hit      |   100       |            |
+| spaceBIRD     |    ?          |    1      |  100        |      ?     |
+| HUGESHIP      |    ?          |     ?     |             |      ?     |
+| Robotfromship | ?             |?          |  300        |     ?      |
+|TorretShip(mni)| ?             |?          |   ?         |     ?      |
+|SuicideMine    | ?             |?          |   200       |?           |
+|Suicide        | ?             | 1         |  100        |  ?         |
+|mini-Tank      | ?             | ?         | 300         |?           |
+|hunters        | ?             | 8?        |  300        | The ones that follow you   |
+|hunters boss   | ?             |?          |   300       |same as hunters but in red |
+|EyeSpaceShip   | ?             |?          |  2000       |same as hunters but in red |
+|Boss           | ?             |?          |  2500       |same as hunters but in red |
 
 ## Level 4: Volcano Lair
 
