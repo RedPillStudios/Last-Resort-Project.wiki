@@ -232,4 +232,5 @@ First of all, if we press the button start, the game will begin, from here we wi
 
 
 > [Page of contents](#page-of-contents)
+
 > [Return welcome page](https://github.com/RedPillStudios/Last-Resort-Project/wiki)
