@@ -231,6 +231,11 @@ First of all, if we press the button start, the game will begin, from here we wi
  |  B button        |   It locks the orb in a position |
 
 
+# External links:
+
+
+
+
 > [Page of contents](#page-of-contents)
 
 > [Return welcome page](https://github.com/RedPillStudios/Last-Resort-Project/wiki)
