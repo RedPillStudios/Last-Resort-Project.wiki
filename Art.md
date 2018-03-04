@@ -1,5 +1,6 @@
 # Mood analysis:
-
+ 
+Last Resort is a pixel art game, as all the neo-geo, his art reproduces a far away future where technology has advanced significantly, this can be said, due to all the enemies are futuristic robots and humans that control turrets and spaceships, which shoot lasers beam, rockets, and some other creative projectiles. 
 
 # Sprites:
 
