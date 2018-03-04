@@ -1,3 +1,5 @@
+
+
 # Narrative structure: 
 The history of “LAST RESORT” take us to a faraway future in which the humanity has done incredible technological advances which has allowed to the human race to start the colonization of the space. After the construction of an important space station in the earth, the electronic system of this highly armed space station, suffers a computer attack which exposes all the system to a virus which makes the defence system and the attack system go crazy and try to destroy the earth, also the occupants of this macro station are on the virus side and they attempt to invade the earth. The last hope of the humanity resides in two combat spaceships that will try to destroy the powerful and well-defended central computer. Our heroes (Both players controlling the two spaceships), will have to fight with the army of invaders that try to destroy them to save the central computer station.
 
@@ -144,25 +146,25 @@ The game have five levels in total, let's analyze all of them!
 *Collision layout.
 # Gameplay
 
-The goal of the game is to pass all levels, in concrete 5 of them, and kill the bosses in the end f each level. The player drives a cyber jet and an indestructible robot drone which is use as a shield against small projectiles or as a weapon with multi-directional fire, a concussion launch capabilities. The drone can be controlled to stop and move it in any position around the yet.
-The jet can be upgraded in three different types of firepower and speed, those upgrades are archive collecting powerups.    
+The goal of the game is to pass all levels, in concrete 5 of them, and kill the bosses at the end of each level. The player drives a cyber jet and an indestructible robot drone which is use as a shield against small projectiles or as a weapon with multi-directional fire, a concussion launch capabilities. The drone can be controlled to stop and move it in any position around the yet.
+This one can be upgraded in three different types of firepower and speed, those upgrades are archive collecting powers.    
 
-To start with, we are going to talk about the gameplay on the cyber jet, so let's begin:
 
-(If you want to know more about the mechanics of the enemies check the different levels design where we describe all of them.)
+
 
 ## Control mechanics:
 ### Movement
-When moving the joystick the jet moves around freely, but, with the second level of the ship (when you obtain the cyber robot ball) the cyber robot rotates around the yet as you move, meaning that if you move up, the ball will rotate in the opposite direction, the same rule applies for other directions. At first, it's a little bit difficult to get us to, don't worry it's just a matter of practice !.
+When moving the joystick the jet moves around freely, but, with the second level of the ship (when you obtain the cyber robot ball) the cyber robot rotates around the yet as you move, meaning that if you move up, the ball will rotate in the opposite direction, the same rule applies for other directions. 
 
 There are different enemies, which means, different movements. Some of them will just move in a straight line, as are the first enemies you come across with, the [wasps](##level-1) others like the [rinhos](##level-1) move as sinus function, the [hunters](##level-1) and [suicide](##level-1) which track your position and harass you, the [zig-zag](##level-1), this will move as a simple zigzag movement, and of course, the bosses and mini-bosses, which each one has is own movement mechanic.
 
+(If you want to know more about the mechanics of the enemies check the different levels design where we describe all of them.)
 
 ### Shooting
-We have two type of shoot without counting the [powerups](#powerups), the first and basic, which the jet has as a default. The other shoot will we a projectile, the cyber robot ball, the player has to charge the shoot in order to have more firepower. This second power shoot it's very powerful, can kill almost all the enemies whit a single hit.
+We have two type of shoot without counting the [powerups](#powerups), the first and basic, which the jet has as a default. The other shoot will we a projectile, the cyber robot ball, the player has to charge the shoot in order to have more firepower. This second shoot it's very powerful, can kill almost all the enemies with a single hit.
  
 ### Ship
-The ship can be upgraded along the match, to obtain the different upgrades you only have to pick the 
+The ship can be upgraded along the match, to obtain the different upgrades the players has to pick the 
 powers that are at the level. There are 4 levels:
 
  | Levels|Description|
@@ -173,8 +175,8 @@ powers that are at the level. There are 4 levels:
  |4      |The orb with max.level of lasers/missiles|
 
 ### Powers
-The powers that are distributed in all the game are indispensable if you want to pass the game, here 
-we show you the different types and his characteristics.
+The powers that are distributed in all the game are indispensable if players want to pass the game, here 
+we show the different types and his characteristics.
 
 |Power |Description|
 |:----:|:---------|
@@ -195,18 +197,8 @@ the player get kill, you will lose a life, and start again at the beginning of t
 If the player receives one hit by a shoot of an enemy, crash with a wall or any objects in the game(enemies also)
 you die. On the other hand, some enemies will need more than one hit to get kill, especially the bosses, 
 killing an enemy will grant points to players, depending on the enemy kill the number of points will vary between 
-100-?(5000). At the end of every level the player will see the total score achived, and at the end of the match, the result can be seen in a score list with other players scores. The more points the better you are.
+100-?(5000). At the end of every level the player will see the total score achieved, and at the end of the match, the result can be seen in a score list with other players scores. The more points the players have, higher will be position on the list.
     
-
-
-
-
-* Gameplay: Describe the mechanics of how the player actually plays the game. What rules
-does the game implement? What objects need to be defined, what events need to be raised,
-and what actions are fired for each event? It may be useful to break the objects down into
-subcategories - player character, 'non-player characters' (e.g. 'monsters'), room objects
-(walls, doors), scoring/health objects (treasure, fuel pellets, first aid kits etc.), controller
-objects etc.
 
 # Controls
 
