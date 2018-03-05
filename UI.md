@@ -68,12 +68,12 @@ Then, the credits will start rolling
 
 ## Heads Up Display Analysis
 
-![](https://github.com/RedPillStudios/Last-Resort-Project/blob/UI/Screenshots/Gameplay%20Marked.png)
+![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/UI/Screenshots/Gameplay%20Marked%202.png)
 
-- Green Color: "Life points". Quantity of times that the player's ship can be destroyed before the "Continue?" screen.
+- Green Color: "Life points". Quantity of times that the player's ship can be destroyed before the "Continue?" screen (at the left) and the player's current points.
 - Yellow Color: "Charge bar". Bar to control how strong is the ball thrown (a measurer to a special attack).
 - Blue Color: Amount of credits left.
-- Violet Color:  Number of lives. You have 3 and if you die three times, the continue screen will appear and you will lose the checkpoints and start the stage from the start point **[...]** **//ACLARIR AIXÒ xD (punts de què? Top? del jugador en el moment?...**
+- Violet Color:  Record of points registered by a player (in this case "Ice" with 218 200 points).
 
 ## Screens Navigation Map
 
