@@ -198,7 +198,7 @@ we show the different types and his characteristics.
 | L    |Gives you lasers|
 | G    |Two missiles that fly above and below you|
 | S    |Boost your speed and maneuverability|
-|Z     |will slow you down, careful!!|
+|inverse S    |will slow you down, careful!!|
 
 ### Hit points, score, and lives
 
