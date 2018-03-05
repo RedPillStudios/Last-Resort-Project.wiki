@@ -70,7 +70,7 @@ Then, the credits will start rolling
 
 ![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/UI/Screenshots/Gameplay%20Marked%202.png)
 
-- Green Color: "Life points". Quantity of times that the player's ship can be destroyed before the "Continue?" screen (at the left) and the player's current points.
+- Green Color: Life points, quantity of times that the player's ship can be destroyed before the "Continue?" screen (at the left) and the player's current points (at the right). Those are restarted if you lose all life points.
 - Yellow Color: "Charge bar". Bar to control how strong is the ball thrown (a measurer to a special attack).
 - Blue Color: Amount of credits left.
 - Violet Color:  Record of points registered by a player (in this case "Ice" with 218 200 points).
