@@ -176,8 +176,8 @@ There are different enemies, which means, different movements. Some of them will
 We have two type of shoot without counting the [powerups](#powerups), the first and basic, which the jet has as a default. The other shoot will we a projectile, the cyber robot ball, the player has to charge the shoot in order to have more firepower. This second shoot it's very powerful, can kill almost all the enemies with a single hit.
  
 ### Ship
-The ship can be upgraded along the match, to obtain the different upgrades the players has to pick the 
-powers that are at the level. There are 4 levels:
+The ship can be upgraded along the match, to obtain the different upgrades the players has to pick up the 
+powers that are at the level. There are 4 levels for upgrade:
 
  | Levels|Description|
  |:-----:|:----------|
@@ -187,7 +187,7 @@ powers that are at the level. There are 4 levels:
  |4      |The orb with max.level of lasers/missiles|
 
 ### Powers
-The powers that are distributed in all the game are indispensable if players want to pass the game, here 
+The powers that are distributed in all the game ,are indispensable if players want to pass the game, here 
 we show the different types and his characteristics.
 
 |Power |Description|
@@ -202,14 +202,13 @@ we show the different types and his characteristics.
 
 ### Hit points, score, and lives
 
-
-The player has a determined number of lifes, that are shown in upper-left part of the screen, every time
+The player has a determined number of lifes, which are shown in the upper-left part of the screen, every time
 the player get kill, you will lose a life, and start again at the beginning of the level you are.
 
 If the player receives one hit by a shoot of an enemy, crash with a wall or any objects in the game(enemies also)
-you die. On the other hand, some enemies will need more than one hit to get kill, especially the bosses, 
-killing an enemy will grant points to players, depending on the enemy kill the number of points will vary between 
-100-?(5000). At the end of every level the player will see the total score achieved, and at the end of the match, the result can be seen in a score list with other players scores. The more points the players have, higher will be position on the list.
+you die. On the other hand, some enemies will need more than one hit to get kill, especially the bosses. 
+Killing an enemy will grant points to players, depending on the enemy kill the number of points will vary between 
+100-?(5000) and at the end of every level the player will see the total score achieved, and at the end of the whole match, the result can be seen in a score list with other players scores. The more points the players have, higher will be the position of the player on the list.
     
 
 # Controls
@@ -220,7 +219,7 @@ With four simple buttons, we are able to play Last Resort!, which are:
 * Joystick 
 * Two buttons(A and B).
 
-First of all, if we press the button start, the game will begin, from here we will just use the joystick to move around with our jet and along with the movement of the jet, the rotation of the orb will we trigger, remember the game mechanics!, then, enemies will come to kill us, so in order to destroy them we have to press the A button, which will allow us to shot(holding A will charge the cyber ball, the when you stop pressing the button the ball will be thrown). Finally, if we want to lock the orb we just have to press the second and last button, the B one.
+First of all, if the player presses the button start, the game will begin, from here the user will just use the joystick to move around with the jet and along with this movement , the rotation of the orb will we trigger. Enemies will come to kill the player, so in order to destroy them,players have to press the A button, which will allow us to shot(holding A will charge the cyber ball, the when stop pressing the button the ball will be thrown). Finally, if the player wants to lock the orb he/she just have to press the second and last button, the B one.
 
 
 ![](https://stopxwhispering.files.wordpress.com/2013/03/neo-geo-x-gold-limited-edition-arcade-joystick.jpg)
