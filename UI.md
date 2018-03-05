@@ -36,7 +36,7 @@ From the main gameplay screen, it appears the following screen if the ship of th
 
 ![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/6efb959fd3f1f2e9ea709ffd9ddf73fda58b8f83/Screenshots/Captura%20de%20pantalla%20(47).png)
 
-As we said, if the player is not able to continue from the previous screen, a "GAME OVER" will apear before being redirected to the high scores table. GAME OVER screen also apears after the credits when the player wins the entire game. **//CREC QUE TAMBÉ APAREIXEN DESPRÉS DEL MENÚ**
+As we said, if the player is not able to continue from the previous screen, a "GAME OVER" will apear before being redirected to the high scores table. GAME OVER screen also apears after the credits when the player wins the entire game. **//CREC QUE TAMBÉ APAREIXEN DESPRÉS DEL MENÚ (EL RANKING)**
 
 ![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/6efb959fd3f1f2e9ea709ffd9ddf73fda58b8f83/Screenshots/Captura%20de%20pantalla%20(53).png)
 
@@ -52,7 +52,7 @@ If the level is passed, it will appear the "Stage Completed" screen before the n
 
 ![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/UI/Screenshots/Captura%20de%20pantalla%20(66)%20-%20copia.png)
 
-After completing the entire game, the story is coming to an end and this little final (2 Text Screens) will show up.
+After completing the entire game, the story is coming to an end and this little final will show up.
 
 ![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/UI/Screenshots/Captura%20de%20pantalla%20(73).png)
 
@@ -62,21 +62,11 @@ Then, the credits will start rolling
 
 ![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/UI/Screenshots/Captura%20de%20pantalla%20(76).png)
 
-![](77-)
-
 ![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/UI/Screenshots/Captura%20de%20pantalla%20(84).png)
-
-![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/UI/Screenshots/Captura%20de%20pantalla%20(85).png)
-
-![](86-)
-
-![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/UI/Screenshots/Captura%20de%20pantalla%20(88).png)
 
 ![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/UI/Screenshots/Captura%20de%20pantalla%20(89).png)
 
-![]()
-
-## Game User Interface Analysis
+## Heads Up Display Analysis
 
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/UI/Screenshots/Gameplay%20Marked.png)
 
@@ -84,3 +74,9 @@ Then, the credits will start rolling
 - Yellow Color: "Charge bar". Bar to control how strong is the ball thrown (a measurer to a special attack).
 - Blue Color: Amount of credits left.
 - Violet Color:  Number of lives. You have 3 and if you die three times, the continue screen will appear and you will lose the checkpoints and start the stage from the start point **[...]** **//ACLARIR AIXÒ xD (punts de què? Top? del jugador en el moment?...**
+
+## Screens Navigation Map
+
+Finally, you can see the screen flow (or navigation map) in the next image. Also, you can see the pdf [here](https://github.com/RedPillStudios/Last-Resort-Project/blob/UI/Navigation%20Map/NewProject.pdf). We recommend you to download the pdf as there are some screens clickable.
+
+![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/UI/Navigation%20Map/PNGs/All%20Together.png)
