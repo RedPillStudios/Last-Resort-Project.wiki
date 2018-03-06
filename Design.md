@@ -22,15 +22,15 @@ The game have five levels in total, let's analyze all of them!
 ### Items(power-Up's)
 
 | Sprites       | Name          |Points | Description | 
-| ------------- |:-------------:|:-----:|:------------|
+| :------------:|:-------------:|:-----:|:------------|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/L_PowerUP.gif)               |    L power    |   -   |Provides to the player laser beams| 
-|               |    S power    |   -   |Provides to the player a speed boost|
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/speedSprite.png)               |    S power    |   -   |Provides to the player a speed boost|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/G_PowerUP.gif)               |    G power    |   -   |Provides to the player two flying missiles|
  
 ### Enemies
 
 | Sprites       | Name          |Hits       | points      | description|
-| ------------- |:--------------|:---------:|:-----------:|:-----------|
+|:-------------:|:--------------|:---------:|:-----------:|:-----------|
 |               |    Cars       |     1     |             |            | 
 |               | 1 mini boss   |     ?     |  1000       |            |
 |               |    Wasp       |     1     |   100       |            |
@@ -47,15 +47,15 @@ The game have five levels in total, let's analyze all of them!
 ### Items(power-Up's)
 
 | Sprites       | Name          |Points | Description | 
-| ------------- |:-------------:|:-----:|:------------|
+|:-------------:|:-------------:|:-----:|:------------|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/L_PowerUP.gif)               |    L power    |   -   |Provides to the player laser beams| 
-|               |    S power    |   -   |Provides to the player a speed boost|
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/speedSprite.png)               |    S power    |   -   |Provides to the player a speed boost|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/H_Power_Up.gif)               |    H power    |   -   |Provides to the player with clusters missiles|
 
 ### Enemies
 
 | Sprites       | Name          |Hits       | points      | description|
-| ------------- |:--------------|:---------:|:-----------:|:-----------|
+|:-------------:|:--------------|:---------:|:-----------:|:-----------|
 |               |    Wasp       |     1     |   100       |            |
 |               | rinos         |1 hit ball/?|   300      |            |
 |               | zigzag        |1 hit      |   100       |            |
@@ -74,16 +74,16 @@ The game have five levels in total, let's analyze all of them!
 ### Items(power-Up's)
 
 | Sprites       | Name          |Points | Description | 
-| ------------- |:-------------:|:-----:|:------------|
+|:-------------:|:-------------:|:-----:|:------------|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/L_PowerUP.gif)               |    L power    |   -   |Provides to the player laser beams| 
-|               |    S power    |   -   |Provides to the player a speed boost|
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/speedSprite.png)               |    S power    |   -   |Provides to the player a speed boost|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/H_Power_Up.gif)               |    H power    |   -   |Provides to the player with clusters missiles|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/G_PowerUP.gif)               |    G power    |   -   |Provides to the player two flying missiles|
 
 ### Enemies
 
 | Sprites       | Name          |Hits       | points      | description|
-| ------------- |:--------------|:---------:|:-----------:|:-----------|
+|:-------------:|:--------------|:---------:|:-----------:|:-----------|
 |               |zigzag         |1 hit      |   100       |            |
 |               | spaceBIRD     |    1      |  100        |      ?     |
 |               | HUGESHIP      |     ?     |             |      ?     |
@@ -102,9 +102,9 @@ The game have five levels in total, let's analyze all of them!
 ### Items(power-Up's)
 
 | Sprites       | Name          |Points | Description | 
-| ------------- |:-------------:|:-----:|:------------|
+|:-------------:|:-------------:|:-----:|:------------|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/L_PowerUP.gif)               |   Power L     |   -   |?            | 
-|               |   Speed bost  |   -   |?            | 
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/speedSprite.png)               |   Speed bost  |   -   |?            | 
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/H_Power_Up.gif)               |    PowerH     |   -   |?            |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/G_PowerUP.gif)               |   PowerG      |   -   |?            |
 |               |  inverse S    |   -   |?            |
@@ -112,7 +112,7 @@ The game have five levels in total, let's analyze all of them!
 ### Enemies
 
 | Sprites       | Name          |Hits       | points      | description|
-| ------------- |:------------- |:---------:|:-----------:|:-----------|
+|:-------------:|:------------- |:---------:|:-----------:|:-----------|
 |  ?            |  Walkers      |  1        |    100      |      ?     | 
 | ?             |  spiders      |   1       | 200         |      ?     |
 | ?             |   RockCannon  |    -      | -           |      ?     |
@@ -134,8 +134,8 @@ The game have five levels in total, let's analyze all of them!
 ### Items(power-Up's)
 
 | Sprites       | Name          |Points | Description | 
-| ------------- |:-------------:|:-----:|:------------|
-|               |   Speed bost  |   -   |?            | 
+|:-------------:|:-------------:|:-----:|:------------|
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/speedSprite.png)               |   Speed bost  |   -   |?            | 
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/H_Power_Up.gif)               |    PowerH     |   -   |?            |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/G_PowerUP.gif)               |   PowerG      |   -   |?            |
 |               |  inverse S    |   -   |?            |
@@ -143,7 +143,7 @@ The game have five levels in total, let's analyze all of them!
 ### Enemies
 
 | Sprites       | Name          |Hits       | points      | description|
-| ------------- |:--------------|:---------:|:-----------:|:-----------|
+|:-------------:|:--------------|:---------:|:-----------:|:-----------|
 |               | zigzag        |1 hit      |   100       |            |
 | ?             |SpaceShipTorret|     ?     |  300        |      ?     |
 | ?             |SpaceShip      |     ?     |  ?          |      ?     |
