@@ -70,7 +70,6 @@ Neo-Geo AES Memory Card
 
 The arcade version of hardware is named MVS (Multi Video System), capable of loading up to 6 slots in the same machine. On the other hand, the console version of hardware is called AES (Advanced Entertainment System). Both can execute identical machine code, the difference was the price, and a pinout preventing the arcade machines operators from buying a cheaper home version.
 
-![](https://lh3.googleusercontent.com/OvAO1MPlekM1jad0OMytXYJLjzHNKlTxF4Kd7uToTsqjizuGgtECyHVAcSuBcMlesGOo=s85)
 ![](https://www.ingame.de/wp-content/blogs.dir/1/files/2016/01/Neo-Geo-AES-Console-Set.jpg)
 
 # History of the game
