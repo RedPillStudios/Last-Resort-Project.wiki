@@ -30,7 +30,6 @@ Katakis, similar to R-Type, has, multiple levels, power-ups and final bosses at 
 ![](https://upload.wikimedia.org/wikipedia/en/thumb/4/4e/Katakis_Coverart.png/200px-Katakis_Coverart.png)
 ![](http://www.shmups.com/reviews/katakisc64/katakis052.gif)
 
-
 # Technical Profile
 
 All the information below is substracted from Neo Geo System wikipedia's page, both in [English](https://en.wikipedia.org/wiki/Neo_Geo_(system)) and [Spanish](https://es.wikipedia.org/wiki/Neo-Geo). We have used the technical profile for the Neo Geo system as is the supposed console that we are developing for and the first one for which the game was released. There's also a later release for [Neo Geo CD](https://en.wikipedia.org/wiki/Neo_Geo_CD) and also ports to different modern consoles. We'll see it later.
