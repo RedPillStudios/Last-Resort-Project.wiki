@@ -22,7 +22,7 @@ The game have five levels in total, let's analyze all of them!
 ### Items(power-Up's)
 
 | Sprites       | Name          |Points | Description | 
-| ------------- |:-------------:|:-----:| -----------:|
+| ------------- |:-------------:|:-----:|:------------|
 |               |    L power    |   -   |Provides to the player laser beams| 
 |               |    S power    |   -   |Provides to the player a speed boost|
 |               |    G power    |   -   |Provides to the player two flying missiles|
@@ -218,7 +218,7 @@ The player has a determined number of lifes, which are shown in the upper-left p
 the player get kill, you will lose a life, and start again at the beginning of the level you are.
 
 If the player receives one hit by a shoot of an enemy, crash with a wall or any objects in the game(enemies also)
-you die. On the other hand, some enemies will need more than one hit to get kill, especially the bosses. 
+you die. On the other hand, some enemies will need more than one hit to kill them, especially the bosses. 
 Killing an enemy will grant points to players, depending on the enemy kill the number of points will vary between 
 100-?(5000) and at the end of every level the player will see the total score achieved, and at the end of the whole match, the result can be seen in a score list with other players scores. The more points the players have, higher will be the position of the player on the list.
     
