@@ -102,6 +102,13 @@ There had been some ports to consoles, as we said, to Neo-Geo systems(Neo-Geo CD
 
 ### External links:
 
+All the links of the web pages to which we have gone to substract information are in the own text above (all the words with a link contains a source of information). Apart of Wikipedia, not only to gather information but to counteract the own wikipedia, we have also used the next pages (they might not be in the text above, so we attach them here):
+
+*SNK Wiki of [Last Resort](http://snk.wikia.com/wiki/Last_Resort)
+
+*GiantBomb Page of [Last Resort](https://www.giantbomb.com/last-resort/3030-13714), [Neo Geo](https://www.giantbomb.com/neo-geo/3045-25/) and [Neo Geo CD](https://www.giantbomb.com/neo-geo-cd/3045-59/)
+
+*Arcade History page of [Last Resort](https://www.arcade-history.com/?n=last-resort&page=detail&id=1361)
 
 ***
 
