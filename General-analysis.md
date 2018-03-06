@@ -46,27 +46,19 @@ Neo-Geo AES Memory Card
 
 **Sound:** Sound chip [Yamaha YM2610](https://en.wikipedia.org/wiki/Yamaha_YM2610) working also with [Yamaha YM3016](https://es.wikipedia.org/wiki/Yamaha_YM3016) sound chip.
 
+**Original resolution (Neo-Geo CD):** 320x224 in mode [NTSC](https://www.adobe.com/devnet/flash/learning_guide/video/part06.html) and 320x256 in mode [PAL](https://www.adobe.com/devnet/flash/learning_guide/video/part06.html) (two systems of analog TV).
 
+**Aspect:** 4:3.
 
-
-## Original resolution (Neo-Geo CD):
-- 320x224 in mode [NTSC](https://www.adobe.com/devnet/flash/learning_guide/video/part06.html) and 320x256 in mode [PAL](https://www.adobe.com/devnet/flash/learning_guide/video/part06.html) (two systems of analog TV).
-- Aspect: 4:3.
 ## Sprites :
-### Maximun sprites simultaneously in screen:
-- 390
-### Size:
-- Minimun size: 1x2.
-- Maximun size: 16x512.
-## Frames per second:
+**Maximum sprites simultaneously in screen:** 390
+**Size:** 1x2 (minimum) 16x512 (maximum)
 
-## Colors:
--  65,536 (16-bit) (not RGB565, but RGB666, where the lowest bit of each channel is shared with one bit)
+**Frames per second:**
 
-## Power:
-- DC 9 V adapter - 5 W 
+**Colors:** 65,536 (16-bit)
 
-
+**Power:** DC 9 V adapter - 5 W 
 
 ## Operative system: 
 ### 1st: MVS system developed by [IBM]( https://en.wikipedia.org/wiki/IBM) and was used in: [Image](https://es.wikipedia.org/wiki/Neo-Geo#/media/File:Neogeoguts.JPG)
