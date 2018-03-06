@@ -50,15 +50,15 @@ Neo-Geo AES Memory Card
 
 **Aspect:** 4:3.
 
-## Sprites :
-**Maximum sprites simultaneously in screen:** 390
-**Size:** 1x2 (minimum) 16x512 (maximum)
-
 **Frames per second:**
 
 **Colors:** 65,536 (16-bit)
 
 **Power:** DC 9 V adapter - 5 W 
+
+**Maximum sprites simultaneously in screen:** 390
+
+**Sprites Size:** 1x2 (minimum) 16x512 (maximum)
 
 ## Operative system: 
 ### 1st: MVS system developed by [IBM]( https://en.wikipedia.org/wiki/IBM) and was used in: [Image](https://es.wikipedia.org/wiki/Neo-Geo#/media/File:Neogeoguts.JPG)
