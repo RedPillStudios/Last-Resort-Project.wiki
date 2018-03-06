@@ -30,7 +30,7 @@ The game have five levels in total, let's analyze all of them!
 ### Enemies
 
 | Sprites       | Name          |Hits       | points      | description|
-| ------------- |:-------------:|:---------:|:-----------:|-----------:|
+| ------------- |:--------------|:---------:|:-----------:|:-----------|
 |               |    Cars       |     1     |             |            | 
 |               | 1 mini boss   |     ?     |  1000       |            |
 |               |    Wasp       |     1     |   100       |            |
@@ -47,7 +47,7 @@ The game have five levels in total, let's analyze all of them!
 ### Items(power-Up's)
 
 | Sprites       | Name          |Points | Description | 
-| ------------- |:-------------:|:-----:| -----------:|
+| ------------- |:-------------:|:-----:|:------------|
 |               |    L power    |   -   |Provides to the player laser beams| 
 |               |    S power    |   -   |Provides to the player a speed boost|
 |               |    H power    |   -   |Provides to the player with clusters missiles|
@@ -55,7 +55,7 @@ The game have five levels in total, let's analyze all of them!
 ### Enemies
 
 | Sprites       | Name          |Hits       | points      | description|
-| ------------- |:-------------:|:---------:|:-----------:|-----------:|
+| ------------- |:--------------|:---------:|:-----------:|:-----------|
 |               |    Wasp       |     1     |   100       |            |
 |               | rinos         |1 hit ball/?|   300      |            |
 |               | zigzag        |1 hit      |   100       |            |
@@ -74,7 +74,7 @@ The game have five levels in total, let's analyze all of them!
 ### Items(power-Up's)
 
 | Sprites       | Name          |Points | Description | 
-| ------------- |:-------------:|:-----:| -----------:|
+| ------------- |:-------------:|:-----:|:------------|
 |               |    L power    |   -   |Provides to the player laser beams| 
 |               |    S power    |   -   |Provides to the player a speed boost|
 |               |    H power    |   -   |Provides to the player with clusters missiles|
@@ -83,7 +83,7 @@ The game have five levels in total, let's analyze all of them!
 ### Enemies
 
 | Sprites       | Name          |Hits       | points      | description|
-| ------------- |:-------------:|:---------:|:-----------:|-----------:|
+| ------------- |:--------------|:---------:|:-----------:|:-----------|
 |               |zigzag         |1 hit      |   100       |            |
 |               | spaceBIRD     |    1      |  100        |      ?     |
 |               | HUGESHIP      |     ?     |             |      ?     |
@@ -102,7 +102,7 @@ The game have five levels in total, let's analyze all of them!
 ### Items(power-Up's)
 
 | Sprites       | Name          |Points | Description | 
-| ------------- |:-------------:|:-----:| -----------:|
+| ------------- |:-------------:|:-----:|:------------|
 |               |   Power L     |   -   |?            | 
 |               |   Speed bost  |   -   |?            | 
 |               |    PowerH     |   -   |?            |
@@ -112,7 +112,7 @@ The game have five levels in total, let's analyze all of them!
 ### Enemies
 
 | Sprites       | Name          |Hits       | points      | description|
-| ------------- |:-------------:|:---------:|:-----------:|-----------:|
+| ------------- |:------------- |:---------:|:-----------:|:-----------|
 |  ?            |  Walkers      |  1        |    100      |      ?     | 
 | ?             |  spiders      |   1       | 200         |      ?     |
 | ?             |   RockCannon  |    -      | -           |      ?     |
@@ -134,7 +134,7 @@ The game have five levels in total, let's analyze all of them!
 ### Items(power-Up's)
 
 | Sprites       | Name          |Points | Description | 
-| ------------- |:-------------:|:-----:| -----------:|
+| ------------- |:-------------:|:-----:|:------------|
 |               |   Speed bost  |   -   |?            | 
 |               |    PowerH     |   -   |?            |
 |               |   PowerG      |   -   |?            |
@@ -143,7 +143,7 @@ The game have five levels in total, let's analyze all of them!
 ### Enemies
 
 | Sprites       | Name          |Hits       | points      | description|
-| ------------- |:-------------:|:---------:|:-----------:|-----------:|
+| ------------- |:--------------|:---------:|:-----------:|:-----------|
 |               | zigzag        |1 hit      |   100       |            |
 | ?             |SpaceShipTorret|     ?     |  300        |      ?     |
 | ?             |SpaceShip      |     ?     |  ?          |      ?     |
