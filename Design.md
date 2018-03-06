@@ -25,7 +25,7 @@ The game have five levels in total, let's analyze all of them!
 | ------------- |:-------------:|:-----:|:------------|
 |               |    L power    |   -   |Provides to the player laser beams| 
 |               |    S power    |   -   |Provides to the player a speed boost|
-|               |    G power    |   -   |Provides to the player two flying missiles|
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/G_PowerUP.gif)               |    G power    |   -   |Provides to the player two flying missiles|
  
 ### Enemies
 
@@ -50,7 +50,7 @@ The game have five levels in total, let's analyze all of them!
 | ------------- |:-------------:|:-----:|:------------|
 |               |    L power    |   -   |Provides to the player laser beams| 
 |               |    S power    |   -   |Provides to the player a speed boost|
-|               |    H power    |   -   |Provides to the player with clusters missiles|
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/H_Power_Up.gif)               |    H power    |   -   |Provides to the player with clusters missiles|
 
 ### Enemies
 
@@ -77,8 +77,8 @@ The game have five levels in total, let's analyze all of them!
 | ------------- |:-------------:|:-----:|:------------|
 |               |    L power    |   -   |Provides to the player laser beams| 
 |               |    S power    |   -   |Provides to the player a speed boost|
-|               |    H power    |   -   |Provides to the player with clusters missiles|
-|               |    G power    |   -   |Provides to the player two flying missiles|
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/H_Power_Up.gif)               |    H power    |   -   |Provides to the player with clusters missiles|
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/G_PowerUP.gif)               |    G power    |   -   |Provides to the player two flying missiles|
 
 ### Enemies
 
@@ -105,8 +105,8 @@ The game have five levels in total, let's analyze all of them!
 | ------------- |:-------------:|:-----:|:------------|
 |               |   Power L     |   -   |?            | 
 |               |   Speed bost  |   -   |?            | 
-|               |    PowerH     |   -   |?            |
-|               |   PowerG      |   -   |?            |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/H_Power_Up.gif)               |    PowerH     |   -   |?            |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/G_PowerUP.gif)               |   PowerG      |   -   |?            |
 |               |  inverse S    |   -   |?            |
 
 ### Enemies
@@ -136,8 +136,8 @@ The game have five levels in total, let's analyze all of them!
 | Sprites       | Name          |Points | Description | 
 | ------------- |:-------------:|:-----:|:------------|
 |               |   Speed bost  |   -   |?            | 
-|               |    PowerH     |   -   |?            |
-|               |   PowerG      |   -   |?            |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/H_Power_Up.gif)               |    PowerH     |   -   |?            |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/G_PowerUP.gif)               |   PowerG      |   -   |?            |
 |               |  inverse S    |   -   |?            |
 
 ### Enemies
