@@ -70,8 +70,8 @@ Neo-Geo AES Memory Card
 
 The arcade version of hardware is named MVS (Multi Video System), capable of loading up to 6 slots in the same machine. On the other hand, the console version of hardware is called AES (Advanced Entertainment System). Both can execute identical machine code, the difference was the price, and a pinout preventing the arcade machines operators from buying a cheaper home version.
 
-![](https://es.wikipedia.org/wiki/Neo-Geo#/media/File:Neo_Geo_full_on.png)
-![](https://es.wikipedia.org/wiki/Neo-Geo#/media/File:Neo-Geo-AES-Console-Set.png)
+![](https://lh3.googleusercontent.com/OvAO1MPlekM1jad0OMytXYJLjzHNKlTxF4Kd7uToTsqjizuGgtECyHVAcSuBcMlesGOo=s85)
+![](https://www.ingame.de/wp-content/blogs.dir/1/files/2016/01/Neo-Geo-AES-Console-Set.jpg)
 
 # History of the game
 
@@ -86,7 +86,6 @@ Last resort was released at first for the arcade machines and Neo Geo systems, a
 There are also two ports for PS2, PSP and Wii (in Australia was only available in PS2) published worldwide in 2008, the [SNK Arcade Classics Vol. 1](https://en.wikipedia.org/wiki/SNK_Arcade_Classics_Vol._1) and for PS4, Xbox One and Nintendo Switch released, also worldwide, in 2017.
 
 All the game versions and ports released were released in the different countries mentioned in the same moment more or less but, as maximum with some months of difference (exept the Neo Geo CD version).
-
 
 ![](https://www.arcadeworks.net/image/data/original_neo_geo_arcade_machine.jpg)
 
