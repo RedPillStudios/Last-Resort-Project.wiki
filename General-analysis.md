@@ -9,6 +9,8 @@
 
 4.[History of the game](#history-of-the-game)
 
+5.[External Links](#external-links)
+
 # Genre
 
 [Last Resort](https://en.wikipedia.org/wiki/Last_Resort_(video_game)) is a sci-fi horizontally scrolling [Shoot 'em up](http://gaming.wikia.com/wiki/Shoot_%27em_up_video_games) game, which means that the character moves forward automatically (in a horizontal direction in this case) - usually in a spaceship or any kind of flying vehicle - while shooting large numbers of enemies and dodging their attacks. This type of genre requires reflexes, fast answers and memorize levels and enemy behavior.
@@ -88,7 +90,7 @@ All the game versions and ports released were released in the different countrie
 
 ![](https://www.arcadeworks.net/image/data/original_neo_geo_arcade_machine.jpg)
 
-### External links:
+# External links:
 
 All the links of the web pages to which we have gone to substract information are in the own text above (all the words with a link contains a source of information). Apart of Wikipedia, not only to gather information but to counteract the own wikipedia, we have also used the next pages (they might not be in the text above, so we attach them here):
 
