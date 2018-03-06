@@ -22,7 +22,7 @@ As soon as there are enought coins to play, after pressing the shoot (or main) b
 
 ### In Game Screens
 
-After the tutorial, by pressing the shooting button, an introductory video will show up to make the player feel how the action starts. When the game starts, if a second player wants to play, he just have to introduce a coin and he will enter the game with his mate.
+After the tutorial, an introductory video will show up to make the player feel how the action starts. When the game starts, if a second player wants to play, he just have to introduce a coin and he will enter the game with his mate. With two players, nothing changes, only that there are 2 ships controlled by the users.
 
 ![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/6efb959fd3f1f2e9ea709ffd9ddf73fda58b8f83/Screenshots/Captura%20de%20pantalla%20(37).png)
 
