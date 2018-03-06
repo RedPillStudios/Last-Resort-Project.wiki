@@ -23,24 +23,24 @@ The game have five levels in total, let's analyze all of them!
 
 | Sprites       | Name          |Points | Description | 
 | ------------- |:-------------:|:-----:| -----------:|
-|   power up L  |    L power    |   -   |Provides to the player laser beams| 
-|     speed     |    S power    |   -   |Provides to the player a speed boost|
-|   power up G  |    G power    |   -   |Provides to the player two flying missiles|
+|               |    L power    |   -   |Provides to the player laser beams| 
+|               |    S power    |   -   |Provides to the player a speed boost|
+|               |    G power    |   -   |Provides to the player two flying missiles|
  
 ### Enemies
 
 | Sprites       | Name          |Hits       | points      | description|
 | ------------- |:-------------:|:---------:|:-----------:|-----------:|
-|  Cars         |    Cars       |     1     |             |            | 
-| 1 mini boss   |    ?          |     ?     |  1000       |            |
-|  wasp         |    ?          |     1     |   100       |            |
-|dinos          | ?             |1 hit ball/?|   300      |            |
-|zigzag         | ?             |1 hit      |   100       |            |
-|suicide        | ?             |1 hit      |   100       |The grey ones which disapear|
-|Tank           | ?             | ?         |   2000      |  2nd mini boss|
-|hunters        | ?             | 8?        |  300        | The ones that follow you   |
-|hunters boss   | ?             |?          |   300      |same as hunters but in red |
-|final boss     | ?             |?          |   5000     | end boss level           |
+|               |    Cars       |     1     |             |            | 
+|               | 1 mini boss   |     ?     |  1000       |            |
+|               |    Wasp       |     1     |   100       |            |
+|               | rinos         |1 hit ball/?|   300      |            |
+|               | zigzag        |1 hit      |   100       |            |
+|               |suicide        |1 hit      |   100       |The grey ones which disapear|
+|               | Tank          | ?         |   2000      |  2nd mini boss|
+|               |hunters        | 8?        |  300        | The ones that follow you   |
+|               | hunters boss  |?          |   300      |same as hunters but in red |
+|               | final boss    |?          |   5000     | end boss level           |
 
 ## Level 2: Flooded Wasteland
 
@@ -48,26 +48,26 @@ The game have five levels in total, let's analyze all of them!
 
 | Sprites       | Name          |Points | Description | 
 | ------------- |:-------------:|:-----:| -----------:|
-|   Power H     |    ?          |   -   |?            | 
-| Power L       |   ?           |   -   |?            | 
-|  Speed bost   |    ?          |   -   |?            |
+|               |    L power    |   -   |Provides to the player laser beams| 
+|               |    S power    |   -   |Provides to the player a speed boost|
+|               |    H power    |   -   |Provides to the player with clusters missiles|
 
 ### Enemies
 
 | Sprites       | Name          |Hits       | points      | description|
 | ------------- |:-------------:|:---------:|:-----------:|-----------:|
-|  wasp         |    ?          |     1     |   100       |            |
-|dinos          | ?             |1 hit ball/?|   300      |            |
-|zigzag         | ?             |1 hit      |   100       |            |
-|EnemyShip(human| ?             |1          |  100        |     ?      |
-|EnemyShip2(brown| ?            |1?         |   100?      |     ?      |
-|worm           | ?             |?          |   1000      |?           |
-|RotatorsPlat.  | ?             | ?         |  100        |  ?         |
-|minTurrets     | ?             | ?         |  100        |?           |
-|hunters boss   | ?             |?          |   300       |same as hunters but in red |
-|mini-Tank   | ?             |?          |  300        | ?          |
-| boss protectors| ?             |?          |  ?         |enemies which a aside the boss(two)|
-|final boss     | ?             |?          |   1500      | end boss level           |
+|               |    Wasp       |     1     |   100       |            |
+|               | rinos         |1 hit ball/?|   300      |            |
+|               | zigzag        |1 hit      |   100       |            |
+|               |EnemyShip(human |1          |  100        |     ?      |
+|               |EnemyShip2(brown|1?         |   100?      |     ?      |
+|               | worm          |?          |   1000      |?           |
+|               |RotatorsPlat.  | ?         |  100        |  ?         |
+|               | minTurrets    | ?         |  100        |?           |
+|               | hunters boss  |?          |   300      |same as hunters but in red |
+|               |mini-Tank      |?          |  300        | ?          |
+|               |boss protectors|?          |  ?         |enemies which a aside the boss(two)|
+|               |final boss     |?          |   1500      | end boss level           |
 
 ## Level 3: Cave Lair
 
@@ -75,27 +75,27 @@ The game have five levels in total, let's analyze all of them!
 
 | Sprites       | Name          |Points | Description | 
 | ------------- |:-------------:|:-----:| -----------:|
-| Power L           |    ?          |   -   |?            | 
-| Power H       |   ?           |   -   |?            | 
-| Power G       |    ?          |   -   |?            |
-| Speed boost   |    ?          |   -   |?            |
+|               |    L power    |   -   |Provides to the player laser beams| 
+|               |    S power    |   -   |Provides to the player a speed boost|
+|               |    H power    |   -   |Provides to the player with clusters missiles|
+|               |    G power    |   -   |Provides to the player two flying missiles|
 
 ### Enemies
 
 | Sprites       | Name          |Hits       | points      | description|
 | ------------- |:-------------:|:---------:|:-----------:|-----------:|
-|zigzag         | ?             |1 hit      |   100       |            |
-| spaceBIRD     |    ?          |    1      |  100        |      ?     |
-| HUGESHIP      |    ?          |     ?     |             |      ?     |
-| Robotfromship | ?             |?          |  300        |     ?      |
-|TorretShip(mni)| ?             |?          |   ?         |     ?      |
-|SuicideMine    | ?             |?          |   200       |?           |
-|Suicide        | ?             | 1         |  100        |  ?         |
-|mini-Tank      | ?             | ?         | 300         |?           |
-|hunters        | ?             | 8?        |  300        | The ones that follow you   |
-|hunters boss   | ?             |?          |   300       |same as hunters but in red |
-|EyeSpaceShip   | ?             |?          |  2000       |same as hunters but in red |
-|Boss           | ?             |?          |  2500       |same as hunters but in red |
+|               |zigzag         |1 hit      |   100       |            |
+|               | spaceBIRD     |    1      |  100        |      ?     |
+|               | HUGESHIP      |     ?     |             |      ?     |
+|               | Robotfromship |?          |  300        |     ?      |
+|               |TorretShip(mni)|?          |   ?         |     ?      |
+|               |SuicideMine    |?          |   200       |?           |
+|               |Suicide        | 1         |  100        |  ?         |
+|               |mini-Tank      | ?         | 300         |?           |
+|               |hunters        | 8?        |  300        | The ones that follow you   |
+|               |hunters boss   |?          |   300       |same as hunters but in red |
+|               |EyeSpaceShip   |?          |  2000       |            |
+|               |Boss           |?          |  2500       |            |
 
 ## Level 4: Volcano Lair
 
@@ -103,56 +103,68 @@ The game have five levels in total, let's analyze all of them!
 
 | Sprites       | Name          |Points | Description | 
 | ------------- |:-------------:|:-----:| -----------:|
-|   ?           |    ?          |   -   |?            | 
-|     ?         |   ?           |   -   |?            | 
-|   ?           |    ?          |   -   |?            |
+|               |   Power L     |   -   |?            | 
+|               |   Speed bost  |   -   |?            | 
+|               |    PowerH     |   -   |?            |
+|               |   PowerG      |   -   |?            |
+|               |  inverse S    |   -   |?            |
 
 ### Enemies
 
 | Sprites       | Name          |Hits       | points      | description|
 | ------------- |:-------------:|:---------:|:-----------:|-----------:|
-|  ?            |    ?          |    ?      |             |      ?     | 
-| ?             |    ?          |     ?     |  ?          |      ?     |
-| ?             |    ?          |     ?     |  ?          |      ?     |
-|?              | ?             |?          |  ?          |     ?      |
-|?              | ?             |?          |   ?         |     ?      |
-|?              | ?             |?          |   ?         |?           |
-|?              | ?             | ?         |  ?          |  ?         |
-|?              | ?             | ?         |  ?          |?           |
-|?              | ?             |?          |  ?          |?           |
-|           ?   | ?             |?          |  ?          | ?          |
-
+|  ?            |  Walkers      |  1        |    100      |      ?     | 
+| ?             |  spiders      |   1       | 200         |      ?     |
+| ?             |   RockCannon  |    -      | -           |      ?     |
+|?              | Brain         |?          |  100        |     ?      |
+|?              | Space birds   |?          |   ?         |     ?      |
+|?              | Stick Blockers|?          |   ?         |?           |
+|?              | Stone Blockers| ?         |  ?          |  ?         |
+|               | zigzag        |1 hit      |   100       |            |
+|               |hunters        | 8?        |  300        | The ones that follow you   |
+|               | Suicide       | 1         |  100        |  ?         |
+|               | rinos         |1 hit ball/?|   300      |            |
+|               | hunters boss  |?          |   300       |same as hunters but in red |
+|?              | Boss          |?          | 2500        |?           |
+|           ?   | mini-boss     |-          |  -          |tree cannons|
+|           ?   | Boss capsules |?          |  ?          |   weak pointz of the boss        |
+|           ?   | Boss capsules 2 |?        |  ?        |     weak pointz of the boss          |
 ## Level 5: Outer Space
 
 ### Items(power-Up's)
 
 | Sprites       | Name          |Points | Description | 
 | ------------- |:-------------:|:-----:| -----------:|
-|   ?           |    ?          |   -   |?            | 
-|     ?         |   ?           |   -   |?            | 
-|   ?           |    ?          |   -   |?            |
+|               |   Speed bost  |   -   |?            | 
+|               |    PowerH     |   -   |?            |
+|               |   PowerG      |   -   |?            |
+|               |  inverse S    |   -   |?            |
 
 ### Enemies
 
 | Sprites       | Name          |Hits       | points      | description|
 | ------------- |:-------------:|:---------:|:-----------:|-----------:|
-|  ?            |    ?          |    ?      |             |      ?     | 
-| ?             |    ?          |     ?     |  ?          |      ?     |
-| ?             |    ?          |     ?     |  ?          |      ?     |
-|?              | ?             |?          |  ?          |     ?      |
-|?              | ?             |?          |   ?         |     ?      |
-|?              | ?             |?          |   ?         |?           |
-|?              | ?             | ?         |  ?          |  ?         |
-|?              | ?             | ?         |  ?          |?           |
-|?              | ?             |?          |  ?          |?           |
-|           ?   | ?             |?          |  ?          | ?          |
-
-
- 
-
-
-
-
+|               | zigzag        |1 hit      |   100       |            |
+| ?             |SpaceShipTorret|     ?     |  300        |      ?     |
+| ?             |SpaceShip      |     ?     |  ?          |      ?     |
+|?              |SpaceShipTurretsquare|?          |  ?          |     ?      |
+|?              |WalkerTitans   |?          |  300        |     ?      |
+|?              |SpaceTurret2   |?          |   ?         |?           |
+|?              |SpaceTurret3   |?          |   ?         |?           |
+|               | spaceBIRD     |    1      |  100        |      ?     |
+|?              |BigSpaceShipTurret| ?         |  ?          |?           |
+|?              |Reactors       |?          |  ?          |?           |
+|           ?   |Pulpos         |?          | 300         | ?          |
+|           ?   |missiles       |?          |  ?          | ?          |
+|           ?   |energy"Core"Ship|?         |  ?          | ?          |
+|           ?   |asteroids      |?          |  ?          | ?          |
+|               |hunters        | 8?        |  300        | The ones that follow you   |
+|               | Suicide       | 1         |  100        |  ?         |
+|               | rinos         |1 hit ball/?|   300      |            |
+|               | hunters boss  |?          |   300       |same as hunters but in red |
+|               | BossCannonWalld|?         |   300       |            |
+|               |TurretsNextToBoss |-       |  -          |             |
+|               |         boss  |?          |  5000       |            |
 
 
 *Collision layout.
