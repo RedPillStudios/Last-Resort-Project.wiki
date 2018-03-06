@@ -32,7 +32,7 @@ The game have five levels in total, let's analyze all of them!
 | Sprites       | Name          |Hits       | points      | description|
 |:-------------:|:--------------|:---------:|:-----------:|:-----------|
 |               |    Cars       |     1     |             |            | 
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Boss_Enemy.gif)               | 1 mini boss   |     ?     |  1000       |            |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/First_MiniBoss.gif)               | 1 mini boss   |     ?     |  1000       |            |
 |               |    Wasp       |     1     |   100       |            |
 |               | rinos         |1 hit ball/?|   300      |            |
 |               | zigzag        |1 hit      |   100       |            |
