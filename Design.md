@@ -56,9 +56,9 @@ The game have five levels in total, let's analyze all of them!
 
 | Sprites       | Name          |Hits       | points      | description|
 |:-------------:|:--------------|:---------:|:-----------:|:-----------|
-|               |    Wasp       |     1     |   100       |            |
-|               | rinos         |1 hit ball/?|   300      |            |
-|               | zigzag        |1 hit      |   100       |            |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Wasp.gif)               |    Wasp       |     1     |   100       |            |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Rinho.gif)               | rinos         |1 hit ball/?|   300      |            |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/ZigZag.gif)               | zigzag        |1 hit      |   100       |            |
 |               |EnemyShip(human |1          |  100        |     ?      |
 |               |EnemyShip2(brown|1?         |   100?      |     ?      |
 |               | worm          |?          |   1000      |?           |
@@ -66,7 +66,7 @@ The game have five levels in total, let's analyze all of them!
 |               | minTurrets    | ?         |  100        |?           |
 |               | hunters boss  |?          |   300      |same as hunters but in red |
 |               |mini-Tank      |?          |  300        | ?          |
-|               |boss protectors|?          |  ?         |enemies which a aside the boss(two)|
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Boss_Enemy.gif)               |boss protectors|?          |  ?         |enemies which a aside the boss(two)|
 |               |final boss     |?          |   1500      | end boss level           |
 
 ## Level 3: Cave Lair
@@ -84,7 +84,7 @@ The game have five levels in total, let's analyze all of them!
 
 | Sprites       | Name          |Hits       | points      | description|
 |:-------------:|:--------------|:---------:|:-----------:|:-----------|
-|               |zigzag         |1 hit      |   100       |            |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/ZigZag.gif)               |zigzag         |1 hit      |   100       |            |
 |               | spaceBIRD     |    1      |  100        |      ?     |
 |               | HUGESHIP      |     ?     |             |      ?     |
 |               | Robotfromship |?          |  300        |     ?      |
@@ -120,10 +120,10 @@ The game have five levels in total, let's analyze all of them!
 |?              | Space birds   |?          |   ?         |     ?      |
 |?              | Stick Blockers|?          |   ?         |?           |
 |?              | Stone Blockers| ?         |  ?          |  ?         |
-|               | zigzag        |1 hit      |   100       |            |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/ZigZag.gif)               | zigzag        |1 hit      |   100       |            |
 |               |hunters        | 8?        |  300        | The ones that follow you   |
 |               | Suicide       | 1         |  100        |  ?         |
-|               | rinos         |1 hit ball/?|   300      |            |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Rinho.gif)               | rinos         |1 hit ball/?|   300      |            |
 |               | hunters boss  |?          |   300       |same as hunters but in red |
 |?              | Boss          |?          | 2500        |?           |
 |           ?   | mini-boss     |-          |  -          |tree cannons|
@@ -160,7 +160,7 @@ The game have five levels in total, let's analyze all of them!
 |           ?   |asteroids      |?          |  ?          | ?          |
 |               |hunters        | 8?        |  300        | The ones that follow you   |
 |               | Suicide       | 1         |  100        |  ?         |
-|               | rinos         |1 hit ball/?|   300      |            |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Rinho.gif)               | rinos         |1 hit ball/?|   300      |            |
 |               | hunters boss  |?          |   300       |same as hunters but in red |
 |               | BossCannonWalld|?         |   300       |            |
 |               |TurretsNextToBoss |-       |  -          |             |
