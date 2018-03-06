@@ -54,15 +54,15 @@ Neo-Geo AES Memory Card
 
 **Aspect Ratio:** 4:3.
 
-**Frames per second:**
+**Frames per second:** 59.599 fps in NTSC AES system, 50.429 fps in PAL AES system and 59.1856 fps in MVS system. You can see the calculations [here](https://wiki.neogeodev.org/index.php?title=Framerate) and more details [here](https://wiki.neogeodev.org/index.php?title=Display_timing).
 
-**Colors:** 65,536 in the palette and 4096 colors simultaneously on screen.
+**Colors:** 65,536 in the palette and 3840 colors simultaneously on screen.
 
 **Power:** DC 5V in the older systems with a 8W consumption and DC 9V adapter in the newer systems with a 5W consumption. 
 
-**Maximum sprites simultaneously in screen:** 380
+**Maximum sprites simultaneously in screen:** 381
 
-**Sprites Size:** 16x16 (minimum) 16x512 (maximum)
+**Sprites Size:** 16x16 (minimum) 16x512 (maximum). 
 
 **Dimensions:** Console dimensions are 325x237x60 mm and controller dimensions are 280x190x95 mm.
 
@@ -92,11 +92,19 @@ All the game versions and ports released were released in the different countrie
 
 All the links of the web pages to which we have gone to substract information are in the own text above (all the words with a link contains a source of information). Apart of Wikipedia, not only to gather information but to counteract the own wikipedia, we have also used the next pages (they might not be in the text above, so we attach them here):
 
-*SNK Wiki of [Last Resort](http://snk.wikia.com/wiki/Last_Resort) and [Neo Geo](http://snk.wikia.com/wiki/Neo_Geo_(system))
+*SNK Wiki of [Last Resort](http://snk.wikia.com/wiki/Last_Resort) and [Neo Geo](http://snk.wikia.com/wiki/Neo_Geo_(system)).
 
-*GiantBomb Page of [Last Resort](https://www.giantbomb.com/last-resort/3030-13714), [Neo Geo](https://www.giantbomb.com/neo-geo/3045-25/) and [Neo Geo CD](https://www.giantbomb.com/neo-geo-cd/3045-59/)
+*GiantBomb Page of [Last Resort](https://www.giantbomb.com/last-resort/3030-13714), [Neo Geo](https://www.giantbomb.com/neo-geo/3045-25/) and [Neo Geo CD](https://www.giantbomb.com/neo-geo-cd/3045-59/).
 
-*Arcade History page of [Last Resort](https://www.arcade-history.com/?n=last-resort&page=detail&id=1361)
+*Arcade History page of [Last Resort](https://www.arcade-history.com/?n=last-resort&page=detail&id=1361).
+
+But one of the most important pages as information source has been [Neo Geo Development Wiki](https://wiki.neogeodev.org/index.php?title=Main_Page). Is really useful to find very specific information about the Neo Geo systems. Concretely, we have visited the next pages:
+
+*[Sprites](https://wiki.neogeodev.org/index.php?title=Sprites), [Sprites per line limit](https://wiki.neogeodev.org/index.php?title=Sprites_per_line_limit) and [Sprite graphics format](https://wiki.neogeodev.org/index.php?title=Sprite_graphics_format).
+
+*[Frame Size](https://wiki.neogeodev.org/index.php?title=Frame_size), [Framerate](https://wiki.neogeodev.org/index.php?title=Framerate) and [Display Timing](https://wiki.neogeodev.org/index.php?title=Display_timing).
+
+*[Palettes](https://wiki.neogeodev.org/index.php?title=Palettes).
 
 ***
 
