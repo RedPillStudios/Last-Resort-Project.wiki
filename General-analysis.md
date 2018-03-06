@@ -35,7 +35,7 @@ Katakis, similar to R-Type, has, multiple levels, power-ups and final bosses at 
 
 All the information below is substracted from Neo Geo System wikipedia's page, both in [English](https://en.wikipedia.org/wiki/Neo_Geo_(system)) and [Spanish](https://es.wikipedia.org/wiki/Neo-Geo). We have used the technical profile for the Neo Geo system as is the supposed console that we are developing for and the first one for which the game was released. There's also a later release for [Neo Geo CD](https://en.wikipedia.org/wiki/Neo_Geo_CD) and also ports to different modern consoles. We'll see it later.
 
-**CPU:** Central Processor [Motorola 68000](https://en.wikipedia.org/wiki/Motorola_68000) running at 12MHz and Coprocessor [Zilog](https://en.wikipedia.org/wiki/Zilog_Z80) Z80 at 4MHz.
+**CPU:** Central Processor [Motorola 68000](https://en.wikipedia.org/wiki/Motorola_68000) running at 12MHz and Coprocessor [Zilog Z80](https://en.wikipedia.org/wiki/Zilog_Z80) at 4MHz.
 
 ![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/gh-pages/Wiki%20Files/Neomb.jpg)
 
