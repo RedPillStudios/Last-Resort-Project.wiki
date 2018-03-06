@@ -72,39 +72,30 @@ Neo-Geo AES Memory Card
 
 The arcade version of hardware is named MVS (Multi Video System), capable of loading up to 6 slots in the same machine. On the other hand, the console version of hardware is called AES (Advanced Entertainment System). Both can execute identical machine code, the difference was the price, and a pinout preventing the arcade machines operators from buying a cheaper home version.
 
+![](https://es.wikipedia.org/wiki/Neo-Geo#/media/File:Neo_Geo_full_on.png) ![](https://es.wikipedia.org/wiki/Neo-Geo#/media/File:Neo-Geo-AES-Console-Set.png)
+
 # History of the game
 
-Last Resort was released by [SNK](https://en.wikipedia.org/wiki/SNK) in 1992. The company was a japanese video game hardware and software producer, and was founded on July 22,1978 by [Eikichi Kawasaki](http://snk.wikia.com/wiki/Eikichi_Kawasaki). 
+Last Resort was released by [SNK](https://en.wikipedia.org/wiki/SNK) in 1992 with a month of difference between the releases for Neo Geo MVS (March) and Neo Geo AES (April). The company was a japanese video game hardware and software producer, and was founded on July 22,1978 by [Eikichi Kawasaki](http://snk.wikia.com/wiki/Eikichi_Kawasaki). 
  
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/SNK_logo.svg/400px-SNK_logo.svg.png)
 
 SNK (Shin Nihon Kikaku which literally is New Japan Project) is one of the best well known companies as were the creators of the  Neo Geo family of the arcade, home and handheld consoles. Unluckily were forced to close due to financial problems, but Kawasaki anticipated the crysis and founded Playmore Corporation, acquiring all the intellectual properties of SNK Corporation, ensuring the company's continuity and establishing SNK Playmore Corporation as the successor of the brand and legacy of SNK. 
 
-Last resort was released at first for the arcade machines and Neo Geo system, but two years later was also released for the Neo Geo CD console, as well as SNK Arcade Classics Vol. 1 for the PS2, PSP, and Wii.
+Last resort was released at first for the arcade machines and Neo Geo systems, as we said, in 1992 in Japan and also in USA. Two years later was also released for the Neo Geo CD console in Japan. USA didn't played it until 1995.
+
+There are also two ports for PS2, PSP and Wii (in Australia was only available in PS2) published worldwide in 2008, the [SNK Arcade Classics Vol. 1](https://en.wikipedia.org/wiki/SNK_Arcade_Classics_Vol._1) and for PS4, Xbox One and Nintendo Switch released, also worldwide, in 2017.
+
+All the game versions and ports released were released in the different countries mentioned in the same moment more or less but, as maximum with some months of difference (exept the Neo Geo CD version).
 
 
 ![](https://www.arcadeworks.net/image/data/original_neo_geo_arcade_machine.jpg)
-
-
-There had been some ports to consoles, as we said, to Neo-Geo systems(Neo-Geo CD/AES,...), PS2, PSP, and Wii. Here you have the models of the game for the different platforms: 
-
-[JP] SNK Neo-Geo AES (apr.24, 1992; "Last Resort [Model NGH-024]")
-
-[US] Sony PS2 may.05, 2008 "SNK Arcade Classics Vol.1 [Model SLUS-21724]"
-
-[US] Sony PSP may.05, 2008 "SNK Arcade Classics Vol.1 [Model ULUS-10338]"
-
-[US] Nintendo Wii jul.29, 2008 "SNK Arcade Classics Vol.1 [Model RVL-P-RNCE]"
-
-(For more ports and his specification click [here](https://www.arcade-history.com/?n=last-resort&page=detail&id=1361))
-
-
 
 ### External links:
 
 All the links of the web pages to which we have gone to substract information are in the own text above (all the words with a link contains a source of information). Apart of Wikipedia, not only to gather information but to counteract the own wikipedia, we have also used the next pages (they might not be in the text above, so we attach them here):
 
-*SNK Wiki of [Last Resort](http://snk.wikia.com/wiki/Last_Resort)
+*SNK Wiki of [Last Resort](http://snk.wikia.com/wiki/Last_Resort) and [Neo Geo](http://snk.wikia.com/wiki/Neo_Geo_(system))
 
 *GiantBomb Page of [Last Resort](https://www.giantbomb.com/last-resort/3030-13714), [Neo Geo](https://www.giantbomb.com/neo-geo/3045-25/) and [Neo Geo CD](https://www.giantbomb.com/neo-geo-cd/3045-59/)
 
