@@ -41,7 +41,7 @@ All the information below is substracted from Neo Geo System wikipedia's page, b
 
 Neo-Geo Motherboard.
 
-**Memory:**It had 214KB of RAM. 64KB were from the main Motorola 68000 Processor, 84KB from VRAM, 64KB from battery-backup save [NVRAM](https://en.wikipedia.org/wiki/Non-volatile_random-access_memory) (a memory that saves information when power is turned off so data could be saved in case that the electric flow is interrupted), and 2KB from the Z80.
+**Memory:** It had 214KB of RAM. 64KB were from the main Motorola 68000 Processor, 84KB from VRAM, 64KB from battery-backup save [NVRAM](https://en.wikipedia.org/wiki/Non-volatile_random-access_memory) (a memory that saves information when power is turned off so data could be saved in case that the electric flow is interrupted), and 2KB from the Z80.
 
 **Storage:** Removable Memory Card of 8Kb.
 ![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/gh-pages/Wiki%20Files/800px-Neo-Geo-Memory-Card.jpg)
