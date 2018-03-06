@@ -69,31 +69,18 @@ Neo-Geo AES Memory Card
 **Dimensions:** Console dimensions are 325x237x60 mm and controller dimensions are 280x190x95 mm.
 
 ## Operative system: 
-**MVS system:** developed by [IBM]( https://en.wikipedia.org/wiki/IBM) and was used in: [Image](https://es.wikipedia.org/wiki/Neo-Geo#/media/File:Neogeoguts.JPG)
-- PRO-B0, PRO-C0, LSPC-A0 (used in first models)
-- NEO-MGA-T, NEO-GRC (In upgrades of first models)
-- NEO-B1, LSPC2-A2 (in upgrades of early models)
-### 2nd: AES system: [Image](https://es.wikipedia.org/wiki/Neo-Geo#/media/File:Neomb.jpg)
-- NEO-B1, LSPC2-A2
-### 3rd: Neo-Geo CD system: [Image](https://en.wikipedia.org/wiki/Neo_Geo_CD#/media/File:Neo-Geo-CDZ-wController-FL.jpg)
-- NEO-GRC, NEO-OFC
-- NEO-GRZ (used in the CDZ model and in some upgrades of the arcade system MVS) 
 
-
+The arcade version of hardware is named MVS (Multi Video System), capable of loading up to 6 slots in the same machine. On the other hand, the console version of hardware is called AES (Advanced Entertainment System). Both can execute identical machine code, the difference was the price, and a pinout preventing the arcade machines operators from buying a cheaper home version.
 
 # History of the game
 
-SNK released Last Resort in 1992,the company is a japanese video game hardware (and software), this one was founded on July 22,1978 by Eikichi Kawasaki. 
+Last Resort was released by [SNK](https://en.wikipedia.org/wiki/SNK) in 1992. The company was a japanese video game hardware and software producer, and was founded on July 22,1978 by [Eikichi Kawasaki](http://snk.wikia.com/wiki/Eikichi_Kawasaki). 
  
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/SNK_logo.svg/400px-SNK_logo.svg.png)
 
+SNK (Shin Nihon Kikaku which literally is New Japan Project) is one of the best well known companies as were the creators of the  Neo Geo family of the arcade, home and handheld consoles. Unluckily were forced to close due to financial problems, but Kawasaki anticipated the crysis and founded Playmore Corporation, acquiring all the intellectual properties of SNK Corporation, ensuring the company's continuity and establishing SNK Playmore Corporation as the successor of the brand and legacy of SNK. 
 
-SNK is one of the companies best well known as the creator of the  Neo Geo family of the arcade, home. Unluckily SNK was forced to close due to financial problems but Kawasaki anticipated and founded Playmore Corporation, acquiring all the intellectual properties of SNK Corporation, establishing SNK Playmore Corporation (the new company) as the new successor of the brand and legacy of SNK. 
-
-For more information about SNK click [here](https://en.wikipedia.org/wiki/SNK)
-
-
-Last resort was released at first for the arcades, but then was also released for the Neo-Geo and Neo Geo CD systems, as well as SNK Arcade Classics Vol. 1 for the PS2, PSP, and Wii.
+Last resort was released at first for the arcade machines and Neo Geo system, but two years later was also released for the Neo Geo CD console, as well as SNK Arcade Classics Vol. 1 for the PS2, PSP, and Wii.
 
 
 ![](https://www.arcadeworks.net/image/data/original_neo_geo_arcade_machine.jpg)
@@ -114,12 +101,6 @@ There had been some ports to consoles, as we said, to Neo-Geo systems(Neo-Geo CD
 
 
 ### External links:
-
- `https://www.arcade-history.com/?n=last-resort&page=detail&id=1361`
-
-` https://en.wikipedia.org/wiki/SNK`
-
-`https://www.arcade-history.com/?n=last-resort&page=detail&id=1361`
 
 
 ***
