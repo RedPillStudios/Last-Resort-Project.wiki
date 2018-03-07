@@ -20,8 +20,8 @@ The history of “LAST RESORT” take us to a faraway future in which the humani
 
 The game have five levels in total, let's analyze all of them!
 
-## Level 1
-###### City Wasteland
+## Level 1 ###### City Wasteland
+
 ### Items(power-Up's)
 
 | Sprites       | Name          |Points | Description | 
