@@ -1,4 +1,4 @@
-# Page of contents:
+# Page content
 * [Narrative structure](#narrative-structure)
 * [Analysis of each level](#analysis-of-each-level)
   * [Level 1](##level-1:-city-wasteland)
