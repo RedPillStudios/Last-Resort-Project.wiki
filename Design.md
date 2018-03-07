@@ -90,7 +90,7 @@ The game have five levels in total. You can find an analysis of each one above.
 | Sprites       | Name          |Hits       | points      | description|
 |:-------------:|:--------------|:---------:|:-----------:|:-----------|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/ZigZag.gif)               |zigzag         |1      |   100       |            |
-|               | spaceBIRD     |    1      |  100        |      ?     |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Spacebird.gif)               | spaceBIRD     |    1      |  100        |      ?     |
 |               | HUGESHIP      |     ?     |             |      ?     |
 |               | Robotfromship |?          |  300        |     ?      |
 |               |TorretShip(mni)|?          |   ?         |     ?      |
@@ -118,12 +118,12 @@ The game have five levels in total. You can find an analysis of each one above.
 
 | Sprites       | Name          |Hits       | points      | description|
 |:-------------:|:------------- |:---------:|:-----------:|:-----------|
-|  ?            |  Walkers      |  1        |    100      |      ?     | 
-|![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/Gifs/spider.gif) |  spiders      |   1       | 200         |      ?     |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/walker.gif)|  Walkers      |  1        |    100      |      ?     | 
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/spider.gif) |  spiders      |   1       | 200         |      ?     |
 | ?             |   RockCannon  |    -      | -           |      ?     |
 |?              | Brain         |?          |  100        |     ?      |
-|?              | Space birds   |?          |   ?         |     ?      |
-|?              | Stick Blockers|?          |   ?         |?           |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Spacebird.gif)             | Space birds   |?          |   ?         |     ?      |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/stickwall.gif)| Stick Blockers|?          |   ?         |?           |
 |?              | Stone Blockers| ?         |  ?          |  ?         |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/ZigZag.gif)               | zigzag        |1 hit      |   100       |            |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Hunter.gif)               |hunters        | 8?        |  300        | Follows you   |
@@ -131,6 +131,7 @@ The game have five levels in total. You can find an analysis of each one above.
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Rinho.gif)               | rinos         |1 hit ball/?|   300      |            |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Boss_Enemy.gif)               | hunters boss  |?          |   300       |As hunters but in red |
 |?              | Boss          |?          | 2500        |?           |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/stalkerMine.gif)              |stlker mine    |?          |?            |?           |
 |           ?   | mini-boss     |-          |  -          |three cannons|
 |           ?   | Boss capsules |?          |  ?          |   Boss Weak Point        |
 |           ?   | Boss capsules 2 |?        |  ?        |     Boss Weak Point          |
@@ -156,7 +157,7 @@ The game have five levels in total. You can find an analysis of each one above.
 |?              |WalkerTitans   |?          |  300        |     ?      |
 |?              |SpaceTurret2   |?          |   ?         |?           |
 |?              |SpaceTurret3   |?          |   ?         |?           |
-|               | spaceBIRD     |    1      |  100        |      ?     |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Spacebird.gif)               | spaceBIRD     |    1      |  100        |      ?     |
 |?              |BigSpaceShipTurret| ?         |  ?          |?           |
 |?              |Reactors       |?          |  ?          |?           |
 |           ?   |Pulpos         |?          | 300         | ?          |
