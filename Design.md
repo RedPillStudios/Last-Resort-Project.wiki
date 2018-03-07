@@ -24,7 +24,7 @@ The game have five levels in total. You can find an analysis of each one above.
 
 ## Level 1 - City Wasteland
 
-### Items(power-Up's)
+### Items
 
 | Sprites       | Name          |Points | Description | 
 | :------------:|:-------------:|:-----:|:------------|
@@ -40,8 +40,8 @@ The game have five levels in total. You can find an analysis of each one above.
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/First_MiniBoss.gif)               | 1 mini boss   |     ?     |  1000       |            |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Wasp.gif)               |    Wasp       |     1     |   100       |            |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Rinho.gif)               | rinos         |1 hit ball/?|   300      |            |
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/ZigZag.gif)               | zigzag        |1 hit      |   100       |            |
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Spawn_Enemy.gif)               |suicide        |1 hit      |   100       |They disappear|
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/ZigZag.gif)               | zigzag        |1       |   100       |            |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Spawn_Enemy.gif)               |suicide        |1      |   100       |They disappear|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Tank.gif)               | Tank          | ?         |   2000      |  2nd mini boss|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Hunter.gif)               |hunters        | 8?        |  300        | Follows you   |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Boss_Enemy.gif)               | hunters boss  |?          |   300      |As hunters but in red |
@@ -49,7 +49,7 @@ The game have five levels in total. You can find an analysis of each one above.
 
 ## Level 2 - Flooded Wasteland
 
-### Items(power-Up's)
+### Items
 
 | Sprites       | Name          |Points | Description | 
 |:-------------:|:-------------:|:-----:|:------------|
@@ -63,7 +63,7 @@ The game have five levels in total. You can find an analysis of each one above.
 |:-------------:|:--------------|:---------:|:-----------:|:-----------|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Wasp.gif)               |    Wasp       |     1     |   100       |            |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Rinho.gif)               | rinos         |1 hit ball/?|   300      |            |
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/ZigZag.gif)               | zigzag        |1 hit      |   100       |            |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/ZigZag.gif)               | zigzag        |1      |   100       |            |
 |               |EnemyShip(human |1          |  100        |     ?      |
 |               |EnemyShip2(brown|1?         |   100?      |     ?      |
 |               | worm          |?          |   1000      |?           |
@@ -71,12 +71,12 @@ The game have five levels in total. You can find an analysis of each one above.
 |               | minTurrets    | ?         |  100        |?           |
 |               | hunters boss  |?          |   300      |same as hunters but in red |
 |               |mini-Tank      |?          |  300        | ?          |
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Boss_Enemy.gif)               |boss protectors|?          |  ?         |enemies which a aside the boss(two)|
-|               |final boss     |?          |   1500      | end boss level           |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Boss_Enemy.gif)               |boss protectors|?          |  ?         |Aside the boss(two)|
+|               |final boss     |?          |   1500      | End level  boss         |
 
 ## Level 3 - Cave Lair
 
-### Items(power-Up's)
+### Items
 
 | Sprites       | Name          |Points | Description | 
 |:-------------:|:-------------:|:-----:|:------------|
@@ -89,7 +89,7 @@ The game have five levels in total. You can find an analysis of each one above.
 
 | Sprites       | Name          |Hits       | points      | description|
 |:-------------:|:--------------|:---------:|:-----------:|:-----------|
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/ZigZag.gif)               |zigzag         |1 hit      |   100       |            |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/ZigZag.gif)               |zigzag         |1      |   100       |            |
 |               | spaceBIRD     |    1      |  100        |      ?     |
 |               | HUGESHIP      |     ?     |             |      ?     |
 |               | Robotfromship |?          |  300        |     ?      |
@@ -97,14 +97,14 @@ The game have five levels in total. You can find an analysis of each one above.
 |               |SuicideMine    |?          |   200       |?           |
 |               |Suicide        | 1         |  100        |  ?         |
 |               |mini-Tank      | ?         | 300         |?           |
-|               |hunters        | 8?        |  300        | The ones that follow you   |
-|               |hunters boss   |?          |   300       |same as hunters but in red |
+|               |hunters        | 8?        |  300        | Follows you   |
+|               |hunters boss   |?          |   300       |As hunters but in red |
 |               |EyeSpaceShip   |?          |  2000       |            |
 |               |Boss           |?          |  2500       |            |
 
 ## Level 4 - Volcano Lair
 
-### Items(power-Up's)
+### Items
 
 | Sprites       | Name          |Points | Description | 
 |:-------------:|:-------------:|:-----:|:------------|
@@ -126,17 +126,17 @@ The game have five levels in total. You can find an analysis of each one above.
 |?              | Stick Blockers|?          |   ?         |?           |
 |?              | Stone Blockers| ?         |  ?          |  ?         |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/ZigZag.gif)               | zigzag        |1 hit      |   100       |            |
-|               |hunters        | 8?        |  300        | The ones that follow you   |
+|               |hunters        | 8?        |  300        | Follows you   |
 |               | Suicide       | 1         |  100        |  ?         |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Rinho.gif)               | rinos         |1 hit ball/?|   300      |            |
-|               | hunters boss  |?          |   300       |same as hunters but in red |
+|               | hunters boss  |?          |   300       |As hunters but in red |
 |?              | Boss          |?          | 2500        |?           |
-|           ?   | mini-boss     |-          |  -          |tree cannons|
-|           ?   | Boss capsules |?          |  ?          |   weak pointz of the boss        |
-|           ?   | Boss capsules 2 |?        |  ?        |     weak pointz of the boss          |
+|           ?   | mini-boss     |-          |  -          |three cannons|
+|           ?   | Boss capsules |?          |  ?          |   Boss Weak Point        |
+|           ?   | Boss capsules 2 |?        |  ?        |     Boss Weak Point          |
 ## Level 5 - Outer Space
 
-### Items(power-Up's)
+### Items
 
 | Sprites       | Name          |Points | Description | 
 |:-------------:|:-------------:|:-----:|:------------|
@@ -149,7 +149,7 @@ The game have five levels in total. You can find an analysis of each one above.
 
 | Sprites       | Name          |Hits       | points      | description|
 |:-------------:|:--------------|:---------:|:-----------:|:-----------|
-|               | zigzag        |1 hit      |   100       |            |
+|               | zigzag        |1          |   100       |            |
 | ?             |SpaceShipTorret|     ?     |  300        |      ?     |
 | ?             |SpaceShip      |     ?     |  ?          |      ?     |
 |?              |SpaceShipTurretsquare|?          |  ?          |     ?      |
@@ -163,24 +163,27 @@ The game have five levels in total. You can find an analysis of each one above.
 |           ?   |missiles       |?          |  ?          | ?          |
 |           ?   |energy"Core"Ship|?         |  ?          | ?          |
 |           ?   |asteroids      |?          |  ?          | ?          |
-|               |hunters        | 8?        |  300        | The ones that follow you   |
+|               |hunters        | 8?        |  300        | Follows you   |
 |               | Suicide       | 1         |  100        |  ?         |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Rinho.gif)               | rinos         |1 hit ball/?|   300      |            |
-|               | hunters boss  |?          |   300       |same as hunters but in red |
+|               | hunters boss  |?          |   300       |As hunters but in red |
 |               | BossCannonWalld|?         |   300       |            |
 |               |TurretsNextToBoss |-       |  -          |             |
-|               |         boss  |?          |  5000       |            |
+|               |         boss  |?          |  5000       |     End level/game boss       |
 
 
 *Collision layout.
 # Gameplay
 
-The goal of the game is to pass all levels, in concrete 5 of them, and kill the bosses at the end of each level. The player drives a cyber jet and an indestructible robot drone which is use as a shield against small projectiles or as a weapon with multi-directional fire, a concussion launch capabilities. The drone can be controlled to stop and move it in any position around the yet.
-This one can be upgraded in three different types of firepower and speed, those upgrades are archive collecting powers.
+The goal of the game is to go through all levels, in concrete 5 of them, by surviving and killing all the enemies and kill all the bosses at the end of each level. The player drives a cyber jet and a indestructible robot drone (HOU) which is used as a shield against small projectiles and collisions or as a weapon with multi-directional movement (allowing to shoot in many directions). More precisely, the HOU can be moved by the player around the ship and it can be blocked in one position and rotated in his own axis.
 
-## Control mechanics:
+The ship can be upgraded with three different types of firepower and speed by collecting different kind of pick-ups that appear on the screen.
+
+# Mechanics
+
 ### Movement
-When moving the joystick the jet moves around freely, but, with the second level of the ship (when you obtain the cyber robot ball) the cyber robot rotates around the yet as you move, meaning that if you move up, the ball will rotate in the opposite direction, the same rule applies for other directions. 
+
+By moving the joystick, the jet moves around freely. When the player obtains the robot drone (HOU), this can be moved. It rotates around the ship in the opposite direction of the player's movement, meaning that if the movement is up, the ball will rotate around you until get to a downward position and aiming also downwards. The same rule applies for the other directions. 
 
 There are different enemies, which means, different movements. Some of them will just move in a straight line, as are the first enemies you come across with, the [wasps](##level-1) others like the [rinhos](##level-1) move as sinus function, the [hunters](##level-1) and [suicide](##level-1) which track your position and harass you, the [zig-zag](##level-1), this will move as a simple zigzag movement, and of course, the bosses and mini-bosses, which each one has is own movement mechanic.
 
