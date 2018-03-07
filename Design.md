@@ -1,11 +1,11 @@
 # Page content
 * [Narrative structure](#narrative-structure)
 * [Analysis of each level](#analysis-of-each-level)
-  * [Level 1](##level-1:-city-wasteland)
-  * [Level 2](##level-2:-flooded-Wasteland)
-  * [Level 3](##level-3:-cave-lair)
-  * [Level 4](##level-4:-volcano-lair)
-  * [Level 5](##level-5:-outer-space) 
+  * [Level 1](#level-1:-city-wasteland)
+  * [Level 2](#level-2:-flooded-Wasteland)
+  * [Level 3](#level-3:-cave-lair)
+  * [Level 4](#level-4:-volcano-lair)
+  * [Level 5](#level-5:-outer-space) 
 * [Gameplay](#gameplay)
 * [Controls](#controls)
 # Narrative structure: 
