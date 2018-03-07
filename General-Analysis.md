@@ -110,4 +110,4 @@ But one of the most important pages as information source has been [Neo Geo Deve
 
 ***
 
-> Go [Up](#page-content) or Return to [Welcome Page](https://github.com/AdrianFR99/RedPill-Project1/wiki/Welcome-page)
+> Go [Up](#page-content) or Return [Home](https://github.com/RedPillStudios/Last-Resort-Project/wiki)
