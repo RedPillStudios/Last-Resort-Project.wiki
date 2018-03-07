@@ -1,9 +1,9 @@
 ## Page Content
 * [Game Workflow](#game-workflow)
-  * [Start & Main Menu](##start-&-main-mmenu)
-  * [In Game Screens](##in-game-screens)
-  * [Back to the Main Menu](##back-to-the-main-menu)
-  * [Level/Game Completed](##level/game-completed)
+  * [Start & Main Menu](#start-&-main-mmenu)
+  * [In Game Screens](#in-game-screens)
+  * [Back to the Main Menu](#back-to-the-main-menu)
+  * [Level/Game Completed](#level/game-completed)
 * [HUD Analysis](#heads-up-display-analysis)
 * [UI Navigation Map](#ui-navigation-map)
 
