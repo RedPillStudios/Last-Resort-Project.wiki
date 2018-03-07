@@ -119,7 +119,7 @@ The game have five levels in total. You can find an analysis of each one above.
 | Sprites       | Name          |Hits       | points      | description|
 |:-------------:|:------------- |:---------:|:-----------:|:-----------|
 |  ?            |  Walkers      |  1        |    100      |      ?     | 
-| ?             |  spiders      |   1       | 200         |      ?     |
+|![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/Gifs/spider.gif) |  spiders      |   1       | 200         |      ?     |
 | ?             |   RockCannon  |    -      | -           |      ?     |
 |?              | Brain         |?          |  100        |     ?      |
 |?              | Space birds   |?          |   ?         |     ?      |
