@@ -69,9 +69,9 @@ The game have five levels in total. You can find an analysis of each one above.
 |               | worm          |?          |   1000      |?           |
 |               |RotatorsPlat.  | ?         |  100        |  ?         |
 |               | minTurrets    | ?         |  100        |?           |
-|               | hunters boss  |?          |   300      |same as hunters but in red |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Boss_Enemy.gif)               | hunters boss  |?          |   300      |same as hunters but in red |
 |               |mini-Tank      |?          |  300        | ?          |
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Boss_Enemy.gif)               |boss protectors|?          |  ?         |Aside the boss(two)|
+|               |boss protectors|?          |  ?         |Aside the boss(two)|
 |               |final boss     |?          |   1500      | End level  boss         |
 
 ## Level 3 - Cave Lair
@@ -95,10 +95,10 @@ The game have five levels in total. You can find an analysis of each one above.
 |               | Robotfromship |?          |  300        |     ?      |
 |               |TorretShip(mni)|?          |   ?         |     ?      |
 |               |SuicideMine    |?          |   200       |?           |
-|               |Suicide        | 1         |  100        |  ?         |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Spawn_Enemy.gif)                |Suicide        | 1         |  100        |  ?         |
 |               |mini-Tank      | ?         | 300         |?           |
-|               |hunters        | 8?        |  300        | Follows you   |
-|               |hunters boss   |?          |   300       |As hunters but in red |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Hunter.gif)               |hunters        | 8?        |  300        | Follows you   |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Boss_Enemy.gif)               |hunters boss   |?          |   300       |As hunters but in red |
 |               |EyeSpaceShip   |?          |  2000       |            |
 |               |Boss           |?          |  2500       |            |
 
@@ -126,10 +126,10 @@ The game have five levels in total. You can find an analysis of each one above.
 |?              | Stick Blockers|?          |   ?         |?           |
 |?              | Stone Blockers| ?         |  ?          |  ?         |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/ZigZag.gif)               | zigzag        |1 hit      |   100       |            |
-|               |hunters        | 8?        |  300        | Follows you   |
-|               | Suicide       | 1         |  100        |  ?         |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Hunter.gif)               |hunters        | 8?        |  300        | Follows you   |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Spawn_Enemy.gif)                | Suicide       | 1         |  100        |  ?         |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Rinho.gif)               | rinos         |1 hit ball/?|   300      |            |
-|               | hunters boss  |?          |   300       |As hunters but in red |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Boss_Enemy.gif)               | hunters boss  |?          |   300       |As hunters but in red |
 |?              | Boss          |?          | 2500        |?           |
 |           ?   | mini-boss     |-          |  -          |three cannons|
 |           ?   | Boss capsules |?          |  ?          |   Boss Weak Point        |
@@ -149,7 +149,7 @@ The game have five levels in total. You can find an analysis of each one above.
 
 | Sprites       | Name          |Hits       | points      | description|
 |:-------------:|:--------------|:---------:|:-----------:|:-----------|
-|               | zigzag        |1          |   100       |            |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/ZigZag.gif)               | zigzag        |1          |   100       |            |
 | ?             |SpaceShipTorret|     ?     |  300        |      ?     |
 | ?             |SpaceShip      |     ?     |  ?          |      ?     |
 |?              |SpaceShipTurretsquare|?          |  ?          |     ?      |
@@ -163,10 +163,10 @@ The game have five levels in total. You can find an analysis of each one above.
 |           ?   |missiles       |?          |  ?          | ?          |
 |           ?   |energy"Core"Ship|?         |  ?          | ?          |
 |           ?   |asteroids      |?          |  ?          | ?          |
-|               |hunters        | 8?        |  300        | Follows you   |
-|               | Suicide       | 1         |  100        |  ?         |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Hunter.gif)               |hunters        | 8?        |  300        | Follows you   |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Spawn_Enemy.gif)                | Suicide       | 1         |  100        |  ?         |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Rinho.gif)               | rinos         |1 hit ball/?|   300      |            |
-|               | hunters boss  |?          |   300       |As hunters but in red |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Boss_Enemy.gif)               | hunters boss  |?          |   300       |As hunters but in red |
 |               | BossCannonWalld|?         |   300       |            |
 |               |TurretsNextToBoss |-       |  -          |             |
 |               |         boss  |?          |  5000       |     End level/game boss       |
