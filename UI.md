@@ -1,3 +1,11 @@
+## Page Content
+* [Game Workflow](#game-workflow)
+  * [Start & Main Menu](##start-&-main-mmenu)
+  * [In Game Screens](##in-game-screens)
+  * [Back to the Main Menu](##back-to-the-main-menu)
+  * [Level/Game Completed](##level/game-completed)
+* [HUD Analysis](#heads-up-display-analysis)
+* [UI Navigation Map](#ui-navigation-map)
 
 ## GAME WORKFLOW
 ### Start & Main Menu
@@ -75,7 +83,7 @@ Then, the credits will start rolling
 - Blue Color: Amount of credits left.
 - Violet Color:  Record of points registered by a player (in this case "Ice" with 218 200 points).
 
-## Screens Navigation Map
+## UI Navigation Map
 
 Finally, you can see the screen flow (or navigation map) in the next image. Also, you can see the pdf [here](https://github.com/RedPillStudios/Last-Resort-Project/blob/UI/Navigation%20Map/NewProject.pdf). We recommend you to download the pdf as there are some screens clickable.
 
