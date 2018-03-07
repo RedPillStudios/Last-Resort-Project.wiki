@@ -1,14 +1,17 @@
 # Page content
+
 * [Narrative structure](#narrative-structure)
 * [Analysis of each level](#analysis-of-each-level)
-  * [Level 1](#level-1:-city-wasteland)
+  * [Level 1](#level-1)
   * [Level 2](#level-2-flooded-Wasteland)
   * [Level 3](#level-3:-cave-lair)
   * [Level 4](#level-4:-volcano-lair)
   * [Level 5](#level-5:-outer-space) 
 * [Gameplay](#gameplay)
 * [Controls](#controls)
-# Narrative structure: 
+
+# Narrative structure
+
 The history of “LAST RESORT” take us to a faraway future in which the humanity has done incredible technological advances which has allowed to the human race to start the colonization of the space. After the construction of an important space station in the earth, the electronic system of this highly armed space station, suffers a computer attack which exposes all the system to a virus which makes the defence system and the attack system go crazy and try to destroy the earth, also the occupants of this macro station are on the virus side and they attempt to invade the earth. The last hope of the humanity resides in two combat spaceships that will try to destroy the powerful and well-defended central computer. Our heroes (Both players controlling the two spaceships), will have to fight with the army of invaders that try to destroy them to save the central computer station.
 
 ![](http://www.neogeofun.com/thumbs/lresort.png)
