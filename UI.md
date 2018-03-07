@@ -3,7 +3,7 @@
   * [Start & Main Menu](#start-and-main-menu)
   * [In Game Screens](#in-game-screens)
   * [Back to the Main Menu](#back-to-the-main-menu)
-  * [Level/Game Completed](#level/game-completed)
+  * [Level/Game Completed](#levelgame-completed)
 * [HUD Analysis](#heads-up-display-analysis)
 * [UI Navigation Map](#ui-navigation-map)
 
