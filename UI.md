@@ -88,3 +88,7 @@ Then, the credits will start rolling
 Finally, you can see the screen flow (or navigation map) in the next image. Also, you can see the pdf [here](https://github.com/RedPillStudios/Last-Resort-Project/blob/UI/Navigation%20Map/NewProject.pdf). We recommend you to download the pdf as there are some screens clickable.
 
 ![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/UI/Navigation%20Map/PNGs/All%20Together.png)
+
+***
+
+> Go [Up](#page-content) or Return [Home](https://github.com/RedPillStudios/Last-Resort-Project/wiki)
