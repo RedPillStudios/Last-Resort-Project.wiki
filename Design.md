@@ -2,7 +2,7 @@
 
 * [Narrative structure](#narrative-structure)
 * [Analysis of each level](#analysis-of-each-level)
-  * [Level 1](#level-1,-city-wasteland)
+  * [Level 1](#level-1-(city-wasteland))
   * [Level 2](#level-2-flooded-Wasteland)
   * [Level 3](#level-3:-cave-lair)
   * [Level 4](#level-4:-volcano-lair)
@@ -20,7 +20,7 @@ The history of “LAST RESORT” take us to a faraway future in which the humani
 
 The game have five levels in total, let's analyze all of them!
 
-## Level 1, City Wasteland
+## Level 1 (City Wasteland)
 
 ### Items(power-Up's)
 
