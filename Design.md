@@ -21,7 +21,7 @@ The history of “LAST RESORT” take us to a faraway future in which the humani
 The game have five levels in total, let's analyze all of them!
 
 ## Level 1 - City Wasteland
-###### City Wasteland
+
 ### Items(power-Up's)
 
 | Sprites       | Name          |Points | Description | 
@@ -45,7 +45,7 @@ The game have five levels in total, let's analyze all of them!
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Boss_Enemy.gif)               | hunters boss  |?          |   300      |same as hunters but in red |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Boss_Stage_1.gif)               | final boss    |?          |   5000     | end boss level           |
 
-## Level 2: Flooded Wasteland
+## Level 2 - Flooded Wasteland
 
 ### Items(power-Up's)
 
@@ -72,7 +72,7 @@ The game have five levels in total, let's analyze all of them!
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Boss_Enemy.gif)               |boss protectors|?          |  ?         |enemies which a aside the boss(two)|
 |               |final boss     |?          |   1500      | end boss level           |
 
-## Level 3: Cave Lair
+## Level 3 - Cave Lair
 
 ### Items(power-Up's)
 
@@ -100,7 +100,7 @@ The game have five levels in total, let's analyze all of them!
 |               |EyeSpaceShip   |?          |  2000       |            |
 |               |Boss           |?          |  2500       |            |
 
-## Level 4: Volcano Lair
+## Level 4 - Volcano Lair
 
 ### Items(power-Up's)
 
@@ -132,7 +132,7 @@ The game have five levels in total, let's analyze all of them!
 |           ?   | mini-boss     |-          |  -          |tree cannons|
 |           ?   | Boss capsules |?          |  ?          |   weak pointz of the boss        |
 |           ?   | Boss capsules 2 |?        |  ?        |     weak pointz of the boss          |
-## Level 5: Outer Space
+## Level 5 - Outer Space
 
 ### Items(power-Up's)
 
@@ -174,10 +174,7 @@ The game have five levels in total, let's analyze all of them!
 # Gameplay
 
 The goal of the game is to pass all levels, in concrete 5 of them, and kill the bosses at the end of each level. The player drives a cyber jet and an indestructible robot drone which is use as a shield against small projectiles or as a weapon with multi-directional fire, a concussion launch capabilities. The drone can be controlled to stop and move it in any position around the yet.
-This one can be upgraded in three different types of firepower and speed, those upgrades are archive collecting powers.    
-
-
-
+This one can be upgraded in three different types of firepower and speed, those upgrades are archive collecting powers.
 
 ## Control mechanics:
 ### Movement
