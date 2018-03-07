@@ -245,12 +245,6 @@ First of all, if the player presses the button start, the game will begin, from 
  | A button         |  Shoot (hold to charge the orb)|
  |  B button        |   It locks the orb in a position |
 
+***
 
-### External links:
-
-
-
-
-> [Page of contents](#page-of-contents)
-
-> [Return welcome page](https://github.com/RedPillStudios/Last-Resort-Project/wiki)
+> Go [Up](#page-content) or Return [Home](https://github.com/RedPillStudios/Last-Resort-Project/wiki)
