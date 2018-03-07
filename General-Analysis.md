@@ -90,7 +90,9 @@ All the game versions and ports released were released in the different countrie
 
 # External links
 
-All the links of the web pages to which we have gone to substract information are in the own text above (all the words with a link contains a source of information). Apart of Wikipedia, not only to gather information but to counteract the own wikipedia, we have also used the next pages (they might not be in the text above, so we attach them here):
+All the links of the web pages where we obtain the information, are in the own text above (all the words with a link). Moreover, we added other links where we substracted some more important data.
+
+You have them in the next lines.
 
 *SNK Wiki of [Last Resort](http://snk.wikia.com/wiki/Last_Resort) and [Neo Geo](http://snk.wikia.com/wiki/Neo_Geo_(system)).
 
