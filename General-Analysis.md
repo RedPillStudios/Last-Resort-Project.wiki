@@ -68,7 +68,7 @@ Neo-Geo AES Memory Card
 
 **Dimensions:** Console dimensions are 325x237x60 mm and controller dimensions are 280x190x95 mm.
 
-## Operative system: 
+## Operative system
 
 The arcade version of hardware is named MVS (Multi Video System), capable of loading up to 6 slots in the same machine. On the other hand, the console version of hardware is called AES (Advanced Entertainment System). Both can execute identical machine code, the difference was the price, and a pinout preventing the arcade machines operators from buying a cheaper home version.
 
@@ -90,7 +90,7 @@ All the game versions and ports released were released in the different countrie
 
 ![](https://www.arcadeworks.net/image/data/original_neo_geo_arcade_machine.jpg)
 
-# External links:
+# External links
 
 All the links of the web pages to which we have gone to substract information are in the own text above (all the words with a link contains a source of information). Apart of Wikipedia, not only to gather information but to counteract the own wikipedia, we have also used the next pages (they might not be in the text above, so we attach them here):
 
@@ -110,4 +110,4 @@ But one of the most important pages as information source has been [Neo Geo Deve
 
 ***
 
-> Return to [Welcome Page](https://github.com/AdrianFR99/RedPill-Project1/wiki/Welcome-page)
+> Go [Up](#page-content) or Return to [Welcome Page](https://github.com/AdrianFR99/RedPill-Project1/wiki/Welcome-page)
