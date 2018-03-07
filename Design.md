@@ -120,8 +120,8 @@ The game have five levels in total. You can find an analysis of each one above.
 |:-------------:|:------------- |:---------:|:-----------:|:-----------|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/walker.gif)|  Walkers      |  1        |    100      |      ?     | 
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/spider.gif) |  spiders      |   1       | 200         |      ?     |
-| ?             |   RockCannon  |    -      | -           |      ?     |
-|?              | Brain         |?          |  100        |     ?      |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/cannonrock.gif)             |   RockCannon  |    -      | -           |      ?     |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/brain.png)              | Brain         |?          |  100        |     ?      |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Spacebird.gif)             | Space birds   |?          |   ?         |     ?      |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/stickwall.gif)| Stick Blockers|?          |   ?         |?           |
 |?              | Stone Blockers| ?         |  ?          |  ?         |
