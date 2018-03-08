@@ -8,12 +8,12 @@
   * [Level 4](#level-4---volcano-lair)
   * [Level 5](#level-5---outer-space) 
 * [Gameplay](#gameplay)
-*[Mechanics](#mechanics)
-  *[Movement](#movement)
-  *[Shooting](#shooting)
-  *[Upgrades](#upgrades)
-  *[Power Ups](#power-ups)
-  *[Hit Points, Score and Lives](#hit-points,-score-and-lives)
+* [Mechanics](#mechanics)
+  * [Movement](#movement)
+  * [Shooting](#shooting)
+  * [Upgrades](#upgrades)
+  * [Power Ups](#power-ups)
+  * [Hit Points, Score and Lives](#hit-points,-score-and-lives)
 * [Controls](#controls)
 
 # Narrative structure
