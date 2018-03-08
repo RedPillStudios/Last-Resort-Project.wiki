@@ -51,7 +51,7 @@ The game have five levels in total. You can find an analysis of each one above.
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Tank.gif)               | Tank          | ?         |   2000      | This tank is the 2nd mini-boss we encounter with, this one will shoot the player with two turrets. The first one has a slow fire-rate, will shoot at intervals of **5 second**, instead, the other turret has a faster and constant fire-rate. About the movement, the tank will move forwards in order to not lose sight of the player and be there until it kills it or until the player destroys it |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Hunter.gif)               |Hunters        | 8?        |  300        |Hunter will track your position and will hunt you, the player has to be careful because hunters won't stop moving toward the player until he/she is dead |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Boss_Enemy.gif)               | Hunters boss  |?          |   300      |Similar physically to suiciders , the hunter bosses use the same mechanics as the hunters, with the only difference, that these ones, only are summon when the player is fighting with the final boss|
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Boss_Stage_1.gif)               | Final boss    |?          |   5000     | Giant robot with a determined pattern of attacks. The first one consists in throwing  a fireball, the second one in charging forward in order to collide and kill the player's ship, and finally will throw a group of projectiles following a parabola trajectory. |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Boss_Stage_1.gif)               | Final boss    |?          |   5000     | Giant robot with a determined pattern of attacks. The first one consists in throwing a fireball, the second one in charging forward in order to collide and kill the player's ship, and finally will throw a group of projectiles following a parabola trajectory. |
 
 ## Level 2 - Flooded Wasteland
 
@@ -67,15 +67,15 @@ The game have five levels in total. You can find an analysis of each one above.
 
 | Sprites       | Name          |Hits       | points      | description|
 |:-------------:|:--------------|:---------:|:-----------:|:-----------|
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Wasp.gif)               |    Wasp       |     1     |   100       |            |
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Rinho.gif)               | rinos         |1 hit ball/?|   300      |            |
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/ZigZag.gif)               | zigzag        |1      |   100       |            |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Wasp.gif)               |    Wasp       |     1     |   100       |Basic enemy. They just pass through the screen without shooting, following a linear trajectory.            |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Rinho.gif)               | rinos         |1 hit ball/?|   300      |The Rhino follows a [sinusoidal](https://en.wikipedia.org/wiki/Sine_wave) trajectory. They do not shoot, they act as an obstacle that the player has to dodge or kill.                          |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/ZigZag.gif)               | zigzag        |1      |   100       | They follow a zigzag movement. They do not shoot either, they are only an obstacle to dodge or kill.           |
 |               |EnemyShip(human |1          |  100        |     ?      |
 |               |EnemyShip2(brown|1?         |   100?      |     ?      |
 |               | worm          |?          |   1000      |?           |
 |               |RotatorsPlat.  | ?         |  100        |  ?         |
 |               | minTurrets    | ?         |  100        |?           |
-|               | hunters boss  |?          |   300      |same as hunters but in red |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Boss_Enemy.gif)               | hunters boss  |?          |   300      |Similar physically to suiciders , the hunter bosses use the same mechanics as the hunters, with the only difference, that these ones, only are summon when the player is fighting with the final boss|
 |               |mini-Tank      |?          |  300        | ?          |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Boss_Enemy.gif)               |boss protectors|?          |  ?         |Aside the boss(two)|
 |               |final boss     |?          |   1500      | End level  boss         |
@@ -104,7 +104,7 @@ The game have five levels in total. You can find an analysis of each one above.
 |               |Suicide        | 1         |  100        |  ?         |
 |               |mini-Tank      | ?         | 300         |?           |
 |               |hunters        | 8?        |  300        | Follows you   |
-|               |hunters boss   |?          |   300       | As hunters but in red |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Boss_Enemy.gif)               |hunters boss   |?          |   300       |Similar physically to suiciders , the hunter bosses use the same mechanics as the hunters, with the only difference, that these ones, only are summon when the player is fighting with the final boss|
 |               |EyeSpaceShip   |?          |  2000       |            |
 |               |Boss           |?          |  2500       |            |
 
@@ -135,7 +135,7 @@ The game have five levels in total. You can find an analysis of each one above.
 |               |hunters        | 8?        |  300        | Follows you   |
 |               | Suicide       | 1         |  100        |  ?         |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Rinho.gif)               | rhinos         |1 hit ball/?|   300      |            |
-|               | hunters boss  |?          |   300       | As hunters but in red |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Boss_Enemy.gif)               | hunters boss  |?          |   300       | Similar physically to suiciders , the hunter bosses use the same mechanics as the hunters, with the only difference, that these ones, only are summon when the player is fighting with the final boss|
 |?              | Boss          |?          | 2500        |?           |
 |           ?   | mini-boss     |-          |  -          |three cannons|
 |           ?   | Boss capsules |?          |  ?          |   Boss Weak Point        |
@@ -173,7 +173,7 @@ The game have five levels in total. You can find an analysis of each one above.
 |               |hunters        | 8?        |  300        | Follows you   |
 |               | Suicide       | 1         |  100        |  ?         |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Rinho.gif)               | rinos         |1 hit ball/?|   300      |            |
-|               | hunters boss  |?          |   300       |As hunters but in red |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Boss_Enemy.gif)               | hunters boss  |?          |   300       |Similar physically to suiciders , the hunter bosses use the same mechanics as the hunters, with the only difference, that these ones, only are summon when the player is fighting with the final boss|
 |               | BossCannonWalld|?         |   300       |            |
 |               |TurretsNextToBoss |-       |  -          |             |
 |               |         boss  |?          |  5000       |     End level/game boss       |
