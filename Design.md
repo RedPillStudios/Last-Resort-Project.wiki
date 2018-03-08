@@ -51,7 +51,7 @@ The game have five levels in total. You can find an analysis of each one above.
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Tank.gif)               | Tank          | ?         |   2000      |  2nd mini boss|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Hunter.gif)               |hunters        | 8?        |  300        | Follows you   |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Boss_Enemy.gif)               | hunters boss  |?          |   300      |As hunters but in red |
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Boss_Stage_1.gif)               | final boss    |?          |   5000     | End level boss           |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Boss_Stage_1.gif)               | final boss    |?          |   5000     | he final boss is a giant robot which has a determined pattern of attacks, the first one consists in throwing  a fireball, in the second attack the boss will  charge forward you in order to kill you, and finally the last attack will be to throw a group of projectiles following a parabola trajectory . |
 
 ## Level 2 - Flooded Wasteland
 
