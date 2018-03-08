@@ -3,8 +3,22 @@
 ## LEVEL 3:
 ### Battleship Sounds:
 - Emerge from water: 
-- misils:
- shoot:
- explosion
+- Misils shoot and explosion:
+### Standart enemies:
+- Shoot: no
+- Standart explosion:
+### Red capsule enemie:
+- Jump from the water:
+- Jump from the battleship:
+- Shoot:
+### Rocket launcher with a chimney:
+- Shoot:
+- Explosion:
+### Jumper enemy:
+- Jump:
+### Mini boss:
+- Spawn and jump sound:
+- Laser shoot
+###
 
 * Individual links to all the files in wav and ogg format
