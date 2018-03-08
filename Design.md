@@ -42,16 +42,16 @@ The game have five levels in total. You can find an analysis of each one above.
 
 | Sprites       | Name          |Hits       | points      | description|
 |:-------------:|:--------------|:---------:|:-----------:|:-----------|
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Cars.gif)               |    Cars       |     1     |             | They won't attack, they are just in the first level as part of the enviroment, but if the player shoots them, will gain points.| 
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/First_MiniBoss.gif)               | 1 mini boss   |     ?     |  1000       |This enemy is the first mini-boss we encounter with.His attacks will depend on his health, there are two different stages, the first one consist in throwing to the players four green mines, and the other, which is executed when it is at low health, consist charging forward in order collide with us|
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Wasp.gif)               |    Wasp       |     1     |   100       |The wasp is the first basic enemy we come across with, it will just pass through the screen without shooting, following a linear trajectory |
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Rinho.gif)               | rinos         |1 hit ball/?|   300      |The rinos will follow a sinus mathematical function trajectory, and as the Wasp, won't shoot they will act as an obstacle that the player has to dodge or kill              |
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/ZigZag.gif)               | zigzag        |1       |   100       |Similar to the Wasp this enemy will move as a simple zigzag movement, and without shooting as the first enemies|
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Spawn_Enemy.gif)               |suicide        |1      |   100       |They will appear in the middle of the screen and will track you last position that they will detect, that will be the position where the player was when the suiciders spawn|
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Tank.gif)               | Tank          | ?         |   2000      |  2nd mini boss|
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Hunter.gif)               |hunters        | 8?        |  300        | Follows you   |
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Boss_Enemy.gif)               | hunters boss  |?          |   300      |As hunters but in red |
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Boss_Stage_1.gif)               | final boss    |?          |   5000     | The final boss is a giant robot which has a determined pattern of attacks, the first one consists in throwing  a fireball, in the second attack the boss will  charge forward you in order to kill you, and finally the last attack will be to throw a group of projectiles following a parabola trajectory . |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Cars.gif)               |    Cars       |     1     |        100    | This enemy does not attack, they are just in the first level as part of the enviroment. If the player hits them, will gain points.| 
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/First_MiniBoss.gif)               | Mini boss   |     ?     |  1000       |This enemy is the first mini-boss of the game. His attacks deppend on his health. There are two different stages, the first one consists in throwing to the players four green mines. The second one, executed when at low health, consists on charging forward in order to collide with the player's ship.|
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Wasp.gif)               |    Wasp       |     1     |   100       |Basic enemy. They just pass through the screen without shooting, following a linear trajectory.|
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Rinho.gif)               | Rhino        |1 hit ball/?|   300      |The Rhino follows a [sinusoidal](https://en.wikipedia.org/wiki/Sine_wave) trajectory. They do not shoot, they act as an obstacle that the player has to dodge or kill.              |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/ZigZag.gif)               | Zigzag        |1       |   100       |They follow a zigzag movement. They do not shoot either, they are only an obstacle to dodge or kill.|
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Spawn_Enemy.gif)               |Suicide        |1      |   100       |Appear in the middle of the screen and inmediatly after appearing, they track the last position of the ship in order to move there, collide and killing the player.|
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Tank.gif)               | Tank          | ?         |   2000      | This tank is the 2nd mini boss **Falta descripción no?**|
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Hunter.gif)               |Hunters        | 8?        |  300        | Follows you   |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Boss_Enemy.gif)               | Hunters boss  |?          |   300      |As hunters but in red |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Boss_Stage_1.gif)               | Final boss    |?          |   5000     | Giant robot with a determined pattern of attacks. The first one consists in throwing  a fireball, the second one in charging forward in order to collide and kill the player's ship, and finally will throw a group of projectiles following a parabola trajectory. |
 
 ## Level 2 - Flooded Wasteland
 
@@ -104,7 +104,7 @@ The game have five levels in total. You can find an analysis of each one above.
 |               |Suicide        | 1         |  100        |  ?         |
 |               |mini-Tank      | ?         | 300         |?           |
 |               |hunters        | 8?        |  300        | Follows you   |
-|               |hunters boss   |?          |   300       |As hunters but in red |
+|               |hunters boss   |?          |   300       | As hunters but in red |
 |               |EyeSpaceShip   |?          |  2000       |            |
 |               |Boss           |?          |  2500       |            |
 
@@ -135,7 +135,7 @@ The game have five levels in total. You can find an analysis of each one above.
 |               |hunters        | 8?        |  300        | Follows you   |
 |               | Suicide       | 1         |  100        |  ?         |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Rinho.gif)               | rhinos         |1 hit ball/?|   300      |            |
-|               | hunters boss  |?          |   300       |As hunters but in red |
+|               | hunters boss  |?          |   300       | As hunters but in red |
 |?              | Boss          |?          | 2500        |?           |
 |           ?   | mini-boss     |-          |  -          |three cannons|
 |           ?   | Boss capsules |?          |  ?          |   Boss Weak Point        |
