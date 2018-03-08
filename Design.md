@@ -200,7 +200,7 @@ Also, the HOU brings more advantages. For example, it has a default shot by itse
 
 And finally, by upgrading the ship (see [here](#ship) the ship upgrade mechanics) **//Complete with the other shoot mechanics (lasers/missiles)**
  
-### Ship Upgrades
+## Ship Upgrades
 
 The ship can be upgraded along the match, by to picking up the different powers in the level. There are 4 levels of upgrade:
 
@@ -211,7 +211,7 @@ The ship can be upgraded along the match, by to picking up the different powers 
  |3      |The orb with and lasers/missiles(depends on power)|
  |4      |The orb with max.level of lasers/missiles|
 
-### Powers
+## Powers
 
 The powers distributed in all the game, are indispensable if players want to pass through the game. The next tables shows and describes the different powers.
 
@@ -225,7 +225,7 @@ The powers distributed in all the game, are indispensable if players want to pas
 | S    |Boost the ship's speed and maneuverability|
 |inverse S    |Slows the ship down|
 
-### Hit points, score, and lives
+## Hit points, score, and lives
 
 The player has three lives per credit that are shown in the upper-left corner of the screen. When the player loses all lives, he will have the change of continue the game in the last checkpoint. If he choose this option, he will lose one credit (with no credits he won't be abe to continue), all the points scored and will start again at the last checkpoint of the current level. **//MIERDA LOS CHECKPOINTS ME CAGO EN DIOS**
 
