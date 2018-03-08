@@ -231,7 +231,7 @@ The powers distributed in all the game, are indispensable if players want to pas
 | S    |Boost the ship's speed and maneuverability|
 |inverse S    |Slows the ship down|
 
-## Hit points, score, and lives
+## Hit points, Score and Lives
 
 The player has three lives per credit that are shown in the upper-left corner of the screen. When the player loses all lives, he will have the change of continue the game in the last checkpoint. If he choose this option, he will lose one credit (with no credits he won't be abe to continue), all the points scored and will start again at the last checkpoint of the current level. **//MIERDA LOS CHECKPOINTS ME CAGO EN DIOS**
 
