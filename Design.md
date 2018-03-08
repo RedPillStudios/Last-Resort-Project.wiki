@@ -28,9 +28,9 @@ The game have five levels in total. You can find an analysis of each one above.
 
 | Sprites       | Name          |Points | Description | 
 | :------------:|:-------------:|:-----:|:------------|
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/L_PowerUP.gif)               |    L power    |   -   |Provides to the player laser beams| 
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/speedSprite.png)               |    S power    |   -   |Provides to the player a speed boost|
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/G_PowerUP.gif)               |    G power    |   -   |Provides to the player two flying missiles|
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/L_PowerUP.gif)               |    L power    |   -   |Provides the player laser beams| 
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/speedSprite.png)               |    S power    |   -   |Provides the player a speed boost|
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/G_PowerUP.gif)               |    G power    |   -   |Provides the player two flying missiles|
  
 ### Enemies
 
@@ -53,9 +53,9 @@ The game have five levels in total. You can find an analysis of each one above.
 
 | Sprites       | Name          |Points | Description | 
 |:-------------:|:-------------:|:-----:|:------------|
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/L_PowerUP.gif)               |    L power    |   -   |Provides to the player laser beams| 
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/speedSprite.png)               |    S power    |   -   |Provides to the player a speed boost|
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/H_Power_Up.gif)               |    H power    |   -   |Provides to the player with clusters missiles|
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/L_PowerUP.gif)               |    L power    |   -   |Provides the player laser beams| 
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/speedSprite.png)               |    S power    |   -   |Provides the player a speed boost|
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/H_Power_Up.gif)               |    H power    |   -   |Provides the player cluster missiles|
 
 ### Enemies
 
@@ -69,9 +69,9 @@ The game have five levels in total. You can find an analysis of each one above.
 |               | worm          |?          |   1000      |?           |
 |               |RotatorsPlat.  | ?         |  100        |  ?         |
 |               | minTurrets    | ?         |  100        |?           |
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Boss_Enemy.gif)               | hunters boss  |?          |   300      |same as hunters but in red |
+|               | hunters boss  |?          |   300      |same as hunters but in red |
 |               |mini-Tank      |?          |  300        | ?          |
-|               |boss protectors|?          |  ?         |Aside the boss(two)|
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Boss_Enemy.gif)               |boss protectors|?          |  ?         |Aside the boss(two)|
 |               |final boss     |?          |   1500      | End level  boss         |
 
 ## Level 3 - Cave Lair
@@ -80,25 +80,25 @@ The game have five levels in total. You can find an analysis of each one above.
 
 | Sprites       | Name          |Points | Description | 
 |:-------------:|:-------------:|:-----:|:------------|
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/L_PowerUP.gif)               |    L power    |   -   |Provides to the player laser beams| 
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/speedSprite.png)               |    S power    |   -   |Provides to the player a speed boost|
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/H_Power_Up.gif)               |    H power    |   -   |Provides to the player with clusters missiles|
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/G_PowerUP.gif)               |    G power    |   -   |Provides to the player two flying missiles|
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/L_PowerUP.gif)               |    L power    |   -   |Provides the player laser beams| 
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/speedSprite.png)               |    S power    |   -   |Provides the player a speed boost|
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/H_Power_Up.gif)               |    H power    |   -   |Provides the player cluster missiles|
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/G_PowerUP.gif)               |    G power    |   -   |Provides the player two flying missiles|
 
 ### Enemies
 
 | Sprites       | Name          |Hits       | points      | description|
 |:-------------:|:--------------|:---------:|:-----------:|:-----------|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/ZigZag.gif)               |zigzag         |1      |   100       |            |
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Spacebird.gif)               | spaceBIRD     |    1      |  100        |      ?     |
+|               | spaceBIRD     |    1      |  100        |      ?     |
 |               | HUGESHIP      |     ?     |             |      ?     |
 |               | Robotfromship |?          |  300        |     ?      |
 |               |TorretShip(mni)|?          |   ?         |     ?      |
 |               |SuicideMine    |?          |   200       |?           |
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Spawn_Enemy.gif)                |Suicide        | 1         |  100        |  ?         |
+|               |Suicide        | 1         |  100        |  ?         |
 |               |mini-Tank      | ?         | 300         |?           |
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Hunter.gif)               |hunters        | 8?        |  300        | Follows you   |
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Boss_Enemy.gif)               |hunters boss   |?          |   300       |As hunters but in red |
+|               |hunters        | 8?        |  300        | Follows you   |
+|               |hunters boss   |?          |   300       |As hunters but in red |
 |               |EyeSpaceShip   |?          |  2000       |            |
 |               |Boss           |?          |  2500       |            |
 
@@ -118,23 +118,23 @@ The game have five levels in total. You can find an analysis of each one above.
 
 | Sprites       | Name          |Hits       | points      | description|
 |:-------------:|:------------- |:---------:|:-----------:|:-----------|
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/walker.gif)|  Walkers      |  1        |    100      |      ?     | 
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/spider.gif) |  spiders      |   1       | 200         |      ?     |
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/cannonrock.gif)             |   RockCannon  |    -      | -           |      ?     |
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/brain.png)              | Brain         |?          |  100        |     ?      |
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Spacebird.gif)             | Space birds   |?          |   ?         |     ?      |
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/stickwall.gif)| Stick Blockers|?          |   ?         |?           |
+|  ?            |  Walkers      |  1        |    100      |      ?     | 
+| ?             |  spiders      |   1       | 200         |      ?     |
+| ?             |   RockCannon  |    -      | -           |      ?     |
+|?              | Brain         |?          |  100        |     ?      |
+|?              | Space birds   |?          |   ?         |     ?      |
+|?              | Stick Blockers|?          |   ?         |?           |
 |?              | Stone Blockers| ?         |  ?          |  ?         |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/ZigZag.gif)               | zigzag        |1 hit      |   100       |            |
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Hunter.gif)               |hunters        | 8?        |  300        | Follows you   |
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Spawn_Enemy.gif)                | Suicide       | 1         |  100        |  ?         |
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Rinho.gif)               | rinos         |1 hit ball/?|   300      |            |
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Boss_Enemy.gif)               | hunters boss  |?          |   300       |As hunters but in red |
+|               |hunters        | 8?        |  300        | Follows you   |
+|               | Suicide       | 1         |  100        |  ?         |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Rinho.gif)               | rhinos         |1 hit ball/?|   300      |            |
+|               | hunters boss  |?          |   300       |As hunters but in red |
 |?              | Boss          |?          | 2500        |?           |
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/stalkerMine.gif)              |stlker mine    |?          |?            |?           |
 |           ?   | mini-boss     |-          |  -          |three cannons|
 |           ?   | Boss capsules |?          |  ?          |   Boss Weak Point        |
 |           ?   | Boss capsules 2 |?        |  ?        |     Boss Weak Point          |
+
 ## Level 5 - Outer Space
 
 ### Items
@@ -150,24 +150,24 @@ The game have five levels in total. You can find an analysis of each one above.
 
 | Sprites       | Name          |Hits       | points      | description|
 |:-------------:|:--------------|:---------:|:-----------:|:-----------|
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/ZigZag.gif)               | zigzag        |1          |   100       |            |
+|               | zigzag        |1          |   100       |            |
 | ?             |SpaceShipTorret|     ?     |  300        |      ?     |
 | ?             |SpaceShip      |     ?     |  ?          |      ?     |
 |?              |SpaceShipTurretsquare|?          |  ?          |     ?      |
 |?              |WalkerTitans   |?          |  300        |     ?      |
 |?              |SpaceTurret2   |?          |   ?         |?           |
 |?              |SpaceTurret3   |?          |   ?         |?           |
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Spacebird.gif)               | spaceBIRD     |    1      |  100        |      ?     |
+|               | spaceBIRD     |    1      |  100        |      ?     |
 |?              |BigSpaceShipTurret| ?         |  ?          |?           |
 |?              |Reactors       |?          |  ?          |?           |
 |           ?   |Pulpos         |?          | 300         | ?          |
 |           ?   |missiles       |?          |  ?          | ?          |
 |           ?   |energy"Core"Ship|?         |  ?          | ?          |
 |           ?   |asteroids      |?          |  ?          | ?          |
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Hunter.gif)               |hunters        | 8?        |  300        | Follows you   |
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Spawn_Enemy.gif)                | Suicide       | 1         |  100        |  ?         |
+|               |hunters        | 8?        |  300        | Follows you   |
+|               | Suicide       | 1         |  100        |  ?         |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Rinho.gif)               | rinos         |1 hit ball/?|   300      |            |
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Boss_Enemy.gif)               | hunters boss  |?          |   300       |As hunters but in red |
+|               | hunters boss  |?          |   300       |As hunters but in red |
 |               | BossCannonWalld|?         |   300       |            |
 |               |TurretsNextToBoss |-       |  -          |             |
 |               |         boss  |?          |  5000       |     End level/game boss       |
@@ -176,80 +176,86 @@ The game have five levels in total. You can find an analysis of each one above.
 *Collision layout.
 # Gameplay
 
-The goal of the game is to go through all levels, in concrete 5 of them, by surviving and killing all the enemies and kill all the bosses at the end of each level. The player drives a cyber jet and a indestructible robot drone (HOU) which is used as a shield against small projectiles and collisions or as a weapon with multi-directional movement (allowing to shoot in many directions). More precisely, the HOU can be moved by the player around the ship and it can be blocked in one position and rotated in his own axis.
+The goal of the game is to go through all levels, in concrete 5 of them, by surviving and killing all the enemies and kill all the bosses at the end of each level. The player drives a cyber jet and a indestructible robot drone (High Orbital Unit, HOU) which is used as a shield against small projectiles and collisions or as a weapon with multi-directional movement (allowing to shoot in many directions). More precisely, the HOU can be moved by the player around the ship and it can be blocked in one position and rotated in his own axis.
 
 The ship can be upgraded with three different types of firepower and speed by collecting different kind of pick-ups that appear on the screen.
 
 # Mechanics
 
-### Movement
+## Movement
 
-By moving the joystick, the jet moves around freely. When the player obtains the robot drone (HOU), this can be moved. It rotates around the ship in the opposite direction of the player's movement, meaning that if the movement is up, the ball will rotate around you until get to a downward position and aiming also downwards. The same rule applies for the other directions. 
+### Ship and HOU's movement
 
-There are different enemies, which means, different movements. Some of them will just move in a straight line, as are the first enemies you come across with, the [wasps](##level-1) others like the [rinhos](##level-1) move as sinus function, the [hunters](##level-1) and [suicide](##level-1) which track your position and harass you, the [zig-zag](##level-1), this will move as a simple zigzag movement, and of course, the bosses and mini-bosses, which each one has is own movement mechanic.
+By moving the joystick, the jet moves around freely. When the player obtains the robot drone (HOU), this can be moved. It rotates around the ship in the opposite direction of the player's movement, meaning that if the movement is upwards, the ball will rotate around you until get to a downward position and aiming also downwards, so it follows the opposite movement direction of the ship. The same rule applies for the other directions. 
 
-(If you want to know more about the mechanics of the enemies check the different levels design where we describe all of them.)
+### Enemies' movement
 
-### Shooting
-We have two type of shoot without counting the [powerups](#powerups), the first and basic, which the jet has as a default. The other shoot will we a projectile, the cyber robot ball, the player has to charge the shoot in order to have more firepower. This second shoot it's very powerful, can kill almost all the enemies with a single hit.
+There are different enemies, some of them will just move in a straight line, as the first enemies you come across with, the [wasps](##level-1). Others like the [rhinos](##level-1) move following a sinusoidal function. [Hunters](##level-1) and [suicide](##level-1) enemies track your position and harass you, and the [zig-zag](##level-1) will move with a simple zigzag movement. Finally, each boss and mini-boss has its own movement mechanic. **//Hay q describirlo aqui**
+
+## Shooting
+
+The player's ship has a default shoot; everytime that the player press A, a laser bullet will be shot. Also, when the player gets the HOU, he can keep pressed the A button to shoot off the HOU in the direction that the own robot drone is aiming. The strength with which is fired it can be controlled by a bar in the lower left corner of the screen. The more time pressing and holding the A button, the more the bar grows and, therefore, the stronger the shot. This is a very powerful attack, can kill almost all the enemies with a single hit if the player throws the HOU with the maximum strength as possible.
+
+Also, the HOU brings more advantages. For example, it has a default shot by itself, a green laser that is controlled with the default ship's shoot, meaning that each time that the player fires, the HOU does it too.
+
+And finally, by upgrading the ship (see [here](#ship) the ship upgrade mechanics) **//Complete with the other shoot mechanics (lasers/missiles)**
  
-### Ship
-The ship can be upgraded along the match, to obtain the different upgrades the players has to pick up the 
-powers that are at the level. There are 4 levels for upgrade:
+### Ship Upgrades
+
+The ship can be upgraded along the match, by to picking up the different powers in the level. There are 4 levels of upgrade:
 
  | Levels|Description|
  |:-----:|:----------|
- |1      |The ship without orb(default)|
+ |1      |The ship without orb (default)|
  |2      |The orb and its green bullets|
- |3      |The orb and lasers/missiles(depends on power)|
+ |3      |The orb with and lasers/missiles(depends on power)|
  |4      |The orb with max.level of lasers/missiles|
 
 ### Powers
-The powers that are distributed in all the game ,are indispensable if players want to pass the game, here 
-we show the different types and his characteristics.
+
+The powers distributed in all the game, are indispensable if players want to pass through the game. The next tables shows and describes the different powers.
 
 |Power |Description|
 |:----:|:---------|
 |Blue  |The blue orb rebounds off walls|
-|Red   |Red orb rolls along walls and hit anything in the way|
-|H     |Gives you cluster missiles|
-| L    |Gives you lasers|
-| G    |Two missiles that fly above and below you|
-| S    |Boost your speed and maneuverability|
-|inverse S    |will slow you down, careful!!|
+|Red   |Red orb rolls along walls hitting anything in the way|
+|H     |Adds the ship cluster missiles|
+| L    |Adds the ship lasers|
+| G    |Adds the ship two missiles that fly above and below you describing a parabola (like throwing a bomb)|
+| S    |Boost the ship's speed and maneuverability|
+|inverse S    |Slows the ship down|
 
 ### Hit points, score, and lives
 
-The player has a determined number of lifes, which are shown in the upper-left part of the screen, every time
-the player get kill, you will lose a life, and start again at the beginning of the level you are.
+The player has three lives per credit that are shown in the upper-left corner of the screen. When the player loses all lives, he will have the change of continue the game in the last checkpoint. If he choose this option, he will lose one credit (with no credits he won't be abe to continue), all the points scored and will start again at the last checkpoint of the current level. **//MIERDA LOS CHECKPOINTS ME CAGO EN DIOS**
 
-If the player receives one hit by a shoot of an enemy, crash with a wall or any objects in the game(enemies also)
-you die. On the other hand, some enemies will need more than one hit to kill them, especially the bosses. 
-Killing an enemy will grant points to players, depending on the enemy kill the number of points will vary between 
-100-?(5000) and at the end of every level the player will see the total score achieved, and at the end of the whole match, the result can be seen in a score list with other players scores. The more points the players have, higher will be the position of the player on the list.
+If the player receives one hit by a shoot of an enemy, or crashes with a wall or any object in the game (enemies too),
+it will lose a life and will reappear in the last checkpoint with the same points than before loosing the life. On the other hand, some enemies will need more than one hit to get killed, especially the bosses.
+
+Killing an enemy will grant points to the player. Depending on the enemy, the number of points will vary between 
+100-?(5000) and at the end of every level the player will see the total score achieved. He can also see it at the right left corner of the screen along with the lives remaining. Some enemies are killed by one hit, but some others will need more than one, especially the bosses. **//Tabla de hits por enemigo cdo la tengamos**
+
+At the end of the whole match, the total score made can be seen in a ranking among with other player's scores. The more points the players have, the higher position will have.
     
 
 # Controls
 
-With four simple buttons, we are able to play Last Resort!, which are:
+The game has 4 control inputs, those are:
 
-* Start 
+* Start Button
 * Joystick 
-* Two buttons(A and B).
+* Buttons A and B.
 
-First of all, if the player presses the button start, the game will begin, from here the user will just use the joystick to move around with the jet and along with this movement , the rotation of the orb will we trigger. Enemies will come to kill the player, so in order to destroy them,players have to press the A button, which will allow us to shot(holding A will charge the cyber ball, the when stop pressing the button the ball will be thrown). Finally, if the player wants to lock the orb he/she just have to press the second and last button, the B one.
+The start button is a generic button with which, for example, he can jump from a screen to another, begin the game at the start when coins are inserted, be able to make another player join...
+
+The joystick is to control the movement of the ship and the HOU.
+
+The A button, it allows to shoot. Holding it will charge the HOU to be fired when it stops pressing.
+
+And the B button allows to lock the HOU in the position it is.
 
 
 ![](https://stopxwhispering.files.wordpress.com/2013/03/neo-geo-x-gold-limited-edition-arcade-joystick.jpg)
-
-
-
- |buttons          |  Action|
- |:----------------:|:---------------|
- |  Start           |  The game starts|
- | Joystick         |  movement of the jet|
- | A button         |  Shoot (hold to charge the orb)|
- |  B button        |   It locks the orb in a position |
 
 ***
 
