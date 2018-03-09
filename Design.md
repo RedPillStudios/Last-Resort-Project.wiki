@@ -36,6 +36,7 @@ The game have five levels in total. You can find an analysis of each one above.
 | :------------:|:-------------:|:-----:|:------------|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/L_PowerUP.gif)               |    L power    |   -   |Provides the player laser beams| 
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/speedSprite.png)               |    S power    |   -   |Provides the player a speed boost|
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/H_Power_Up.gif)               |    H power    |   -   |Provides the player cluster missiles|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/G_PowerUP.gif)               |    G power    |   -   |Provides the player two flying missiles|
  
 ### Enemies
@@ -62,6 +63,7 @@ The game have five levels in total. You can find an analysis of each one above.
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/L_PowerUP.gif)               |    L power    |   -   |Provides the player laser beams| 
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/speedSprite.png)               |    S power    |   -   |Provides the player a speed boost|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/H_Power_Up.gif)               |    H power    |   -   |Provides the player cluster missiles|
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/G_PowerUP.gif)               |    G power    |   -   |Provides the player two flying missiles|
 
 ### Enemies
 
