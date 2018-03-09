@@ -35,8 +35,8 @@
 ## LEVEL 2:
 - Enemy Ship human (spawn):
 - Enemy Ship human (combustion):
-- Ship inmersion:
-- Ship getting out of the watter:
+- Space Ship inmersion in watter:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_2/203.%20Ship%20immersion.wav)          
+- Ship getting out of the watter:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_2/204.%20Ship%20getting%20out%20of%20the%20water.wav)
 - Worm spawn:
 - Worm emerging from watter:
 - Worm getting into the watter:
