@@ -49,7 +49,12 @@
 - Suicide Mine jump:
 - SuicideMine explosion:
 - Eye Space Ship spawn:
-- Eye Space Ship laser shoot:
+- Eye Space Ship open + laser shoot:
+- Final Boss spawn:
+- Final boss Atack 1:
+- Final Boss Blue lasser atack 2:
+
+
 
 
 
