@@ -1,4 +1,4 @@
-# Mood analysis:
+# Mood analysis
  
 Last Resort is a pixel art game. His art reproduces a far away future where technology has advanced significantly, this can be seen in all the enemies robots, humans, turrets and spaceships, that have a futuristic appearance. The machines shoot laser beams, rockets, and some other creative projectiles. 
 
