@@ -8,6 +8,15 @@ Last Resort is a pixel art game. His art reproduces a far away future where tech
 
 # Level art
 
+The art of the game, and so, of each level, it has to be related with the narrative structure of the game in order to succesfully express what the game is saying, so we will see how both have a logical connection and how the art is made in order to achieve a good implementation to represent the story.
+
+## Level 1
+
+![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%201/Captura%20de%20pantalla%20(39).png)
+
+The game starts in the middle of the action, just when the Earth's invasors are raiding a city, the player appears with its ship, showing everyone that there's still hope, over a highway full of cars and destroying all enemies coming.
+
+A city in the background  
 
 
 
