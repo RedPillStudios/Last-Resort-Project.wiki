@@ -77,8 +77,8 @@ The game have five levels in total. You can find an analysis of each one above.
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/mini-torret.gif)               | minTurrets    | ?         |  100        |As the name says, this enemy is small turret located in the walls of the entire level. The turrets will shoot smalls projectile which the player will have to dodge or hit with the HOU in order to avoid them|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Boss_Enemy.gif)               | hunters boss  |?          |   300      |Similar physically to suiciders , the hunter bosses use the same mechanics as the hunters, with the only difference, that these ones, only summon when the player is fighting with the final boss|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/mini-tank.gif)               |mini-Tank      |?          |  300        |This small tank moves on the floor and on the ceiling, and will shoot to the player missiles|
-|               |boss protectors|?          |  ?         |This enemies will stand by the final boss|
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/FinalBosslvl2.gif)               |final boss     |?          |   1500      | End level boss |
+|               |boss protectors|?          |  ?         | These enemies will be standing next to the final boss, and will throw green mines as the first mini-boss of the first level does|
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/FinalBosslvl2.gif)               |final boss     |?          |   1500      | The final boss is a flying ship with a flamethrower cannon and with explosives projectiles with a short-range. The boss will be located in the middle-right part of the screen and it moves along with the side scroll movement.   |
 
 ## Level 3 - Cave Lair
 
@@ -107,7 +107,7 @@ The game have five levels in total. You can find an analysis of each one above.
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Boss_Enemy.gif)               |hunters boss   |?          |   300       |Similar physically to suiciders , the hunter bosses use the same mechanics as the hunters, with the only difference, that these ones, only are summon when the player is fighting with the final boss|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/BigTorret.gif)               |Big turret SHIP |?          | ?       |            |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/REDEYE.gif)               |EyeSpaceShip   |?          |  2000       |            |
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/FinalBosslvl3.png)               |Boss           |?          |  2500       |            |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/FinalBosslvl3.png)               |Boss           |?          |  5000       | |
 
 ## Level 4 - Volcano Lair
 
@@ -125,7 +125,7 @@ The game have five levels in total. You can find an analysis of each one above.
 
 | Sprites       | Name          |Hits       | points      | description|
 |:-------------:|:------------- |:---------:|:-----------:|:-----------|
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/walker.gif)|  Walkers      |  1        |    100      |      ?     | 
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/walker.gif)|  Walkers      |  1        |    100      |This new enemy       ?     | 
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/spider.gif)|  spiders      |   1       | 200         |      ?     |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/cannonrock.gif)|   RockCannon  |    -      | -           |      ?     |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/brain.png)| Brain         |?          |  100        |     ?      |
