@@ -109,7 +109,7 @@ The game have five levels in total. You can find an analysis of each one above.
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Boss_Enemy.gif)               |hunters boss   |?          |   300       |Similar physically to suiciders , the hunter bosses use the same mechanics as the hunters, with the only difference, that these ones, only are summon when the player is fighting with the final boss|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/BigTorret.gif)               |Big turret SHIP |?          | ?       |This part of the huge ship which emerges from the water throws the enemy RobotfromShip |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/REDEYE.gif)               |EyeSpaceShip   |?          |  2000       |This enemy is a mini-boss, which closes and opens in order to expose and protect his weak point, players will have to shoot the weak point to kill it, this one will shoot more than one laser beam simultaneously.|
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/FinalBosslvl3.png)               |Boss           |?          |  5000       |The boss has the same mechanics of exposing and protecting his weak point compared with the previously mini-boss. The boss has to main weak cores in his lateral parts, next to this point there are small capsules which if the players destroy it will grant points. The enemy boss will shoot an energy wave that is unstoppable not even the HOU can block it|
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/FinalBosslvl3.png)               |Boss           |?          |  5000       ||
 
 ## Level 4 - Volcano Lair
 
@@ -140,7 +140,7 @@ The game have five levels in total. You can find an analysis of each one above.
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Rinho.gif)               | rhinos         |1 hit ball/?|   300      | The Rhino follows a [sinusoidal](https://en.wikipedia.org/wiki/Sine_wave) trajectory. They do not shoot, they act as an obstacle that the player has to dodge or kill. |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Boss_Enemy.gif)               | hunters boss  |?          |   300       | Similar physically to suiciders, the hunter bosses use the same mechanics as the hunters, with the only difference, that these ones, only summon when the player is fighting with the final boss|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/stalkerMine.gif)        | StalkerMine   |?          |          |This mine harras the player and when it is next to this one explodes      |
-|?              | Boss          |?          | 2500        |?           |
+|?              | Boss          |?          | 2500        |The boss has the same mechanics of exposing and protecting his weak point compared with the EyeShip mini-boss. The boss has to main weak cores in his lateral parts, next to this point there are small capsules which if the players destroy it will grant points. The enemy boss will shoot an energy wave that is unstoppable not even the HOU can block it|
 |           ?   | mini-boss     |-          |  -          |three cannons|
 |           ?   | Boss capsules |?          |  ?          |   Boss Weak Point        |
 |           ?   | Boss capsules 2 |?        |  ?          |     Boss Weak Point          |
