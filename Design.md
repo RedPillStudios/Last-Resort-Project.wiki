@@ -97,7 +97,7 @@ The game have five levels in total. You can find an analysis of each one above.
 
 | Sprites       | Name          |Hits       | points      | description|
 |:-------------:|:--------------|:---------:|:-----------:|:-----------|
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/ZigZag.gif)               |zigzag         |1      |   100       |            |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/ZigZag.gif)               |zigzag         |1      |   100       |They follow a zigzag movement. They do not shoot either, they are only an obstacle to dodge or kill. |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Spacebird.gif)               | spaceBIRD     |    1      |  100        |      ?     |
 | ![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/ship.png)              | HUGESHIP      |     ?     |             |      ?     |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/scuba.gif)               | Robotfromship |?          |  300        |     ?      |
@@ -127,7 +127,7 @@ The game have five levels in total. You can find an analysis of each one above.
 
 | Sprites       | Name          |Hits       | points      | description|
 |:-------------:|:------------- |:---------:|:-----------:|:-----------|
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/walker.gif)|  Walkers      |  1        |    100      |This new enemy       ?     | 
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/walker.gif)|  Walkers      |  1        |    100      |This new enemy  | 
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/spider.gif)|  spiders      |   1       | 200         |      ?     |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/cannonrock.gif)|   RockCannon  |    -      | -           |      ?     |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/brain.png)| Brain         |?          |  100        |     ?      |
