@@ -107,9 +107,9 @@ The game have five levels in total. You can find an analysis of each one above.
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/mini-tank.gif)                |mini-Tank      | ?         | 300         |This small tank moves on the floor and on the ceiling, and will shoot to the player missiles|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Hunter.gif)               |Hunters        | 8?        |  300        |Hunter will track your position and will hunt you, the player has to be careful because hunters won't stop moving toward the player until he/she is dead |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Boss_Enemy.gif)               |hunters boss   |?          |   300       |Similar physically to suiciders , the hunter bosses use the same mechanics as the hunters, with the only difference, that these ones, only are summon when the player is fighting with the final boss|
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/BigTorret.gif)               |Big turret SHIP |?          | ?       |            |
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/REDEYE.gif)               |EyeSpaceShip   |?          |  2000       |            |
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/FinalBosslvl3.png)               |Boss           |?          |  5000       | |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/BigTorret.gif)               |Big turret SHIP |?          | ?       |This part of the huge ship which emerges from the water throws the enemy RobotfromShip |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/REDEYE.gif)               |EyeSpaceShip   |?          |  2000       |This enemy is a mini-boss, which closes and opens in order to expose and protect his weak point, players will have to shoot the weak point to kill it, this one will shoot more than one laser beam simultaneously.|
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/FinalBosslvl3.png)               |Boss           |?          |  5000       |The boss has the same mechanics of exposing and protecting his weak point compared with the previously mini-boss. The boss has to main weak cores in his lateral parts, next to this point there are small capsules which if the players destroy it will grant points. The enemy boss will shoot an energy wave that is unstoppable not even the HOU can block it|
 
 ## Level 4 - Volcano Lair
 
@@ -131,7 +131,7 @@ The game have five levels in total. You can find an analysis of each one above.
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/spider.gif)|  spiders      |   1       | 200         |The spiders move on the ground and climb on the ceiling, and when there are next to the player, shoot three projectiles as the mini-turrets shoot.|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/cannonrock.gif)|   RockCannon  |    -      | -           |A fixed enemy with the only function of obstructing the way to the players and shooting a laser beam in the fixed direction that is aiming|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/brain.png)| Brain         |?          |  100        |This enemy has a circumferential form which has attached turrets in his surface that will shoot the player |
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Spacebird.gif)               | spaceBIRD     |    1      |  100        |      ?     |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Spacebird.gif)               | spaceBIRD     |    1      |  100        |This enemy moves in undulatory movement, quite similar to the zigzag, but more smooth and faster|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/stickwall.gif)| Stick Blockers|?          |   ?         |This futuristic tube is used as an obstacle|
 |?              | Stone Blockers| ?         |  ?          |A mobile wall which obstructs the way of the player|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/ZigZag.gif)               | zigzag        |1 hit      |   100       |They follow a zigzag movement. They do not shoot either, they are only an obstacle to dodge or kill. |
@@ -143,7 +143,7 @@ The game have five levels in total. You can find an analysis of each one above.
 |?              | Boss          |?          | 2500        |?           |
 |           ?   | mini-boss     |-          |  -          |three cannons|
 |           ?   | Boss capsules |?          |  ?          |   Boss Weak Point        |
-|           ?   | Boss capsules 2 |?        |  ?        |     Boss Weak Point          |
+|           ?   | Boss capsules 2 |?        |  ?          |     Boss Weak Point          |
 
 ## Level 5 - Outer Space
 
