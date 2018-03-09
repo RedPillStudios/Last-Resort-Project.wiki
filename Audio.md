@@ -1,6 +1,6 @@
 * Music: List of each music track with a screenshot of the area where it plays (use ogg format).
 #  FX: List of effects that the game use and the events that fire them (use wav format).
-- NOTE: You have all links to specific sounds, but as they are wav format sounds, you can only listen to them if you download them. You also have a final link to the folder where there are all game sounds.
+- NOTE: You have all links to specific sounds, but as they are wav format sounds, you can only listen to them if you download them in your github desktop. You also have a final link to the folder where there are all game sounds organisated in sounds.
 
 ## SPECIAL SOUNDS:
 - Refill coin sound: [link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/001.%20Coin%20inserted.wav)
@@ -64,10 +64,10 @@
 - Final Boss Blue lasser atack 1(phase 2):[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_3/3lvl/FINAL%20BOSS/Second%20phate/BLUE%20ATACK%20FLYING%20SOUND.wav)
 - Final Boss flying (phase 2):[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_3/3lvl/FINAL%20BOSS/Second%20phate/when%20the%20boss%20moves%20himself%20from%20right%20to%20left%20and%20reverse%20flying.wav)
 ## LEVEL 4:
-- Rock Cannon opening:
-- RockCannon laser shoot:
-- Brain laser shoot:
-- Brain flying sound:
+- Rock Cannon opening:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_4/VAina_Laser/opening.wav)
+- RockCannon laser shoot:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_4/VAina_Laser/Shooting_Laser.wav)
+- Brain laser shoot:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_4/Bola%20con%20torretas%20laser/laser.wav)
+- Brain flying sound:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_4/Bola%20con%20torretas%20laser/ruido_Fondo_Levitacion.wav)
 - 
 
 
