@@ -166,13 +166,13 @@ The game have five levels in total. You can find an analysis of each one above.
 |?              |WalkerTitans   |?          |  300        |     ?      |
 |?              |SpaceTurret2   |?          |   ?         |?           |
 |?              |SpaceTurret3   |?          |   ?         |?           |
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Spacebird.gif)               | spaceBIRD     |    1      |  100        |      ?     |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Spacebird.gif)               | spaceBIRD     |    1      |  100        |This enemy moves in undulatory movement, quite similar to the zigzag, but more smooth and faster|
 |?              |BigSpaceShipTurret| ?         |  ?          |?           |
 |?              |Reactors       |?          |  ?          |?           |
 |           ?   |Pulpos         |?          | 300         | ?          |
 |           ?   |missiles       |?          |  ?          | ?          |
 |           ?   |energy"Core"Ship|?         |  ?          | ?          |
-|           ?   |asteroids      |?          |  ?          | ?          |
+|           ?   |asteroids      |?          |  ?          |The asteroids will obstacle that the player will have to dodge or destroy|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Hunter.gif)               |Hunters        | 8?        |  300        |Hunter will track your position and will hunt you, the player has to be careful because hunters won't stop moving toward the player until he/she is dead |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Spawn_Enemy.gif)               |Suicide        |1      |   100       |Appears in the middle of the screen and immediately after appearing, they track the last position of the ship in order to move there, collide and killing the player.|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Rinho.gif)               | rinos         |1 hit ball/?|   300      |The Rhino follows a [sinusoidal](https://en.wikipedia.org/wiki/Sine_wave) trajectory. They do not shoot, they act as an obstacle that the player has to dodge or kill.|
