@@ -20,17 +20,26 @@
 ## LEVEL 1:
 - Robot sound (First mini boss):
 - Tank engine (Second mini boss):
-- Enemies spawn in geometric forms:
-- Tank Shoot (Second mini boss):
+- Suicide enemy:
+- Tank shoot (Second mini boss):
 - Final boss spawn
 - Final boss atack sound 1 (fireball):
-- Final boss atack sound 2(enemy spawn):
+- Final boss enemy spawn (Hunters boss):
 - Final boss atack sounds 3(blue fireballs):
 - Final Boss atack sounds 4 (mini laser):
 ## LEVEL 2:
-- Kamikaze enemies (Spawn):
-- 
-
+- Enemy Ship human (spawn):
+- Enemy Ship human (combustion):
+- Ship inmersion:
+- Ship getting out of the watter:
+- Worm spawn:
+- Worm emerging from watter:
+- Worm getting into the watter:
+- Mini gunner:
+- Mini tank atack 1:
+- mini-Tank atack 2:
+- Final Boss 2 atack 1:
+- Final Boss 2 atack 2:
  
 
 
