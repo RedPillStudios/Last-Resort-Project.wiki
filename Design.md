@@ -160,18 +160,18 @@ The game have five levels in total. You can find an analysis of each one above.
 | Sprites       | Name          |Hits       | points      | description|
 |:-------------:|:--------------|:---------:|:-----------:|:-----------|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/ZigZag.gif)               | zigzag        |1      |   100       | They follow a zigzag movement. They do not shoot either, they are only an obstacle to dodge or kill.           |
-| ?             |SpaceShipTorret|     ?     |  300        |      ?     |
-| ?             |SpaceShip      |     ?     |  ?          |      ?     |
-|?              |SpaceShipTurretsquare|?          |  ?          |     ?      |
-|?              |WalkerTitans   |?          |  300        |     ?      |
-|?              |SpaceTurret2   |?          |   ?         |?           |
-|?              |SpaceTurret3   |?          |   ?         |?           |
+| ?             |SpaceShipTorret|     ?     |  300        |Turret type 1 |
+| ?             |SpaceShip      |     ?     |  ?          |Giant spaceship which is part of the scenario and will be exposing most of the enemies of the level|
+|?              |SpaceShipTurretsquare|?    |  ?          |Turret type 2  |
+|?              |WalkerTitans   |?          |  300        |This enemies will be moving around, and when they are near to the player they shoot projectiles equal to the ones that shoot the mini-torrets|
+|?              |SpaceTurret2   |?          |   ?         |Turret type 3|
+|?              |SpaceTurret3   |?          |   ?         |Turret type 4|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Spacebird.gif)               | spaceBIRD     |    1      |  100        |This enemy moves in undulatory movement, quite similar to the zigzag, but more smooth and faster|
-|?              |BigSpaceShipTurret| ?         |  ?          |?           |
-|?              |Reactors       |?          |  ?          |?           |
-|           ?   |Pulpos         |?          | 300         | ?          |
+|?              |BigSpaceShipTurret| ?         |  ?          |Turret type 5|
+|?              |Reactors       |?          |  ?          |Part of the ship which can kill the player if it gets too close|
+|           ?   |Pulpos         |?          | 300         |Will harras the player and at the same time will shoot slow projectiles(same projectiles that mini-turrets shoot)|
 |           ?   |missiles       |?          |  ?          | ?          |
-|           ?   |energy"Core"Ship|?         |  ?          | ?          |
+|           ?   |energy"Core"Ship|?         |  ?          |Element we can destroy in order to stop the launching of missiles in a determined part of the level|
 |           ?   |asteroids      |?          |  ?          |The asteroids will obstacle that the player will have to dodge or destroy|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Hunter.gif)               |Hunters        | 8?        |  300        |Hunter will track your position and will hunt you, the player has to be careful because hunters won't stop moving toward the player until he/she is dead |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Spawn_Enemy.gif)               |Suicide        |1      |   100       |Appears in the middle of the screen and immediately after appearing, they track the last position of the ship in order to move there, collide and killing the player.|
