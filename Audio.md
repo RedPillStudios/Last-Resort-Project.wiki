@@ -1,7 +1,7 @@
 * Music: List of each music track with a screenshot of the area where it plays (use ogg format).
 #  FX: List of effects that the game use and the events that fire them (use wav format).
 ## SPECIAL SOUNDS:
-- Refill coin sound: 
+- Refill coin sound: [link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/001.%20Coin%20inserted.wav)
 - Continue? sound:
 ## SPACESHIP SHOOTS:
 - Standart shoot: [link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/004.%20Shot%20-%20center.wav)
