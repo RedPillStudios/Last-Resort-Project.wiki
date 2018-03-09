@@ -4,16 +4,20 @@
 - Refill coin sound: 
 - Continue? sound:
 ## SPACESHIP SHOOTS:
-- Standart shoot:
-- Shied shoot:
-- charged shield shoot:
-- Laser shoot:
-- Rockets shoot sound: 
+- Standart shoot: [link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/004.%20Shot%20-%20center.wav)
+- Shied shoot:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/004.%20Shot%20-%20center.wav)
+- charged shield shoot:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/008.%20Charging%20shot.wav)
+- Laser shoot:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/013.%20Lasser_1-Center.WAV)
+- Laser shoot lvl2:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/014.%20Lasser_2-Center.WAV) 
+- Laser shoot lvl3:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/015.%20Lasser_3-Center.WAV)
+- Rockets shoot sound:
 - Rocked explosion sound:
-- Bomb shoot sound:
-- Bomb explosion sound:
+- Bomb shoot sound: [link](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/SFX%26AUDIOS/SFX/LVL_3/3lvl/WHEN%20YOU%20HAVE%20BOMBS%20WITH%20THE%20'G'%20PICKUP)
+
 ## PICK UP SOUND:
-- Standart Pick Up sound:
+- Damage Upgrade: [link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/018.%20Damage%20upgrade.wav)
+- Upgrade velocity Pick Up sound:
+- Downgrade velocity pick up sound:
 ## EXPLOSIONS:
 - Standart explosion-1:
 -Standart explosion-2:
