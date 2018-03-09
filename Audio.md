@@ -40,9 +40,16 @@
 - mini-Tank atack 2:
 - Final Boss 2 atack 1:
 - Final Boss 2 atack 2:
- 
-
-
+ ## level 3:
+- hugeship emerge from watter:
+- Hugeship Missil launch:
+- Robot from ship emerge from watter:
+- Robot from ship jump from ship:	
+- Robot from ship shoot:
+- Suicide Mine jump:
+- SuicideMine explosion:
+- Eye Space Ship spawn:
+- Eye Space Ship laser shoot:
 
 
 
