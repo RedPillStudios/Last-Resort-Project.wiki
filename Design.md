@@ -141,9 +141,9 @@ The game have five levels in total. You can find an analysis of each one above.
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Boss_Enemy.gif)               | hunters boss  |?          |   300       | Similar physically to suiciders, the hunter bosses use the same mechanics as the hunters, with the only difference, that these ones, only summon when the player is fighting with the final boss|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/stalkerMine.gif)        | StalkerMine   |?          |          |This mine harras the player and when it is next to this one explodes      |
 |?              | Boss          |?          | 2500        |The boss has the same mechanics of exposing and protecting his weak point compared with the EyeShip mini-boss. The boss has to main weak cores in his lateral parts, next to this point there are small capsules which if the players destroy it will grant points. The enemy boss will shoot an energy wave that is unstoppable not even the HOU can block it|
-|           ?   | mini-boss     |-          |  -          |three cannons|
-|           ?   | Boss capsules |?          |  ?          |   Boss Weak Point        |
-|           ?   | Boss capsules 2 |?        |  ?          |     Boss Weak Point          |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/three%20cannons.png)              | mini-boss     |-          |  -          |three cannons|
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/main%20core.png)| Boss capsules |?          |  ?          |   Boss Weak Point        |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/secundary%20core.png)| Boss capsules 2 |?        |  ?          |     Boss Weak Point          |
 
 ## Level 5 - Outer Space
 
