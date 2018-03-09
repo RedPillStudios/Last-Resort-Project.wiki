@@ -33,26 +33,27 @@
 - Final boss atack sounds 3(blue fireballs):
 - Final Boss atack sounds 4 (mini laser):
 ## LEVEL 2:
-- Enemy Ship human (spawn):
-- Enemy Ship human (combustion):
+- Enemy Ship human (spawn):[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_2/201.%20Kamikaze%20(spawn).wav)
+- Enemy Ship human (combustion):[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_2/202.%20Kamikaze%20(combustion).wav)
 - Space Ship inmersion in watter:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_2/203.%20Ship%20immersion.wav)          
 - Ship getting out of the watter:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_2/204.%20Ship%20getting%20out%20of%20the%20water.wav)
-- Worm spawn:
-- Worm emerging from watter:
-- Worm getting into the watter:
-- Mini gunner:
-- Mini tank atack 1:
-- mini-Tank atack 2:
-- Final Boss 2 atack 1:
-- Final Boss 2 atack 2:
+- Worm spawn:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_2/206.%20Snake%20(spawn).wav)
+- Worm emerging from watter:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_2/205.%20Snake%20(emerging).wav)
+- Worm getting into the watter: [link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_2/207.%20Snake%20(getting%20into%20the%20water).wav)
+- Mini gunner:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_2/208.%20Gunner.wav)
+- Mini tank atack 1:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_2/209.%20Spider%20tank%20-%20Attack%20-%201.wav)
+- mini-Tank atack 2:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_2/210.%20Spider%20tank%20-%20Attack%20-%202.wav)
+- Final Boss 2 atack 1:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_2/211.%20Boss%202%20-%20Attack%201.wav)
+- Final Boss 2 atack 2:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_2/212.%20Boss%202%20-%20Attack%202.WAV)
  ## level 3:
-- hugeship emerge from watter:
-- Hugeship Missil launch:
-- Robot from ship emerge from watter:
-- Robot from ship jump from ship:	
-- Robot from ship shoot:
-- Suicide Mine jump:
-- SuicideMine explosion:
+- hugeship emerge from watter:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_3/3lvl/battleship/emerge%20from%20the%20water/EMERGE.wav)
+- Hugeship Missil launch:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_3/3lvl/battleship/grey%20missiles/launch.wav)
+- Hugeship Missil explosion:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_3/3lvl/battleship/grey%20missiles/explosion.wav)
+- Robot from ship emerge from watter:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_3/3lvl/red%20cabine%20enemy/JUMP%20OFF%20THE%20WATER/JUMP%20FROM%20WATER.wav)
+- Robot from ship jump from ship:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_3/3lvl/red%20cabine%20enemy/JUMP%20OFF%20THE%20WATER/JUMP%20FROM%20BATTLESHIP.wav)	
+- Robot from ship shoot:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_3/3lvl/red%20cabine%20enemy/SHOOT/shoot.wav)
+- Suicide Mine jump:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_3/3lvl/jumper%20enemy%20zone%20with%20out%20water/jump.wav)
+- Suicide Mine explosion:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_3/3lvl/jumper%20enemy%20zone%20with%20out%20water/His%20oen%20explosion.wav)
 - Eye Space Ship spawn:
 - Eye Space Ship open + laser shoot:
 - Final Boss spawn:
