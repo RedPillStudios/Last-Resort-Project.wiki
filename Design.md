@@ -78,7 +78,7 @@ The game have five levels in total. You can find an analysis of each one above.
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Boss_Enemy.gif)               | hunters boss  |?          |   300      |Similar physically to suiciders , the hunter bosses use the same mechanics as the hunters, with the only difference, that these ones, only are summon when the player is fighting with the final boss|
 |               |mini-Tank      |?          |  300        | ?          |
 |               |boss protectors|?          |  ?         |Aside the boss(two)|
-|               |final boss     |?          |   1500      | End level  boss         |
+|               |final boss     |?          |   1500      | End level boss |
 
 ## Level 3 - Cave Lair
 
@@ -96,7 +96,7 @@ The game have five levels in total. You can find an analysis of each one above.
 | Sprites       | Name          |Hits       | points      | description|
 |:-------------:|:--------------|:---------:|:-----------:|:-----------|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/ZigZag.gif)               |zigzag         |1      |   100       |            |
-|               | spaceBIRD     |    1      |  100        |      ?     |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Spacebird.gif)               | spaceBIRD     |    1      |  100        |      ?     |
 |               | HUGESHIP      |     ?     |             |      ?     |
 |               | Robotfromship |?          |  300        |     ?      |
 |               |TorretShip(mni)|?          |   ?         |     ?      |
@@ -124,18 +124,19 @@ The game have five levels in total. You can find an analysis of each one above.
 
 | Sprites       | Name          |Hits       | points      | description|
 |:-------------:|:------------- |:---------:|:-----------:|:-----------|
-|  ?            |  Walkers      |  1        |    100      |      ?     | 
-| ?             |  spiders      |   1       | 200         |      ?     |
-| ?             |   RockCannon  |    -      | -           |      ?     |
-|?              | Brain         |?          |  100        |     ?      |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/walker.gif)|  Walkers      |  1        |    100      |      ?     | 
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/spider.gif)|  spiders      |   1       | 200         |      ?     |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/cannonrock.gif)|   RockCannon  |    -      | -           |      ?     |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/brain.png)| Brain         |?          |  100        |     ?      |
 |?              | Space birds   |?          |   ?         |     ?      |
-|?              | Stick Blockers|?          |   ?         |?           |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/stickwall.gif)| Stick Blockers|?          |   ?         |?           |
 |?              | Stone Blockers| ?         |  ?          |  ?         |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/ZigZag.gif)               | zigzag        |1 hit      |   100       |            |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Hunter.gif)               |Hunters        | 8?        |  300        |Hunter will track your position and will hunt you, the player has to be careful because hunters won't stop moving toward the player until he/she is dead |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Spawn_Enemy.gif)               |Suicide        |1      |   100       |Appears in the middle of the screen and immediately after appearing, they track the last position of the ship in order to move there, collide and killing the player.|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Rinho.gif)               | rhinos         |1 hit ball/?|   300      |            |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Boss_Enemy.gif)               | hunters boss  |?          |   300       | Similar physically to suiciders , the hunter bosses use the same mechanics as the hunters, with the only difference, that these ones, only are summon when the player is fighting with the final boss|
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/stalkerMine.gif)        | StalkerMine   |?          | 2500        |?           |
 |?              | Boss          |?          | 2500        |?           |
 |           ?   | mini-boss     |-          |  -          |three cannons|
 |           ?   | Boss capsules |?          |  ?          |   Boss Weak Point        |
@@ -163,7 +164,7 @@ The game have five levels in total. You can find an analysis of each one above.
 |?              |WalkerTitans   |?          |  300        |     ?      |
 |?              |SpaceTurret2   |?          |   ?         |?           |
 |?              |SpaceTurret3   |?          |   ?         |?           |
-|               | spaceBIRD     |    1      |  100        |      ?     |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Spacebird.gif)               | spaceBIRD     |    1      |  100        |      ?     |
 |?              |BigSpaceShipTurret| ?         |  ?          |?           |
 |?              |Reactors       |?          |  ?          |?           |
 |           ?   |Pulpos         |?          | 300         | ?          |
