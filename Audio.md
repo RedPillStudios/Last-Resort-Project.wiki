@@ -11,14 +11,14 @@
 - Laser shoot:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/013.%20Lasser_1-Center.WAV)
 - Laser shoot lvl2:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/014.%20Lasser_2-Center.WAV) 
 - Laser shoot lvl3:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/015.%20Lasser_3-Center.WAV)
-- Rockets shoot sound:
-- Rocked explosion sound:
-- Bomb shoot sound: [link](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/SFX%26AUDIOS/SFX/LVL_3/3lvl/WHEN%20YOU%20HAVE%20BOMBS%20WITH%20THE%20'G'%20PICKUP)
+- Rockets shoot sound:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/016.%20Rocket%20launcher%20-%20fire%20-%20center.WAV)
+- Rocked explosion sound:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/017.%20Rocket%20launcher%20-%20explotding.wav)
+- Bomb shoot sound: [link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/010.%20Bomb%20-%20center.WAV)
 
 ## PICK UP SOUND:
 - Damage Upgrade: [link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/018.%20Damage%20upgrade.wav)
-- Upgrade velocity Pick Up sound:
-- Downgrade velocity pick up sound:
+- Upgrade velocity Pick Up sound:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/019.%20Move%20speed%20upgrade.wav)
+- Downgrade velocity pick up sound:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/024.%20Move%20speed%20downgrade.wav)
 ## EXPLOSIONS:
 - Standart explosion-1:
 -Standart explosion-2:
