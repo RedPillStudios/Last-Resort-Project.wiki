@@ -1,5 +1,7 @@
 * Music: List of each music track with a screenshot of the area where it plays (use ogg format).
 #  FX: List of effects that the game use and the events that fire them (use wav format).
+- NOTE: You have all links to specific sounds, but as they are wav format sounds, you can only listen to them if you download them. You also have a final link to the folder where there are all game sounds.
+
 ## SPECIAL SOUNDS:
 - Refill coin sound: [link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/001.%20Coin%20inserted.wav)
 - Continue? sound:
@@ -54,11 +56,13 @@
 - Robot from ship shoot:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_3/3lvl/red%20cabine%20enemy/SHOOT/shoot.wav)
 - Suicide Mine jump:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_3/3lvl/jumper%20enemy%20zone%20with%20out%20water/jump.wav)
 - Suicide Mine explosion:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_3/3lvl/jumper%20enemy%20zone%20with%20out%20water/His%20oen%20explosion.wav)
-- Eye Space Ship spawn:
-- Eye Space Ship open + laser shoot:
-- Final Boss spawn:
-- Final boss Atack 1:
-- Final Boss Blue lasser atack 2:
+- Eye Space Ship spawn, jump and disapear:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_3/3lvl/Laser%20shoot's%20mini%20boss/APARECER%2C%20DESAPARECER%20Y%20SALTAR.wav)
+- Eye Space Ship open + laser shoot:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_3/3lvl/Laser%20shoot's%20mini%20boss/ABRIRSE%2BLASER.wav)
+- Final Boss spawn(phase 1):[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_3/3lvl/FINAL%20BOSS/First%20phase/contact%20with%20the%20ground%20when%20he%20fall.wav)
+- Final boss Atack 1(Phase 1): UNKNOWN
+- Final boss Atack 2(Phase 1): UNKNOWN
+- Final Boss Blue lasser atack 1(phase 2):[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_3/3lvl/FINAL%20BOSS/Second%20phate/BLUE%20ATACK%20FLYING%20SOUND.wav)
+- Final Boss flying (phase 2):[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_3/3lvl/FINAL%20BOSS/Second%20phate/when%20the%20boss%20moves%20himself%20from%20right%20to%20left%20and%20reverse%20flying.wav)
 ## LEVEL 4:
 - Rock Cannon opening:
 - RockCannon laser shoot:
