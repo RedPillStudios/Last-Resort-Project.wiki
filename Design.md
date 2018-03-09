@@ -177,8 +177,8 @@ The game have five levels in total. You can find an analysis of each one above.
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Spawn_Enemy.gif)               |Suicide        |1      |   100       |Appears in the middle of the screen and immediately after appearing, they track the last position of the ship in order to move there, collide and killing the player.|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Rinho.gif)               | rinos         |1 hit ball/?|   300      |The Rhino follows a [sinusoidal](https://en.wikipedia.org/wiki/Sine_wave) trajectory. They do not shoot, they act as an obstacle that the player has to dodge or kill.|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Boss_Enemy.gif)               | hunters boss  |?          |   300       |Similar physically to suiciders , the hunter bosses use the same mechanics as the hunters, with the only difference, that these ones, only are summon when the player is fighting with the final boss|
-|               | BossCannonWalld|?         |   300       |            |
-|               |TurretsNextToBoss |-       |  -          |             |
+|               | BossCannonWalld|?         |   300       |This walls will be just before to enter into the final boss location, the player will have to shoot the core of the wall, which will be shooting, otherwise the player will crash against the wall|
+|               |TurretsNextToBoss |-       |  -          |In the final location where the boss is, will be a huge number of turrets with remote controll that will follow the player            |
 |               |         boss  |?          |  5000       |     End level/game boss       |
 
 
