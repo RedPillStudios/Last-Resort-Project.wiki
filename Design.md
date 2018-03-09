@@ -70,15 +70,15 @@ The game have five levels in total. You can find an analysis of each one above.
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Wasp.gif)               |    Wasp       |     1     |   100       |Basic enemy. They just pass through the screen without shooting, following a linear trajectory.            |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Rinho.gif)               | rinos         |1 hit ball/?|   300      |The Rhino follows a [sinusoidal](https://en.wikipedia.org/wiki/Sine_wave) trajectory. They do not shoot, they act as an obstacle that the player has to dodge or kill.                          |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/ZigZag.gif)               | zigzag        |1      |   100       | They follow a zigzag movement. They do not shoot either, they are only an obstacle to dodge or kill.           |
-|               |EnemyShip(human |1          |  100        |     ?      |
-|               |EnemyShip2(brown|1?         |   100?      |     ?      |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/human%20enemyship.gif)|EnemyShip(human |1          |  100        |     ?      |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/enemyship2%3F.gif)               |EnemyShip2(brown|1?         |   100?      |     ?      |
 |               | worm          |?          |   1000      |?           |
-|               |RotatorsPlat.  | ?         |  100        |  ?         |
-|               | minTurrets    | ?         |  100        |?           |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/rotatorPlat.gif)               |RotatorsPlat.  | ?         |  100        |  ?         |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/mini-torret.gif)               | minTurrets    | ?         |  100        |?           |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Boss_Enemy.gif)               | hunters boss  |?          |   300      |Similar physically to suiciders , the hunter bosses use the same mechanics as the hunters, with the only difference, that these ones, only are summon when the player is fighting with the final boss|
-|               |mini-Tank      |?          |  300        | ?          |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/mini-tank.gif)               |mini-Tank      |?          |  300        | ?          |
 |               |boss protectors|?          |  ?         |Aside the boss(two)|
-|               |final boss     |?          |   1500      | End level boss |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/FinalBosslvl2.gif)               |final boss     |?          |   1500      | End level boss |
 
 ## Level 3 - Cave Lair
 
@@ -118,7 +118,7 @@ The game have five levels in total. You can find an analysis of each one above.
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/speedSprite.png)               |   Speed bost  |   -   |?            | 
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/H_Power_Up.gif)               |    PowerH     |   -   |?            |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/G_PowerUP.gif)               |   PowerG      |   -   |?            |
-|               |  inverse S    |   -   |?            |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/s%20inverse.png)               |  inverse S    |   -   |This power will slow the players velocity|
 
 ### Enemies
 
@@ -151,7 +151,7 @@ The game have five levels in total. You can find an analysis of each one above.
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/speedSprite.png)               |   Speed bost  |   -   |?            | 
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/H_Power_Up.gif)               |    PowerH     |   -   |?            |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/G_PowerUP.gif)               |   PowerG      |   -   |?            |
-|               |  inverse S    |   -   |?            |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/s%20inverse.png)               |  inverse S    |   -   |This power will slow the players velocity|
 
 ### Enemies
 
