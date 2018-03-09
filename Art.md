@@ -4,6 +4,7 @@ Last Resort is a pixel art game. His art reproduces a far away future where tech
 
 It can be guessed that it might be inspired, apart from other games, in a social trend for science fiction that was at the time (movies such as Star Wars, series, books...) of the 80s and 90s, and it's reflected in the artistic appearence.
 
+**//CONCEPTUAL ART**
 # Sprites
 
 
@@ -12,7 +13,7 @@ It can be guessed that it might be inspired, apart from other games, in a social
 
 The art of the game, and so, of each level, it has to be related with the narrative structure of the game in order to succesfully express what the game is saying, so we will see how both have a logical connection and how the art is made in order to achieve a good implementation to represent the story that follows the same line during all the game.
 
-Before starting level by level, it must be said that, generally, the contrast between background and the foreground sprites it's well achieved either by the difference in luminosity or saturation or by the difference in colors.
+Before starting level by level, it must be said that, generally, the contrast between background and the foreground sprites it's well achieved either by the difference in luminosity or saturation and by the difference in colors.
 
 ## Level 1
 
@@ -39,6 +40,8 @@ The player stands now in a rainy scenario with blue and grey tones, the expressi
 The ship travels through some kind of ruins or headquarter and has to survive to a difficult long corridor to finally face a boss that is a saturated yellow enemy ship with a weak point: a red bulb in its front. 
 
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%202/Sin%20t%C3%ADtulo-5.png)
+
+## Level 3
 
 > * Mood analysis: analysis of the game art mood (humoristic, sci-fi, …) along with concept art.
 > * Sprites: All spritesheets as png with transparency: characters, items explosions, etc. This
