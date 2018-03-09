@@ -20,15 +20,15 @@
 - Upgrade velocity Pick Up sound:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/019.%20Move%20speed%20upgrade.wav)
 - Downgrade velocity pick up sound:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/024.%20Move%20speed%20downgrade.wav)
 ## EXPLOSIONS:
-- Standart explosion-1:
--Standart explosion-2:
+- Standart explosion-1:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/006.%20Explosion%201%20-%20center.wav)
+- Standart explosion-2:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/007.%20Explosion%202%20-%20center.WAV)
 ## LEVEL 1:
-- Robot sound (First mini boss):
-- Tank engine (Second mini boss):
-- Suicide enemy:
-- Tank shoot (Second mini boss):
-- Final boss spawn
-- Final boss atack sound 1 (fireball):
+- Robot sound (First mini boss):[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_1/101.%20Robot%20(mini%20boss).wav)
+- Suicide enemy:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_1/102.%20Flying%20samurais.wav)
+- Tank engine (Second mini boss):[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_1/104.%20Tank%20-%20Engine.wav)
+- Tank shoot (Second mini boss):[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_1/105.%20Tank%20-%20Shot.wav)
+- Final boss spawn:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_1/106.%20Boss1%20-%20Growing.wav)
+- Final boss atack sound 1 (fireball):[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_1/107.%20Boss1%20-%20Attack%201.wav)
 - Final boss enemy spawn (Hunters boss):
 - Final boss atack sounds 3(blue fireballs):
 - Final Boss atack sounds 4 (mini laser):
