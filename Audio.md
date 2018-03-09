@@ -20,11 +20,17 @@
 ## LEVEL 1:
 - Robot sound (First mini boss):
 - Tank engine (Second mini boss):
+- Enemies spawn in geometric forms:
 - Tank Shoot (Second mini boss):
-- Final boss atack sound 1:
-- Final boss atack sound 1:
-- Final boss atack sounds 3:
- charche, fall, explosion:
+- Final boss spawn
+- Final boss atack sound 1 (fireball):
+- Final boss atack sound 2(enemy spawn):
+- Final boss atack sounds 3(blue fireballs):
+- Final Boss atack sounds 4 (mini laser):
+## LEVEL 2:
+- Kamikaze enemies (Spawn):
+- 
+
  
 
 
