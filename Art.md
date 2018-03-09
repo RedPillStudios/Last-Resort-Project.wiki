@@ -14,9 +14,13 @@ The art of the game, and so, of each level, it has to be related with the narrat
 
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%201/Captura%20de%20pantalla%20(39).png)
 
-The game starts in the middle of the action, just when the Earth's invasors are raiding a city, the player appears with its ship, showing everyone that there's still hope, over a highway full of cars and destroying all enemies coming.
+The game starts in the middle of the action, just when the Earth's invasors are raiding a city, the player appears with its ship, showing everyone that there's still hope, over a highway full of cars and destroying all enemies coming. A city in the background can be seen with no apparent damage.
 
-A city in the background  
+[](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%201/Captura%20de%20pantalla%20(42).png)
+
+Then the ship enters to a tunnel where it faces more difficult enemies, to see that is not going to be the easiest battle, that the worst is not here yet. But he won't see a destroyed background until he's not outside the tunnel, where the highway starts to have sinkholes, just before facing the first boss. Until now, everything in the background had a reddish and orange tone, two colors related to fire, to some form of present destruction.
+
+Then, when the ship leaves the tunnel, everything has a black and grey tone, is when, after surviving some enemies, the boss cames out from a crater (the summum of the destruction expression in this level) and is a half-destroyed terminator-like robot, to embody the machines invasion.
 
 
 
