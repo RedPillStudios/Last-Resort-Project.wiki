@@ -3,11 +3,12 @@
 * [Mood Analysis](#mood-analysis)
 * [Sprites](#sprites)
 * [Level Art](#level-art)
-**[Level 1](#level-1)
-**[Level 2](#level-2)
-**[Level 3](#level-3)
-**[Level 4](#level-4)
-**[Level 5](#level-5)
+
+ **[Level 1](#level-1)
+ **[Level 2](#level-2)
+ **[Level 3](#level-3)
+ **[Level 4](#level-4)
+ **[Level 5](#level-5)
 
 # Mood analysis
  
@@ -81,6 +82,8 @@ But again, from black, it appears another background, with a reddish tone and it
 
 This guess it's confirmed when this leg is destroyed because a robotic giant body appears with another eye that blinks as head. After killing this machine, the level is cleared.
 
+You can see the level tilemap [here]() **LINK**
+
 ## Level 4
 
 In this level it seems that the player's ship has gone deeper into the Earth, to an important headquarter of the invasors. Let's go step by step. The background of the first part of the level is like a huge trench of lava, and in the foreground we see something similar to a headquarter wall with its cables and typicall yellow marks. Obviously reddish and orange tones are appreciated behind this grey-white walls.
@@ -97,6 +100,8 @@ About this boss, is a strip that occupies the top of the room and is a mix betwe
 
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%204/Lvl%204_4.png)
 
+You can see the level tilemap [here]() **LINK**
+
 ## Level 5
 
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%205/Lvl%205_5.png)
@@ -105,9 +110,13 @@ And finally, we arrive to the last level. We appear in the space, ready to defin
 
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%205/Sin%20t%C3%ADtulo-6.png)
 
-This level has to centers of action. The first one is that we have to face a huge enemy ship (we can see a little part in the image, we deduce that's where the cargo enters). It seems a huge machine ready to anihilate but with a little ship, the player will destroy the enemies that wrap the ship, some of its parts and scape from him.
+This level has to centers of action. The first one is that we have to face a huge enemy ship (we can see a little part in the image, we deduce that's where the cargo enters). It seems a huge machine ready to anihilate but with a little ship, the player will destroy the enemies that wrap it, some of its parts (or all of them) and/or scape from him.
 
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%205/Sin%20t%C3%ADtulo-7.png)
+
+The next image is a reconstruction of the whole ship made by us:
+
+![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%205/Lvl_5_Ship.png)
 
 As it can be seen, is a grey big ship and, as a cow, has brown spots all over its outside and small windows from which a yellow light comes out. The weapons of the ship are part of the own ship, with the same style. Then the player goes inside the ship to a room full of enemy machines on the walls and some enemy aliens that fire against the player. Inside the ship everything is electronic-like (full of wires, lights, industrial objects...).
 
@@ -129,7 +138,7 @@ If there was any doubt, it seems more like a predator than a prey, and is surrou
 
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%205/Lvl%205_8.png)
 
-
+You can see the level tilemap [here]() **LINK**
 
 
 
