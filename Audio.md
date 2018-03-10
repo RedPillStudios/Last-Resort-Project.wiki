@@ -68,8 +68,8 @@
 - RockCannon laser shoot:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_4/VAina_Laser/Shooting_Laser.wav)
 - Brain laser shoot:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_4/Bola%20con%20torretas%20laser/laser.wav)
 - Brain flying sound:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_4/Bola%20con%20torretas%20laser/ruido_Fondo_Levitacion.wav)
-- 
-
+- Stick:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_4/pincho%20saliendo/pincho%20saliendo.wav)
+- Mini Boss:
 
 
 
