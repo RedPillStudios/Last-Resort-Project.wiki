@@ -186,7 +186,7 @@ The game have five levels in total. You can find an analysis of each one above.
 *Collision layout.
 # Gameplay
 
-The goal of the game is to go through all levels, in concrete 5 of them, by surviving and killing all the enemies and kill all the bosses at the end of each level. The player drives a cyber jet and a indestructible robot drone (High Orbital Unit, HOU) which is used as a shield against small projectiles and collisions or as a weapon with multi-directional movement (allowing to shoot in many directions). More precisely, the HOU can be moved by the player around the ship and it can be blocked in one position and rotated in his own axis.
+The goal of the game is to go through all levels twice, in concrete 5 of them, by surviving and killing all the enemies and kill all the bosses at the end of each level. The player drives a cyber jet and a indestructible robot drone (High Orbital Unit, HOU) which is used as a shield against small projectiles and collisions or as a weapon with multi-directional movement (allowing to shoot in many directions). More precisely, the HOU can be moved by the player around the ship and it can be blocked in one position and rotated in his own axis.
 
 The ship can be upgraded with three different types of firepower and speed by collecting different kind of pick-ups that appear on the screen.
 
