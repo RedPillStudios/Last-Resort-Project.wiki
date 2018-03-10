@@ -72,6 +72,9 @@ Neo-Geo AES Memory Card
 
 ![](https://www.ingame.de/wp-content/blogs.dir/1/files/2016/01/Neo-Geo-AES-Console-Set.jpg)
 
+
+**NOTE:** We have found a conflict about the number of colors that Neo-Geo hold simultaneously on the screen. In one hand, we have seen that many pages like Wikipedia or [The Arcade Museum System 16](http://www.system16.com/hardware.php?id=869) uses the [Neo Geo Hardware Specification](https://archive.org/stream/NeoGeoHardwareSpecification/NeoGeoProgrammersGuide#page/n1/mode/2up) as a source to state that Neo-Geo actually holds 4096 colors. But, as we can see in the own Hardware Specification, it literally puts "4096 colors simultaneously color display (15 colors * 256 palettes)", and the result of 15x256 is 3840. Also, in the [Neo-Geo Development Wiki](https://wiki.neogeodev.org/index.php?title=Main_Page), concretelly in the [palettes](https://wiki.neogeodev.org/index.php?title=Palettes) section, says that this number is 3840 (and they do the operation 15*256), but, quoting "without the timing interrupt". RedPill has decided to make a mention on this so we don't know which information is correct as we do not have the adequate knowledge to understand all the concepts that come into play. **END OF NOTE**
+
 # History of the game
 
 Last Resort was released by [SNK](https://en.wikipedia.org/wiki/SNK) in 1992 with a month of difference between the releases for Neo Geo MVS (March) and Neo Geo AES (April). The company was a japanese video game hardware and software producer, and was founded on July 22,1978 by [Eikichi Kawasaki](http://snk.wikia.com/wiki/Eikichi_Kawasaki). 
