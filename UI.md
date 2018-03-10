@@ -58,7 +58,7 @@ If the level is passed, it will appear the "Stage Completed" screen before the n
 
 ![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/UI/Screenshots/Captura%20de%20pantalla%20(66)%20-%20copia.png)
 
-After completing the entire game, the story is coming to an end and this little final will show up.
+After completing the entire game (in order to accomplish that the player must pass through the five levels twice), the story is coming to an end and this little final will show up.
 
 ![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/UI/Screenshots/Captura%20de%20pantalla%20(73).png)
 
