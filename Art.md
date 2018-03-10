@@ -83,6 +83,36 @@ About this boss, is a strip that occupies the top of the room and is a mix betwe
 
 ##Level 5
 
+![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%205/Lvl%205_5.png)
+
+And finally, we arrive to the last level. We appear in the space, ready to definitely finish with the human's enemies in its own house. As we're in space, obviously the background is all black with bluish and greenish stars.
+
+![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%205/Sin%20t%C3%ADtulo-6.png)
+
+This level has to centers of action. The first one is that we have to face a huge enemy ship (we can see a little part in the image, we deduce that's where the cargo enters). It seems a huge machine ready to anihilate but with a little ship, the player will destroy the enemies that wrap the ship, some of its parts and scape from him.
+
+![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%205/Sin%20t%C3%ADtulo-7.png)
+
+As it can be seen, is a grey big ship and, as a cow, has brown spots all over its outside and small windows from which a yellow light comes out. The weapons of the ship are part of the own ship, with the same style. Then the player goes inside the ship to a room full of enemy machines on the walls and some enemy aliens that fire against the player. Inside the ship everything is electronic-like (full of wires, lights, industrial objects...).
+
+![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%205/Lvl%205_6.png)
+
+After this part, the player gets out of the ship and goes to the propulsors area. Not a lot to explain, all the style of the ship follows the same futuristic line with a mix of alien-human.
+
+![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%205/Sin%20t%C3%ADtulo-8.png)
+
+Finally, in order to arrive to the boss, the player's ship goes through a corridor with some enemies that impede the passage (as they occupy all the corridor from bottom to top). They have a green eye in the miidle and they are formed by big grey brownish wires and, ironically, two of those wires are thin and blue and red (might be a reference to human arteries and veins or just two simple cables).
+
+They have three canons that shoot a orange-reddish big fireball.
+
+![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%205/Lvl%205_7.png)
+
+Then, we face the final boss, the supreme leader of those who are attacking humanity. It can be said that is zoomorphous as it's a big robotic head with some kind of animal form; we can see a nose-cone, big teeths and, inside the jaw, there are the gums with more teeths (those are more similar to an animal teeths), and everything with a machine appaerance.
+
+If there was any doubt, it seems more like a predator than a prey, and is surrounded by futuristic yellow and grey walls (also filled of wires) with turrets, with reddish, bluish and orange tones, protecting the boss.
+
+![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%205/Lvl%205_8.png)
+
 
 
 
@@ -91,3 +121,7 @@ About this boss, is a strip that occupies the top of the room and is a mix betwe
 > * Sprites: All spritesheets as png with transparency: characters, items explosions, etc. This
 >   should include all animations and be ordered correctly (no memory dumps).
 > * Level art: Analysis of each level art and it’s tileset ready to be used as a png.
+
+***
+
+> Go [Up](#page-content) or Return [Home](https://github.com/RedPillStudios/Last-Resort-Project/wiki)
