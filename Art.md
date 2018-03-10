@@ -3,11 +3,11 @@
 * [Mood Analysis](#mood-analysis)
 * [Sprites](#sprites)
 * [Level Art](#level-art)
-** [Level 1](#level-1)
-** [Level 2](#level-2)
-** [Level 3](#level-3)
-** [Level 4](#level-4)
-** [Level 5](#level-5)
+**[Level 1](#level-1)
+**[Level 2](#level-2)
+**[Level 3](#level-3)
+**[Level 4](#level-4)
+**[Level 5](#level-5)
 
 # Mood analysis
  
@@ -97,7 +97,7 @@ About this boss, is a strip that occupies the top of the room and is a mix betwe
 
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%204/Lvl%204_4.png)
 
-##Level 5
+## Level 5
 
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%205/Lvl%205_5.png)
 
