@@ -47,7 +47,7 @@ You can see the level tilemap [here]() **LINK**
 
 ## Level 3
 
-This level, at first sight, seems to have two or three different locations, but after analyzing it, it's easy to see that it's some kind of dock or headquarter for the invading machines in the Earth.
+This level, at first sight, seems to have two or three different locations, but after analyzing it, it's easy to see that it's some kind of dock or an important operations center for the invading machines in the Earth.
 
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%203/Sin%20título-3.png)
 
@@ -64,6 +64,28 @@ But again, from black, it appears another background, with a reddish tone and it
 ![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/gh-pages/Wiki%20Files/Screenshots/Lvl%203/Lvl%203_4.png)
 
 This guess it's confirmed when this leg is destroyed because a robotic giant body appears with another eye that blinks as head. After killing this machine, the level is cleared.
+
+## Level 4
+
+In this level it seems that the player's ship has gone deeper into the Earth, to an important headquarter of the invasors. Let's go step by step. The background of the first part of the level is like a huge trench of lava, and in the foreground we see something similar to a headquarter wall with its cables and typicall yellow marks. Obviously reddish and orange tones are appreciated behind this grey-white walls.
+
+![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%204/Lvl%204_2.png)
+
+After surviving this stifling phase, the player goes to what looks like the inside of the base we're talking about. A huge amount of cables, circuits and metallic facade is forming the wall with a greenish and brownish tone.
+
+![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%204/Sin%20t%C3%ADtulo-5.png)
+
+Then the boss makes his appearance inside of a strange room filled with some sort of placenta or brownish substance to make more realistic that we face an alien boss that needs some material to live unintelligible for the humans.
+
+About this boss, is a strip that occupies the top of the room and is a mix between alien and machine with green parts and with two eyes (weak points) in the center of each side. It locks you against the wall and sometimes it closes in on itself like a ball to protect his eyes.
+
+![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%204/Lvl%204_4.png)
+
+##Level 5
+
+
+
+
 
 > * Mood analysis: analysis of the game art mood (humoristic, sci-fi, …) along with concept art.
 > * Sprites: All spritesheets as png with transparency: characters, items explosions, etc. This
