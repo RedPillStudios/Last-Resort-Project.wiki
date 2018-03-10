@@ -31,6 +31,27 @@ Katakis, similar to R-Type, has, multiple levels, power-ups and final bosses at 
 ![](https://upload.wikimedia.org/wikipedia/en/thumb/4/4e/Katakis_Coverart.png/200px-Katakis_Coverart.png)
 ![](http://www.shmups.com/reviews/katakisc64/katakis052.gif)
 
+* [Akira](https://es.wikipedia.org/wiki/Akira_(pel%C3%ADcula_de_1988)), although is not a game, Last Resort it's been also inspirated in this animated movie based on the manga until the point that the first two levels of the game are very similar to some Akira's shots.
+
+![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Arte%20Conceptual/Comparison/comp1.png)
+![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Arte%20Conceptual/Comparison/comp2.png)
+
+*Akira's and Last Resort's skylines*
+
+![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Arte%20Conceptual/Comparison/crater2.png)
+![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Arte%20Conceptual/Comparison/crater1.png)
+
+*Akira's and Last Resort's craters*
+
+We can see that, in level 1, the skyline of the city in the background and the crater from which the boss comes out have a resemblance with an Akira's skiline of a city and a crater.
+
+Also we can see in the next images the last similarity between both works in the second level of the game and another skyline of a destroyed city in the animated movie.
+
+![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Arte%20Conceptual/Comparison/comp3.jpg)
+![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Arte%20Conceptual/Comparison/lresort006.png)
+
+
+
 # Technical Profile
 
 All the information below is substracted from Neo Geo System wikipedia's page, both in [English](https://en.wikipedia.org/wiki/Neo_Geo_(system)) and [Spanish](https://es.wikipedia.org/wiki/Neo-Geo). We have used the technical profile for the Neo Geo system as is the supposed console that we are developing for and the first one for which the game was released. There's also a later release for [Neo Geo CD](https://en.wikipedia.org/wiki/Neo_Geo_CD) and also ports to different modern consoles. We'll see it later.
@@ -54,7 +75,7 @@ Neo-Geo AES Memory Card
 
 **Original resolution (Neo-Geo CD):** 320x224 in mode [NTSC](https://www.adobe.com/devnet/flash/learning_guide/video/part06.html) and 320x256 in mode [PAL](https://www.adobe.com/devnet/flash/learning_guide/video/part06.html) (two systems of analog TV).
 
-**Aspect Ratio:** 4:3.
+**Aspect Ratio:** 4:3. Horizontal monitor.
 
 **Frames per second:** 59.599 fps in NTSC AES system, 50.429 fps in PAL AES system and 59.1856 fps in MVS system. You can see the calculations [here](https://wiki.neogeodev.org/index.php?title=Framerate) and more details [here](https://wiki.neogeodev.org/index.php?title=Display_timing).
 
