@@ -6,9 +6,9 @@ It can be guessed that it might be inspired, apart from other games, in a social
 
 Regarding the concept art, the only thing of art of the game (outside of the own game) are two covers for the Neo-Geo CD console, one of them is japanese and the other one should be the cover for the USA and Europe versions. In both we can see as it should be in reality a ship as the one in the game.
 
-![](https://img00.deviantart.net/3c26/i/2016/286/c/3/neo_geo_cd_cover_especial_box_last_resort_by_nachgul-dakvh4x.png)
+![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Caratula%202.png)
 
-![](https://i.pinimg.com/originals/b8/77/91/b87791764e8565dd045dcbd15a9d5d5a.jpg)
+![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/caratula%201.png)
 
 # Sprites
 
