@@ -1,10 +1,10 @@
 # Page Content
 
 * [Mood Analysis and Concept Art](#mood-analysis-and-concept-art)
-* [Sprites](#sprites)
   * [Covers](#covers)
   * [Game Manual](#game-manual)
   * [Cameos](#cameos)
+* [Sprites](#sprites)
 * [Level Art](#level-art)
   * [Level 1](#level-1)
   * [Level 2](#level-2)
