@@ -78,7 +78,7 @@ Last Resort was released by [SNK](https://en.wikipedia.org/wiki/SNK) in 1992 wit
  
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/SNK_logo.svg/400px-SNK_logo.svg.png)
 
-SNK (Shin Nihon Kikaku which literally is New Japan Project) is one of the best well known companies as were the creators of the  Neo Geo family of the arcade, home and handheld consoles. Unluckily were forced to close due to financial problems, but Kawasaki anticipated the crysis and founded Playmore Corporation, acquiring all the intellectual properties of SNK Corporation, ensuring the company's continuity and establishing SNK Playmore Corporation as the successor of the brand and legacy of SNK. 
+SNK (Shin Nihon Kikaku which literally is New Japan Project) is one of the best well known companies as were the creators of the  Neo Geo family of the arcade, home and handheld consoles. Unluckily were forced to close due to financial problems, but Kawasaki anticipated the crysis and founded Playmore Corporation, acquiring all the intellectual properties of SNK Corporation, accomplishing the company's continuity and brand legacy.
 
 Last resort was released at first for the arcade machines and Neo Geo systems, as we said, in 1992 in Japan and also in USA. Two years later was also released for the Neo Geo CD console in Japan. USA didn't played it until 1995.
 
