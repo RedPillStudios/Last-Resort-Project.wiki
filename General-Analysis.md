@@ -47,10 +47,8 @@ We can see that, in level 1, the skyline of the city in the background and the c
 
 Also we can see in the next images the last similarity between both works in the second level of the game and another skyline of a destroyed city in the animated movie.
 
-![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Arte%20Conceptual/Comparison/comp3.jpg)
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Arte%20Conceptual/Comparison/lresort006.png)
-
-
+![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Arte%20Conceptual/Comparison/comp3.jpg)
 
 # Technical Profile
 
