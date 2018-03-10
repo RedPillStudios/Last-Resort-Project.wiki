@@ -1,7 +1,10 @@
 # Page Content
 
-* [Mood Analysis](#mood-analysis)
+* [Mood Analysis and Concept Art](#mood-analysis-and-concept-art)
 * [Sprites](#sprites)
+  * [Covers](#covers)
+  * [Game Manual](#game-manual)
+  * [Cameos](#cameos)
 * [Level Art](#level-art)
   * [Level 1](#level-1)
   * [Level 2](#level-2)
@@ -9,17 +12,63 @@
   * [Level 4](#level-4)
   * [Level 5](#level-5)
 
-# Mood analysis
+# Mood analysis and Concept Art
  
 Last Resort is a pixel art game. His art reproduces a far away future where technology has advanced significantly, this can be seen in all the enemies robots, humans, turrets and spaceships, that have a futuristic appearance, most of them a metallic facade. The machines shoot laser beams, rockets, and some other creative projectiles.
 
 It can be guessed that it might be inspired, apart from other games, in a social trend for science fiction that was at the time (movies such as Star Wars, series, books...) of the 80s and 90s, and it's reflected in the artistic appearence.
 
-Regarding the concept art, the only thing of art of the game (outside of the own game) are two covers for the Neo-Geo CD console, one of them is japanese and the other one should be the cover for the USA and Europe versions. In both we can see as it should be in reality a ship as the one in the game.
+Regarding the concept art, we have found some interesting things; it's not the best concept art for a game, but we couldn't find much more.
+
+## Covers
+
+The next images are two covers for the Neo-Geo CD console. One of them is japanese and the other one should be the cover for the USA and Europe versions. In both we can see how should be in the reality a ship as the one in the game.
 
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Caratula%202.png)
 
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/caratula%201.png)
+
+We also have found the cover of Last Resort for the Neo Geo AES and an international arcade flyer of the game.
+
+![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Arte%20Conceptual/Covers/aes.jpg)
+![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Arte%20Conceptual/Covers/international%20flyer.jpg)
+
+*Neo Geo AES cover and an International Flyer respectively*
+
+## Game Manual
+
+We could find a Last Resort manual version with one problem: is in Japanese, so we couldn't understand anything (beyond the rare translations of various translators). But one interesting thing that we have seen here is that there are some drawings that could be perfectly part of the Conceptual Art of the game development process. Let's see them:
+
+Starting by the front page, we can see an image like the cover of the game, and in the next page, a space drawing with some asteroids.
+
+![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Arte%20Conceptual/Manual/Portada.jpg)
+![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Arte%20Conceptual/Manual/2a%20portada.jpg)
+
+Then, in the next pages we can see another drawing of the space in black and white with the story explained. Also, we will see in other pages drawings of the enemies with names and some concept art:
+
+![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Arte%20Conceptual/Manual/Pag%201.png)
+![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Arte%20Conceptual/Manual/Claw.jpg)
+![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Arte%20Conceptual/Manual/Pag%203.png)
+![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Arte%20Conceptual/Manual/Serp.jpg)
+
+Finally, is not concept art but is interesting to put it here, the instructions of the game are accompanied by some drawings or image:
+
+![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Arte%20Conceptual/Manual/Instr%201.jpg)
+![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Arte%20Conceptual/Manual/Instr%202.jpg)
+![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Arte%20Conceptual/Manual/Instr%203.jpg)
+![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Arte%20Conceptual/Manual/Pag%202.png)
+
+## Cameos
+
+We also have found two funny cameos of the game in other works. Is not concept art, but we found it interesting to put it here.
+
+This one is a cameo in the [Neo Geo Battle Colisseum](https://es.wikipedia.org/wiki/Neo_Geo_Battle_Coliseum) game for [Atomiswave](https://es.wikipedia.org/wiki/Atomiswave) arcade and then ported to *PlayStation 2* developed by SNK.
+
+![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Arte%20Conceptual/Cameos/ngbc.png)
+
+And the other one is a cameo of the game in [SNK vs. Capcom: Card Fighters Clash](https://en.wikipedia.org/wiki/SNK_vs._Capcom:_Card_Fighters_Clash) game for [Neo Geo Pocket](https://es.wikipedia.org/wiki/Neo_Geo_Pocket), also developed by SNK but together with [Capcom](https://es.wikipedia.org/wiki/Capcom).
+
+![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Arte%20Conceptual/Cameos/cfc2.png)
 
 # Sprites
 
