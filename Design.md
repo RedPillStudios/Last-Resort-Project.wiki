@@ -162,10 +162,9 @@ The game have five levels in total. You can find an analysis of each one above.
 | Sprites       | Name          |Hits       | points      | description|
 |:-------------:|:--------------|:---------:|:-----------:|:-----------|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/ZigZag.gif)               | Unknown-`(zigzag)`|1      |   100       | They follow a zigzag movement. They do not shoot either, they are only an obstacle to dodge or kill.           |
-| ?             |Unknown-`(SpaceShipTorret)`|     ?     |  300        |Turret type 1 |
-| ?             |Unknown-`(SpaceShip)`      |     ?     |  ?          |Giant spaceship which is part of the scenario and will be exposing most of the enemies of the level|
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/First%20turret.gif)|Unknown-`(SpaceShipTorret)`|     ?     |  300        |Turret type 1 |
 |?              |Unknown-`(SpaceShipTurretsquare)`|?    |  ?          |Turret type 2  |
-|?              |Unknown-`(WalkerTitans)` |3          |  300        |This enemies will be moving around, and when they are near to the player they shoot projectiles equal to the ones that shoot the mini-torrets|
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/titan.gif)|Unknown-`(WalkerTitans)` |3          |  300        |This enemies will be moving around, and when they are near to the player they shoot projectiles equal to the ones that shoot the mini-torrets|
 |?              |Unknown-`(SpaceTurret2) ` |?          |   ?         |Turret type 3|
 |?              |Unknown-`(SpaceTurret3) ` |?          |   ?         |Turret type 4|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Spacebird.gif)               | Unknown-`(spaceBird)`     |    1      |  100        |This enemy moves in undulatory movement, quite similar to the zigzag, but more smooth and faster|
