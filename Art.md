@@ -29,6 +29,8 @@ Then, when the ship leaves the tunnel, everything has a black and grey tone, is 
 
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%201/Boss%201.png)
 
+You can see the level tilemap [here]() **LINK**
+
 ## Level 2
 
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%202/Sin%20t%C3%ADtulo-1.png)
@@ -37,11 +39,31 @@ The player stands now in a rainy scenario with blue and grey tones, the expressi
 
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%202/Sin%20t%C3%ADtulo-2.png)
 
-The ship travels through some kind of ruins or headquarter and has to survive to a difficult long corridor to finally face a boss that is a saturated yellow enemy ship with a weak point: a red bulb in its front. 
+The ship travels through some kind of ruins or headquarter and has to survive to a difficult long corridor to finally face a boss that is a saturated yellow enemy ship that throws fire with a weak point: a red bulb in its front that opens and closes. 
 
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%202/Sin%20t%C3%ADtulo-5.png)
 
+You can see the level tilemap [here]() **LINK**
+
 ## Level 3
+
+This level, at first sight, seems to have two or three different locations, but after analyzing it, it's easy to see that it's some kind of dock or headquarter for the invading machines in the Earth.
+
+![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%203/Sin%20título-3.png)
+
+This first part, remembers to a cave with water in the bottom part and with some kind of metallic construction inside the water (but also in the cave's walls). We can observe blue and green tones, imitating a sea cave and hinting that the player's ship is in a wet place. It has to fight against a moldy warship and, when he wins, the deepest part of the background fades black to fade in again a bit later into more metallic building that remind to som industrial building. At this point, the player has entered somewhere that looks like a workzone (that's because we deduce that the scenario is a dock). Now the tones are yellowish, brownish and orange to put the user inside the environment.
+
+![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%203/Lvl%203_9.png)
+
+In the image, we can appreciate what is stated in the paragraph above. We can relate the elements of this place to a factory or an industrial building (what it seems a railroad, industrial machines...) and the color also helps. After this part, the deepest part of the background, again, fades black and the ship is flying over a train track, like if it's leaving the site.
+
+![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%203/Sin%20t%C3%ADtulo-4.png)
+
+But again, from black, it appears another background, with a reddish tone and it's still related to an industrial area, as we can see more buildings related with factories. We're close from the end of the level now, the boss appears. First, appears two giant robotic legs with a giant eye that blinks as a knee, his weak point. We can guess that is a giant enemy robot.
+
+![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/gh-pages/Wiki%20Files/Screenshots/Lvl%203/Lvl%203_4.png)
+
+This guess it's confirmed when this leg is destroyed because a robotic giant body appears with another eye that blinks as head. After killing this machine, the level is cleared.
 
 > * Mood analysis: analysis of the game art mood (humoristic, sci-fi, …) along with concept art.
 > * Sprites: All spritesheets as png with transparency: characters, items explosions, etc. This
