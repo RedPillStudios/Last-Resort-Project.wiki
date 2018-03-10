@@ -71,7 +71,10 @@
 - Stick:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_4/pincho%20saliendo/pincho%20saliendo.wav)
 - Mini Boss atack 1:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_4/torreta%20esfera%20de%20cristal/disparo%20torreta%20esfera%20de%20cristal%20central.wav)
 - Mini Boss atack 2:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_4/torreta%20esfera%20de%20cristal/disparo%20torreta%20esfera%20de%20cristal.wav)
-- 
+- Final Boss atack 1(three succesive shoots:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_4/Boss/3_shoots.wav)
+- Final Boss atack 2(blue spheres):[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_4/Boss/blue%20spheres.wav)
+- Final Boss opening:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_4/Boss/opening%20large.wav)
+- Final Boss opening & closing:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_4/Boss/opening_and_closing.wav)
 
 
 
