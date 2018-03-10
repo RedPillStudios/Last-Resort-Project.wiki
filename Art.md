@@ -4,7 +4,12 @@ Last Resort is a pixel art game. His art reproduces a far away future where tech
 
 It can be guessed that it might be inspired, apart from other games, in a social trend for science fiction that was at the time (movies such as Star Wars, series, books...) of the 80s and 90s, and it's reflected in the artistic appearence.
 
-**//CONCEPTUAL ART**
+Regarding the concept art, the only thing of art of the game (outside of the own game) are two covers for the Neo-Geo CD console, one of them is japanese and the other one should be the cover for the USA and Europe versions.
+
+![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Caratula%202.jpg)
+
+![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Caratula%201.jpg)
+
 # Sprites
 
 
