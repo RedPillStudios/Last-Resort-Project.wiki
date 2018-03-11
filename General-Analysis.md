@@ -66,13 +66,13 @@ Neo-Geo Motherboard.
 **Storage:** Removable Memory Card of 8Kb for saving the match. The game weights 45Mb.
 ![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/gh-pages/Wiki%20Files/800px-Neo-Geo-Memory-Card.jpg)
 
-Neo-Geo AES Memory Card
+*Neo-Geo AES Memory Card*
 
 **Sound:** Sound chip [Yamaha YM2610](https://en.wikipedia.org/wiki/Yamaha_YM2610) working also with [Yamaha YM3016](https://es.wikipedia.org/wiki/Yamaha_YM3016) sound chip.
 
 **Display**: SNK video chip allowed to draw sprites in vertical strips of 16 pixels wide and from 16 to 512 pixels tall. It could draw, as maximum, 96 sprites per [scanline](https://en.wikipedia.org/wiki/Scan_line). It didn't used scrolling tilemap for the backgrounds and, instead, used a single non-scrolling tilemap (the fix layer, of 512x256 pixels). This represented a step between conventional sprites vs tilemaps.
 
-**Original resolution (Neo-Geo CD):** 320x224 in mode [NTSC](https://www.adobe.com/devnet/flash/learning_guide/video/part06.html) and 320x256 in mode [PAL](https://www.adobe.com/devnet/flash/learning_guide/video/part06.html) (two systems of analog TV).
+**Original resolution (Neo-Geo CD):** 320x224 in mode [NTSC](https://es.wikipedia.org/wiki/NTSC) and 320x256 in mode [PAL](https://es.wikipedia.org/wiki/PAL) (two systems of analog TV).
 
 **Aspect Ratio:** 4:3. Horizontal monitor.
 
