@@ -135,7 +135,6 @@ The game have five levels in total. You can find an analysis of each one above.
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/brain.png)| Unknown-`(Brain)`|?          |  100        |This enemy has a circumferential form  where has attached turrets in his surface that will shoot the player |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Spacebird.gif)               |Unknown-`(spaceBird)`|    1      |  100        |This enemy moves in undulatory movement, quite similar to the zigzag, but more smooth and faster|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/stickwall.gif)| Unknown-`(Stick Blockers)`|-          |   -         |This futuristic tube is used as an obstacle|
-|?              | Unknown-`(Stone Blockers)`| -        |  -          |A mobile wall which obstructs the way of the player|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/ZigZag.gif)               | Unknown-`(zigzag)`|1 hit      |   100       |They follow a zigzag movement. They do not shoot either, they are only an obstacle to dodge or kill. |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Hunter.gif)               |Unknown-`(Hunters)` | 6        |  300        |Hunter will track your position and will hunt you, the player has to be careful because hunters won't stop moving toward the player until he/she is dead |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Spawn_Enemy.gif)               |Unknown-`(Suicide)`|1      |   100       |Appears in the middle of the screen and immediately after appearing, they track the last position of the ship in order to move there, collide and killing the player.|
@@ -166,9 +165,9 @@ The game have five levels in total. You can find an analysis of each one above.
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/turret2.gif)|Unknown-`(SpaceShipTurretsquare)`|?    |  ?          |Turret type 2  |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/titan.gif)|Unknown-`(WalkerTitans)` |3          |  300        | These enemies will be moving around, and when they are near to the player they shoot projectiles equal to the ones that shoot the mini-torrets|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/torret4.png) |Unknown-`(SpaceTurret2) ` |?          |   ?         |Turret type 3|
-|?              |Unknown-`(SpaceTurret3) ` |?          |   ?         |Turret type 4|
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/torret5.png)|Unknown-`(SpaceTurret3) ` |?          |   ?         |Turret type 4|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Spacebird.gif)               | Unknown-`(spaceBird)`     |    1      |  100        |This enemy moves in undulatory movement, quite similar to the zigzag, but more smooth and faster|
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/whoAreYOu.gif)              |Unknown-``| ?         |  ?          | It comes out from the big enemy ship (concretelly from the upper part, after getting out from inside) and stays flying over his respawn site while shooting lasers|
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/whoAreYOu.gif)              |Unknown-`FlyingWarden`| ?         |  ?          | It comes out from the big enemy ship (concretely from the upper part, after getting out from inside) and stays flying over his respawn site while shooting lasers|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/torret3.png)        |Unknown-`(RoundedTurret)`| ?         |  ?          |Turret type 5|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/octopus.gif)|Unknown-`(Octopus)`|?          | 300         |Will harras the player and at the same time will shoot slow projectiles(same projectiles that mini-turrets shoot)|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/core.gif)     |Unknown-`(energy"Core")`|?         |  ?          |Element we can destroy in order to stop the launching of missiles in a determined part of the level|
@@ -185,9 +184,9 @@ The game have five levels in total. You can find an analysis of each one above.
 *Collision layout.
 # Gameplay
 
-The goal of the game is to go through all levels twice, in concrete 5 of them, by surviving and killing all the enemies and kill all the bosses at the end of each level. The player drives a cyber jet and a indestructible robot drone (High Orbital Unit, HOU) which is used as a shield against small projectiles and collisions or as a weapon with multi-directional movement (allowing to shoot in many directions). More precisely, the HOU can be moved by the player around the ship and it can be blocked in one position and rotated in his own axis.
+The goal of the game is to go through all levels twice, in concrete 5 of them, by surviving and killing all the enemies and kill all the bosses at the end of each level. The player drives a cyber jet and an indestructible robot drone (High Orbital Unit, HOU) which is used as a shield against small projectiles and collisions or as a weapon with multi-directional movement (allowing to shoot in many directions). More precisely, the HOU can be moved by the player around the ship and it can be blocked in one position and rotated on his own axis.
 
-The ship can be upgraded with three different types of firepower and speed by collecting different kind of pick-ups that appear on the screen.
+The ship can be upgraded with three different types of firepower and speed by collecting different kind of pickups that appear on the screen.
 
 # Mechanics
 
@@ -211,7 +210,7 @@ And finally, by upgrading the ship (see [here](#ship) the ship upgrade mechanics
  
 ## Upgrades
 
-The ship can be upgraded along the match, by to picking up the different powers in the level. There are 4 levels of upgrade:
+The ship can be upgraded along the match, by  picking up the different powers in the level. There are 4 levels of upgrade:
 
  | Levels|Description|
  |:-----:|:----------|
@@ -222,7 +221,7 @@ The ship can be upgraded along the match, by to picking up the different powers 
 
 ## Power Ups
 
-The powers distributed in all the game, are indispensable if players want to pass through the game. The next tables shows and describes the different powers.
+The powers distributed in all the game, are indispensable if players want to pass through the game. The next tables show and describes the different powers.
 
 |Power |Description|
 |:----:|:---------|
@@ -236,13 +235,13 @@ The powers distributed in all the game, are indispensable if players want to pas
 
 ## Hit points, Score and Lives
 
-The player has three lives per credit that are shown in the upper-left corner of the screen. When the player loses all lives, he will have the change of continue the game in the last checkpoint. If he choose this option, he will lose one credit (with no credits he won't be abe to continue), all the points scored and will start again at the last checkpoint of the current level. **//MIERDA LOS CHECKPOINTS ME CAGO EN DIOS**
+The player has three lives per credit that are shown in the upper-left corner of the screen. When the player loses all lives, he will have the chance of continuing the game in the last checkpoint. If he chooses this option, he will lose one credit (with no credits he won't be able to continue), all the points scored and will start again at the last checkpoint of the current level.
 
-If the player receives one hit by a shoot of an enemy, or crashes with a wall or any object in the game (enemies too),
-it will lose a life and will reappear in the last checkpoint with the same points than before loosing the life. On the other hand, some enemies will need more than one hit to get killed, especially the bosses.
+If the player receives one hit by a shoot of an enemy or crashes with a wall or any object in the game (enemies too),
+it will lose a life and will reappear in the last checkpoint with the same points than before losing the life. On the other hand, some enemies will need more than one hit to get killed, especially the bosses.
 
 Killing an enemy will grant points to the player. Depending on the enemy, the number of points will vary between 
-100-?(5000) and at the end of every level the player will see the total score achieved. He can also see it at the right left corner of the screen along with the lives remaining. Some enemies are killed by one hit, but some others will need more than one, especially the bosses. **//Tabla de hits por enemigo cdo la tengamos**
+100-?(5000) and at the end of every level the player will see the total score achieved. He can also see it at the right left corner of the screen along with the lives remaining. Some enemies are killed by one hit, but some others will need more than one, especially the bosses. 
 
 At the end of the whole match, the total score made can be seen in a ranking among with other player's scores. The more points the players have, the higher position will have.
     
@@ -259,9 +258,9 @@ The start button is a generic button with which, for example, he can jump from a
 
 The joystick is to control the movement of the ship and the HOU.
 
-The A button, it allows to shoot. Holding it will charge the HOU to be fired when it stops pressing.
+The A button, it allows shooting. Holding it will charge the HOU to be fired when it stops pressing.
 
-And the B button allows to lock the HOU in the position it is.
+And the B button allows locking the HOU in the position it is.
 
 
 ![](https://stopxwhispering.files.wordpress.com/2013/03/neo-geo-x-gold-limited-edition-arcade-joystick.jpg)
