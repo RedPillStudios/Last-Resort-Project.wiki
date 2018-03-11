@@ -10,6 +10,7 @@ This page is to gather, ordered by sections, the external links to pages that we
 
 * [Last Resort](https://en.wikipedia.org/wiki/Last_Resort_(video_game))  Wikipedia Page.
 * [Shoot 'em Up](http://gaming.wikia.com/wiki/Shoot_%27em_up_video_games) Fandom Gaming Wikia Page.
+* [Spacewar!](https://es.wikipedia.org/wiki/Spacewar!)
 * [Space Invaders](https://en.wikipedia.org/wiki/Space_Invaders), [Asteroids](https://en.wikipedia.org/wiki/Asteroids_(video_game)), [R-Type](https://en.wikipedia.org/wiki/R-Type) and [Irem](https://en.wikipedia.org/wiki/Irem) Wikipedia pages.
 * [Katakis](https://en.wikipedia.org/wiki/Katakis), [Commodore 64](https://en.wikipedia.org/wiki/Commodore_64) and [Akira](https://es.wikipedia.org/wiki/Akira_(pel%C3%ADcula_de_1988)) Wikipedia pages.
 * [Rainbow Arts](https://www.giantbomb.com/rainbow-arts-software/3010-1631/) GiantBomb page.
