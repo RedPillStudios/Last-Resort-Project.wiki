@@ -86,7 +86,7 @@ Click [here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/S
 - [Final Boss Enemy Spawn](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_1/108.%20Boss1%20-%20Attack%202.wav) (hunters boss):
 - [Final Boss Attack 2](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_1/109.%20Boss%201%20-%20Attack%203%20(charge).wav) (blue fireballs):
 - [Final Boss Attack 3](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_1/109.%20Boss%201%20-%20Attack%203%20(charge).wav) (mini laser):
-- [Final Boss attack 4](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_1/111.%20Boss%201%20-%20Attack%203%20(explosion).wav)
+- [Final Boss attack 4](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_1/111.%20Boss%201%20-%20Attack%203%20(explosion).wav) (explosion):
 ## Stage 2:
 
 - [Enemy Ship Human](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_2/201.%20Kamikaze%20(spawn).wav) (spawn)
