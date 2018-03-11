@@ -12,7 +12,7 @@
   * [Movement](#movement)
   * [Shooting](#shooting)
   * [Upgrades](#upgrades)
-  * [Power Ups](#power--ups)
+  * [Power Ups](#power-ups)
   * [Hit Points, Score, and Lives](#hit-points-score-and-lives)
 * [Controls](#controls)
 
