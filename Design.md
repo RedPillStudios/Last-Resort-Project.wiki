@@ -101,7 +101,7 @@ The game has five levels in total. You can find an analysis of each one above.
 |:-------------:|:--------------|:---------:|:-----------:|:-----------|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/ZigZag.gif)               |Unknown-`(zigzag)`|1      |   100       |They follow a zigzag movement. They do not shoot either, they are only an obstacle to dodge or kill. |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Spacebird.gif)               | Unknown-`(spaceBird)`|    1      |  100        |This enemy moves in undulatory movement, quite similar to the zigzag, but more smooth and faster.     |
-| ![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/ship.png)              
+| ![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/ship.png) | Docked Ship |             
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/scuba.gif)               | Unknown-`(LaunchedRobot) `|?          |  300        |These are the enemies which come out from the indestructible ship when comes out of the water, these ones will we gliding and shooting the player|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/shipminiturrets.gif)      |Unknown-`(TorretShip-(mini))`|5          |   200         |Small turret located on the big ship surface. The turrets will shoot smalls projectile which the player will have to dodge or hit with the HOU in order to avoid them||
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/suicide%20mine.gif)               |Unknown-`(SuicideMine)`|?          |   200       |This mines will jump to the player and blow in front of them |
@@ -181,7 +181,6 @@ The game has five levels in total. You can find an analysis of each one above.
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/bossTurret.gif)               |Unknown-`(Boss turrets)` |-       |  -          |In the final location where the boss is, will be a huge number of turrets with a remote control that will follow the player|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/finalBoss.gif)               |  King  |?          |  5000       |After destroying the wall cannons the player enters to the final stage of the level where are surrounded by turrets and the final boss, which will shoot missiles and a very special laser beam. This laser beam is a simple line at first but when arrives at a determined distance this one divides into eight segments and scatter around the screen ("following a circumference form"). |
 
-
 *Collision layout.
 # Gameplay
 
@@ -211,9 +210,9 @@ There are checkpoints in each level so when the player loses a life it has to st
 
 **Level 3:** The first checkpoint is after destroying the Docked Ship (when entering the dock area and the background changes) and the second one is before killing the Red Eye enemy, just before getting out from the building and facing the boss.
 
-**Level 4:** After the dead corridor where there are a lot of Rock Cannon enemies, is the first checkpoint. The second one is located before the facing the mini-boss that's before the boss, just after the part where a lot of Metal bees drop objects that if are destroyed, release power-ups.
+**Level 4:** After the dead corridor where there are a lot of Rock Cannon enemies and before passing through Stick Blocker enemies, is the first checkpoint. The second one is located before the facing the mini-boss that's before the boss, just after the part where a lot of Metal bees drop objects that if are destroyed, release power-ups.
 
-**Level 5:** In this stage there's only a checkpoint, just after facing the big ship
+**Level 5:** In this stage there's only a checkpoint, just after facing the big enemy ship and before the asteroids phase.
 
 ## Shooting
 
