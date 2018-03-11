@@ -121,6 +121,9 @@ and here is where we start with the puzzle!. Draw rectangles or squares fitting 
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/Gifs/How_To/SPrite_Sheet_Demo.png)
 
 This is all Our process to get the sprites, wish this will help you.
+***
+
+> Go [Up](#page-content) or Return [Home](https://github.com/RedPillStudios/Last-Resort-Project/wiki)
 
 # Sprites
 
@@ -198,6 +201,9 @@ The stages are divided by the stages and the backrounds. The backrounds are sepa
 
 [Click Here](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/Sprite_Sheet/TileMap_PreviewBackgrounds/Stage5_Tilemap.png) to see Stage 5 Tilemap.
 
+***
+
+> Go [Up](#page-content) or Return [Home](https://github.com/RedPillStudios/Last-Resort-Project/wiki)
 # Level art
 
 The art of the game, and so, of each level, it has to be related with the narrative structure of the game in order to succesfully express what the game is saying, so we will see how both have a logical connection and how the art is made in order to achieve a good implementation to represent the story that follows the same line during all the game.
