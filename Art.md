@@ -182,9 +182,9 @@ STAGE 4
 
 STAGE 5
 
-[Click Here]() too see Stage 5 Sprites.
+[Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/Stage5) too see Stage 5 Sprites.
 
-[Click Here]() to see Stage 5 Backgrounds.
+[Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/Stage5/Background) to see Stage 5 Backgrounds.
 
 [Click Here](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/Sprite_Sheet/TileMap_PreviewBackgrounds/Stage5_Tilemap.png) to see Stage 5 Tilemap.
 
