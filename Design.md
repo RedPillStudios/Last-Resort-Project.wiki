@@ -190,6 +190,11 @@ The ship can be upgraded with three different types of firepower and speed by co
 
 # Mechanics
 
+## Difficulty
+
+Determine the difficulty of each level is a complicated task, due to every person has determined skill levels. But in order to analyze each level difficulty, RedPill team have been making some playing test. And we found out that, as logical it is, the players had more difficulty in passing the level as the stages go on. This happens because for every level the player pass successfully the more enemies are and more resistant enemies appear, mainly the mini-bosses and bosses that in every level the behavior of this one's changes.   
+
+
 ## Movement
 
 ### Ship and HOU's movement
@@ -202,17 +207,17 @@ There are different enemies, some of them will just move in a straight line, as 
 
 ## Checkpoints
 
-There are checkpoints in each level so when the player loses a life it has to start again from there and not from the beggining of the stage. More or less are located in the same position (before or after the mini-boss and before the end-level boss) in each level and there are two except in the 5th stage, that there's only one.
+There are checkpoints in each level so when the player loses a life it has to start again from there and not from the beginning of the stage. More or less are located in the same position (before or after the mini-boss and before the end-level boss) in each level and there are two except in the 5th stage, that there's only one.
 
-**Level 1:** In this stage, the first checkpoint is located before entering the tunnel, just after killing all rhinos. The second one is when the player meets the tank, after facing the boss. Curiously, if the ship loses a life before killing the tank, it will reappear in the same place but the tank does not appear, it will only have to kill to two enemiy wasps. After this, he will have to survive some more enemies and face the boss.
+**Level 1:** In this stage, the first checkpoint is located before entering the tunnel, just after killing all rhinos. The second one is when the player meets the tank, after facing the boss. Curiously, if the ship loses a life before killing the tank, it will reappear in the same place but the tank does not appear, it will only have to kill two enemy wasps. After this, he will have to survive some more enemies and face the boss.
 
-**Level 2:** Here, the first checkpoint we can find is after killing the two Gustav enemies (the worms) and passing through the Rotating Platforms. Then, the other checkpoint is after surviving to the corridor where a lot of turrets fires against the player and the corridor is filled of orange bullets.
+**Level 2:** Here, the first checkpoint we can find is after killing the two Gustav enemies (the worms) and passing through the Rotating Platforms. Then, the other checkpoint is after surviving to the corridor where a lot of turrets fires against the player and the corridor is filled with orange bullets.
 
 **Level 3:** The first checkpoint is after destroying the Docked Ship (when entering the dock area and the background changes) and the second one is before killing the Red Eye enemy, just before getting out from the building and facing the boss.
 
 **Level 4:** After the dead corridor where there are a lot of Rock Cannon enemies and before passing through Stick Blocker enemies, is the first checkpoint. The second one is located before the facing the mini-boss that's before the boss, just after the part where a lot of Metal bees drop objects that if are destroyed, release power-ups.
 
-**Level 5:** In this stage there's only a checkpoint, just after facing the big enemy ship and before the asteroids phase.
+**Level 5:** At this stage there's only a checkpoint, just after facing the big enemy ship and before the asteroids phase.
 
 ## Shooting
 
@@ -224,7 +229,7 @@ And finally, by upgrading the ship (see [here](#power-ups) the ship upgrade mech
  
 ## Power-Ups
 
-The ship can be upgraded along the match, by picking up the different powers in the level. There are 4 levels of upgrade (LoU):
+The ship can be upgraded along the match, by picking up the different powers in the level. There are 4 levels of upgrades (LoU):
 
  | Levels|Description|
  |:-----:|:----------|
