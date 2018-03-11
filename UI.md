@@ -56,7 +56,7 @@ Then, the player is moved back to the main menu
 
 ## Level/Game Completed
 
-If the level is passed, it will appear the "Stage Completed" screen before the next stage.
+If the level is passed, the player's ship will move automatically to the center of the screen and it will appear the "Stage Completed" screen before the next stage.
 
 ![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/UI/Screenshots/Captura%20de%20pantalla%20(66)%20-%20copia.png)
 
