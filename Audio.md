@@ -128,7 +128,7 @@ Click [here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/G
 - [Canon wall fireball](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_5/fireball%20glass/fireball.wav)
 
 ## General sound folder 
-[Folder here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/SFX%26AUDIOS/SFX)
+Click[here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/SFX%26AUDIOS/SFX) to check the entire Sound effects folder.
 ***
 
 > Go [Up](#page-content) or Return [Home](https://github.com/RedPillStudios/Last-Resort-Project/wiki)
