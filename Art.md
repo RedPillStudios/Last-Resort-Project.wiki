@@ -9,8 +9,6 @@
 * [How we did it?](#how-we-did-it)
 * [Sprites](#sprites)
 
-  *[Sequences](#sequences)
-
 * [Level Art](#level-art)
 
   * [Level 1](#level-1)
@@ -220,7 +218,7 @@ Then, when the ship leaves the tunnel, everything has a black and grey tone, is 
 
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%201/Boss%201.png)
 
-You can see the level tilemap [here]() **LINK**
+You can see the level tilemap [here](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/Sprite_Sheet/TileMap_PreviewBackgrounds/Stage1_Tilemap.png) **LINK**
 
 ## Level 2
 
@@ -234,7 +232,7 @@ The ship travels through some kind of ruins or headquarter and has to survive to
 
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%202/Sin%20t%C3%ADtulo-5.png)
 
-You can see the level tilemap [here]() **LINK**
+You can see the level tilemap [here](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/Sprite_Sheet/TileMap_PreviewBackgrounds/Stage2_tilemap.png) **LINK**
 
 ## Level 3
 
@@ -256,7 +254,7 @@ But again, from black, it appears another background, with a reddish tone and it
 
 This guess it's confirmed when this leg is destroyed because a robotic giant body appears with another eye that blinks as head. After killing this machine, the level is cleared.
 
-You can see the level tilemap [here]() **LINK**
+You can see the level tilemap [here](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/Sprite_Sheet/TileMap_PreviewBackgrounds/Stage3_Tilemap.png) **LINK**
 
 ## Level 4
 
@@ -274,7 +272,7 @@ About this boss, is a strip that occupies the top of the room and is a mix betwe
 
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%204/Lvl%204_4.png)
 
-You can see the level tilemap [here]() **LINK**
+You can see the level tilemap [here](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/Sprite_Sheet/TileMap_PreviewBackgrounds/Stage4_tilemap.png) **LINK**
 
 ## Level 5
 
@@ -316,7 +314,7 @@ If there was any doubt, it seems more like a predator than a prey, and is surrou
 
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%205/Lvl%205_8.png)
 
-You can see the level tilemap [here]() **LINK**
+You can see the level tilemap [here](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/Sprite_Sheet/TileMap_PreviewBackgrounds/Stage5_Tilemap.png) **LINK**
 
 
 
