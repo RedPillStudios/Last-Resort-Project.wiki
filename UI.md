@@ -12,7 +12,7 @@
 # Game Workflow
 ## Start and Main Menu
 
-When the player enters the game, the first screen it can see is the NEO-GEO logo and the model of the machine in which he/she is playing. This screen is actually a video where every element appears with a transition effect while the video goes forward. Clicking on the next image will redirect you to a video showing all the introduction from Neo-Geo logo until Main Menu.
+When the player enters the game, the first screen it can see is the NEO-GEO logo and the model of the machine in which is playing. This screen is actually a video where every element appears with a transition effect while the video goes forward. Clicking on the next image will redirect you to a video showing all the introduction from Neo-Geo logo until Main Menu.
 
 [![IMAGE ALT TEXT](https://github.com/RedPillStudios/Last-Resort-Project/blob/UI/Screenshots/Captura%20de%20pantalla%20(27).png?raw=true)](https://www.youtube.com/watch?v=8hOn6hRuflA "Last Resort Intro")
 
