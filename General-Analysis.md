@@ -14,7 +14,7 @@
 
 [Last Resort](https://en.wikipedia.org/wiki/Last_Resort_(video_game)) is a sci-fi horizontally scrolling [Shoot 'em up](http://gaming.wikia.com/wiki/Shoot_%27em_up_video_games) game, which means that the character moves forward automatically (in a horizontal direction in this case) - usually in a spaceship or any kind of flying vehicle - while shooting large numbers of enemies and dodging their attacks. This type of genre requires reflexes, fast answers and memorize levels and enemy behavior.
 
-The genre's origins come from the video game developed in 1962, Spacewar! Then the games such [Space Invaders](https://en.wikipedia.org/wiki/Space_Invaders) and [Asteroids](https://en.wikipedia.org/wiki/Asteroids_(video_game)) popularized the genre. 
+The genre's origins come from the video game developed in 1962, [Spacewar!](https://es.wikipedia.org/wiki/Spacewar!) Then the games such [Space Invaders](https://en.wikipedia.org/wiki/Space_Invaders) and [Asteroids](https://en.wikipedia.org/wiki/Asteroids_(video_game)) popularized the genre. 
 
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/lresort5.jpg)
 
