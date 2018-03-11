@@ -58,7 +58,7 @@
 - [Suicide Mine explosion](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_3/3lvl/jumper%20enemy%20zone%20with%20out%20water/His%20oen%20explosion.wav)
 - [RedEye spawn, jump and disapear](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_3/3lvl/Laser%20shoot's%20mini%20boss/APARECER%2C%20DESAPARECER%20Y%20SALTAR.wav)
 - [RedEye open + laser shoot](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_3/3lvl/Laser%20shoot's%20mini%20boss/ABRIRSE%2BLASER.wav)
-- Final Boss spawn(phase 1):[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_3/3lvl/FINAL%20BOSS/First%20phase/contact%20with%20the%20ground%20when%20he%20fall.wav)
+- [Final Boss spawn](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_3/3lvl/FINAL%20BOSS/First%20phase/contact%20with%20the%20ground%20when%20he%20fall.wav)(phase 1)
 - Final boss Atack 1(Phase 1): UNKNOWN
 - Final boss Atack 2(Phase 1): UNKNOWN
 - [Final Boss Blue lasser atack 1](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_3/3lvl/FINAL%20BOSS/Second%20phate/BLUE%20ATACK%20FLYING%20SOUND.wav)(phase 2)
