@@ -1,7 +1,7 @@
 # Page content
 
 * [Game music](#game-music)
-* [SFX: List of effects](#sfx-list-of-effects)
+* [SFX: List of effects](#sfx---list-of-effects)
  
   * [General Sounds Folder](#general-sounds-folder)
   * [Special Sounds](##special-sounds)
