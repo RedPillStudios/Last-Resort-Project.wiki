@@ -76,11 +76,20 @@
 - Final Boss opening:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_4/Boss/opening%20large.wav)
 - Final Boss opening & closing:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_4/Boss/opening_and_closing.wav)
 ## LEVEL 5
-- Lasers spawning:[link ](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_5/Lasers/lasers%20spawning.wav)
-- Lasers travelling:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_5/Lasers/lasers%20traveling.wav)
-- Exhaust pipe:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_5/back%20motor/back%20motor%20shooting.wav)
-- Structure falling:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_5/structure/structure%20falling.wav)
-
-
-
+- Structure falling: [link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_5/structure/structure%20falling.wav)
+- Exhaust pipe:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_5/back%20motor/back%20motor%20shooting.wav) 
+- Lasers spawning:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_5/Lasers/lasers%20spawning.wav)
+- Lasers travelling: [link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_5/Lasers/lasers%20traveling.wav)
+- Red laser inside the ship:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_5/Laser%20en%20pared/shooting%20laser.wav)
+- WalkerTitan walking:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_5/Robot/walk.wav)
+- Roquet launcher launching sound:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_5/Rocket%20launcher/rocket.wav)
+- Roquet launcher rocked explosion:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_5/Rocket%20launcher/rocket.wav)
+- Torpedo:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_5/Torpedo/torpedo.wav)
+-
+-
+-
+-
+-
+-
+-
 * Individual links to all the files in wav and ogg format
