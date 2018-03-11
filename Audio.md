@@ -41,11 +41,11 @@ Click [here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/G
 
 #  SFX - List of effects
 
- NOTE: You have all links to specific sounds, but as they are wav format sounds, you can only listen to them if you download them. You also have a final link to the folder where there are all game sounds organized in sounds.
+**NOTE:** Here are all the links to specific sounds. As they are .WAV format sounds, they can only be heard if they are downloaded. Also, there's final link to the folder with all the game SFX organized.
 
 ## General Sounds Folder
  
-Click [here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/SFX%26AUDIOS/SFX) to check the entire Sound effects folder.
+Click [here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/SFX%26AUDIOS/SFX) to check the entire SFX folder.
 
 ## Special Sounds
 
