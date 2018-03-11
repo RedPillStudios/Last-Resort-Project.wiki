@@ -28,7 +28,7 @@ Last Resort is a pixel art game. His art reproduces a far away future where tech
 
 It can be guessed that it might be inspired, apart from other games, in a social trend for science fiction that was at the time (movies such as Star Wars, series, books...) of the 80s and 90s, and it's reflected in the artistic appearence.
 
-Regarding the concept art, we have found some interesting things; it's not the best concept art for a game, but we couldn't find much more.
+
 
 ## Covers
 
@@ -54,7 +54,7 @@ Starting by the front page, we can see an image like the cover of the game, and 
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Arte%20Conceptual/Manual/Portada.jpg)
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Arte%20Conceptual/Manual/2a%20portada.jpg)
 
-Then, in the next pages we can see another drawing of the space in black and white with the story explained. Also, we will see in other pages drawings of the enemies with names and some concept art:
+Then, in the next pages, we can see another drawing of the space in black and white with the story explained. Also, we will see in other pages drawings of the enemies with names and some concept art:
 
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Arte%20Conceptual/Manual/Pag%201.png)
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Arte%20Conceptual/Manual/Claw.jpg)
@@ -141,7 +141,7 @@ Our Spritesheets are separated by Stages, Common&Ship, Sequences and the UI(user
 
 ## Sequences
 
-We divided the sections Sequences in the sptrites of the intro of NEO GEO, the Main title Screen of the game, the Tutorial that is spamed at the beggining and the intro that is showed at start the gameplay.
+We divided the sections Sequences in the sprites of the intro of NEO GEO, the Main Title Screen of the game, the Tutorial that is spammed at the beginning and the intro that is showed at the start of the gameplay.
 
 [Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/Sequences/Intro_Neogeo) to see the Intro of NeoGeo sprites.
 
@@ -153,13 +153,13 @@ We divided the sections Sequences in the sptrites of the intro of NEO GEO, the M
 
 ## Common and Ship
 
-In the Common&ship we can find all the sprites from the ship and the HOB togheter in a 512x512, the enemies that appears in almost all stages,the explosion that appears everywhere and the powerUps.
+In the Common&ship we can find all the sprites from the ship and the HOB together in a 512x512, the enemies that appear in almost all stages, the explosion that appears everywhere and the powerUps.
 
 [Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/Common%26Ship) to see the Common&Ship sprites.
 
 ## UI
 
-In the UI we can find all the Sprites that shapes the interface of the game, the menu selection mode, the HUD from the main game, the game over sprites and the letters used for the highscore.
+In the UI we can find all the Sprites that shape the interface of the game, the menu selection mode, the HUD from the main game, the game over sprites and the letters used for the high score.
 
 [Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/UI/Continue%26GameOver) to see the continue and game over Sprites.
 
@@ -169,7 +169,7 @@ In the UI we can find all the Sprites that shapes the interface of the game, the
 
 ## Stages
 
-The stages are divided by the stages and the backrounds. The backrounds are separated in diferent spritesheets becouse we have diferent levels of paralax and some has little animations so it's not possible to do a entire tilemap, but we have done one simulation how will be each lvl.
+The stages folder is divided into the stages and the backgrounds. The backgrounds are separated in different sprite sheets because we have different levels of parallax and some have little animations so it's not possible to do an entire tilemap, but we have done one simulation how will be each level.
 
   **Stage 1**
 
@@ -217,15 +217,15 @@ The stages are divided by the stages and the backrounds. The backrounds are sepa
 
 # Level art
 
-The art of the game, and so, of each level, it has to be related with the narrative structure of the game in order to succesfully express what the game is saying, so we will see how both have a logical connection and how the art is made in order to achieve a good implementation to represent the story that follows the same line during all the game.
+The art of the game, and so, of each level, it has to be related to the narrative structure of the game in order to successfully express what the game is saying, so we will see how both have a logical connection and how the art is made in order to achieve a good implementation to represent the story that follows the same line during all the game.
 
-Before starting level by level, it must be said that, generally, the contrast between background and the foreground sprites it's well achieved either by the difference in luminosity or saturation and by the difference in colors.
+Before starting level by level, it must be said that, generally, the contrast between the background and the foreground sprites it's well achieved either by the difference in luminosity or saturation and by the difference in colors.
 
 ## Stage 1
 
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%201/Captura%20de%20pantalla%20(39).png)
 
-The game starts in the middle of the action, just when the Earth's invasors are raiding a city, the player appears with its ship, showing everyone that there's still hope, over a highway full of cars (that ironically can be hitted by the player) and destroying all enemies coming. A city in the background can be seen with no apparent damage.
+The game starts in the middle of the action, just when the Earth's invaders are raiding a city, the player appears with its ship, showing everyone that there's still hope, over a highway full of cars (that ironically can be hit by the player) and destroying all enemies coming. A city in the background can be seen with no apparent damage.
 
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%201/Captura%20de%20pantalla%20(42).png)
 
@@ -241,11 +241,11 @@ You can see the level tilemap [here](https://github.com/RedPillStudios/Last-Reso
 
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%202/Sin%20t%C3%ADtulo-1.png)
 
-The player stands now in a rainy scenario with blue and grey tones, the expression of desolation and no hope. In the background, there's a city (we also asume that's the same city than in the 1st level) totally destroyed and it seems that flooded.
+The player stands now in a rainy scenario with blue and grey tones, the expression of desolation and no hope. In the background, there's a city (we also assume that's the same city than in the 1st level) totally destroyed and it seems that flooded.
 
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%202/Sin%20t%C3%ADtulo-2.png)
 
-The ship travels through some kind of ruins or headquarter and has to survive to a difficult long corridor to finally face a boss that is a saturated yellow enemy ship that throws fire with a weak point: a red bulb in its front that opens and closes. 
+The ship travels through some kind of ruins or headquarters and has to survive to a difficult long corridor to finally face a boss that is a saturated yellow enemy ship that throws fire with a weak point: a red bulb in its front that opens and closes. 
 
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%202/Sin%20t%C3%ADtulo-5.png)
 
@@ -257,7 +257,7 @@ This level, at first sight, seems to have two or three different locations, but 
 
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%203/Sin%20título-3.png)
 
-This first part, remembers to a cave with water in the bottom part and with some kind of metallic construction inside the water (but also in the cave's walls). We can observe blue and green tones, imitating a sea cave and hinting that the player's ship is in a wet place. It has to fight against a moldy warship and, when he wins, the deepest part of the background fades black to fade in again a bit later into more metallic building that remind to som industrial building. At this point, the player has entered somewhere that looks like a workzone (that's because we deduce that the scenario is a dock). Now the tones are yellowish, brownish and orange to put the user inside the environment.
+This first part, remembers to a cave with water in the bottom part and with some kind of metallic construction inside the water (but also in the cave's walls). We can observe blue and green tones, imitating a sea cave and hinting that the player's ship is in a wet place. It has to fight against a moldy warship and, when he wins, the deepest part of the background fades black to fade in again a bit later into a more metallic building that reminds to some industrial building. At this point, the player has entered somewhere that looks like a work zone (that's because we deduce that the scenario is a dock). Now the tones are yellowish, brownish and orange to put the user inside the environment.
 
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%203/Lvl%203_9.png)
 
@@ -265,17 +265,17 @@ In the image, we can appreciate what is stated in the paragraph above. We can re
 
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%203/Sin%20t%C3%ADtulo-4.png)
 
-But again, from black, it appears another background, with a reddish tone and it's still related to an industrial area, as we can see more buildings related with factories. We're close from the end of the level now, the boss appears. First, appears two giant robotic legs with a giant eye that blinks as a knee, his weak point. We can guess that is a giant enemy robot.
+But again, from black, it appears another background, with a reddish tone and it's still related to an industrial area, as we can see more buildings related to factories. We're close to the end of the level now, the boss appears. First, appears two giant robotic legs with a giant eye that blinks as a knee, his weak point. We can guess that is a giant enemy robot.
 
 ![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/gh-pages/Wiki%20Files/Screenshots/Lvl%203/Lvl%203_4.png)
 
-This guess it's confirmed when this leg is destroyed because a robotic giant body appears with another eye that blinks as head. After killing this machine, the level is cleared.
+This guess it's confirmed when this leg is destroyed because a robotic giant body appears with another eye that blinks as a head. After killing this machine, the level is cleared.
 
 You can see the level tilemap [here](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/Sprite_Sheet/TileMap_PreviewBackgrounds/Stage3_Tilemap.png) **LINK**
 
 ## Stage 4
 
-In this level it seems that the player's ship has gone deeper into the Earth, to an important headquarter of the invasors. Let's go step by step. The background of the first part of the level is like a huge trench of lava, and in the foreground we see something similar to a headquarter wall with its cables and typicall yellow marks. Obviously reddish and orange tones are appreciated behind this grey-white walls.
+In this level, it seems that the player's ship has gone deeper into the Earth, to an important headquarter of the invaders. Let's go step by step. The background of the first part of the level is like a huge trench of lava, and in the foreground, we see something similar to a headquarter wall with its cables and typicall yellow marks. Obviously reddish and orange tones are appreciated behind this grey-white walls.
 
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%204/Lvl%204_2.png)
 
@@ -311,7 +311,7 @@ This one is an image of the ship with the entire ship with no destroyed parts, m
 
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%205/bosses.png)
 
-As it can be seen, is a grey big ship and, as a cow, has brown spots all over its outside and small windows from which a yellow light comes out. The weapons of the ship are part of the own ship, with the same style. Then the player goes inside the ship to a room full of enemy machines on the walls and some enemy aliens that fire against the player. Inside the ship everything is electronic-like (full of wires, lights, industrial objects...).
+As it can be seen, is a grey big ship and, as a cow, has brown spots all over its outside and small windows from which a yellow light comes out. The weapons of the ship are part of the own ship, with the same style. Then the player goes inside the ship to a room full of enemy machines on the walls and some enemy aliens that fire against the player. Inside the ship, everything is electronic-like (full of wires, lights, industrial objects...).
 
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%205/Lvl%205_6.png)
 
@@ -319,15 +319,15 @@ After this part, the player gets out of the ship and goes to the propulsors area
 
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%205/Sin%20t%C3%ADtulo-8.png)
 
-Finally, in order to arrive to the boss, the player's ship goes through a corridor with some enemies that impede the passage (as they occupy all the corridor from bottom to top). They have a green eye in the miidle and they are formed by big grey brownish wires and, ironically, two of those wires are thin and blue and red (might be a reference to human arteries and veins or just two simple cables).
+Finally, in order to arrive to the boss, the player's ship goes through a corridor with some enemies that impede the passage (as they occupy all the corridor from bottom to top). They have a green eye in the middle and they are formed by big grey brownish wires and, ironically, two of those wires are thin and blue and red (might be a reference to human arteries and veins or just two simple cables).
 
-They have three canons that shoot a orange-reddish big fireball.
+They have three canons that shoot an orange-reddish big fireball.
 
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%205/Lvl%205_7.png)
 
-Then, we face the final boss, the supreme leader of those who are attacking humanity. It can be said that is zoomorphous as it's a big robotic head with some kind of animal form; we can see a nose-cone, big teeths and, inside the jaw, there are the gums with more teeths (those are more similar to an animal teeths), and everything with a machine appaerance.
+Then, we face the final boss, the supreme leader of those who are attacking humanity. It can be said that is zoomorphous as it's a big robotic head with some kind of animal form; we can see a nose-cone, big teeth and, inside the jaw, there are the gums with more teeth (those are more similar to an animal teeth), and everything with a machine appearance.
 
-If there was any doubt, it seems more like a predator than a prey, and is surrounded by futuristic yellow and grey walls (also filled of wires) with turrets, with reddish, bluish and orange tones, protecting the boss.
+If there was any doubt, it seems more like a predator than a prey and is surrounded by futuristic yellow and grey walls (also filled with wires) with turrets, with reddish, bluish and orange tones, protecting the boss.
 
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%205/Lvl%205_8.png)
 
@@ -339,4 +339,4 @@ You can see the level tilemap [here](https://github.com/RedPillStudios/Last-Reso
 
 > Go [Up](#page-content) or Return [Home](https://github.com/RedPillStudios/Last-Resort-Project/wiki)
 ***
-> We don't own any of the information or images of this wiki. Last Resort and all of the content used for the wiki is property of SNK. Every piece of content is used and can be used by anyone for non-commercial projects.
+> We don't own any of the information or images of this wiki. Last Resort and all of the content used for the wiki is a property of SNK. Every piece of content is used and can be used by anyone for non-commercial projects.
