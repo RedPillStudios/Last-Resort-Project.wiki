@@ -74,7 +74,9 @@ This one is a cameo in the [Neo Geo Battle Colisseum](https://es.wikipedia.org/w
 And the other one is a cameo of the game in [SNK vs. Capcom: Card Fighters Clash](https://en.wikipedia.org/wiki/SNK_vs._Capcom:_Card_Fighters_Clash) game for [Neo Geo Pocket](https://es.wikipedia.org/wiki/Neo_Geo_Pocket), also developed by SNK but together with [Capcom](https://es.wikipedia.org/wiki/Capcom).
 
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Arte%20Conceptual/Cameos/cfc2.png)
+***
 
+> Go [Up](#page-content) or Return [Home](https://github.com/RedPillStudios/Last-Resort-Project/wiki)
 # How we did it? 
 
  After a lot of hours searching documentation on the internet, we found the better way to get all the sprites. 
@@ -200,7 +202,6 @@ The stages are divided by the stages and the backrounds. The backrounds are sepa
 [Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/Stage5/Background) to see Stage 5 Backgrounds.
 
 [Click Here](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/Sprite_Sheet/TileMap_PreviewBackgrounds/Stage5_Tilemap.png) to see Stage 5 Tilemap.
-
 ***
 
 > Go [Up](#page-content) or Return [Home](https://github.com/RedPillStudios/Last-Resort-Project/wiki)
