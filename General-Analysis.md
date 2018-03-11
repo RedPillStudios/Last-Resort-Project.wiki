@@ -30,7 +30,7 @@ Katakis, similar to R-Type, has, multiple levels, power-ups and final bosses at 
 ![](https://upload.wikimedia.org/wikipedia/en/thumb/4/4e/Katakis_Coverart.png/200px-Katakis_Coverart.png)
 ![](http://www.shmups.com/reviews/katakisc64/katakis052.gif)
 
-* [Akira](https://es.wikipedia.org/wiki/Akira_(pel%C3%ADcula_de_1988)), although is not a game, Last Resort it's been also inspirated in this animated movie based on the manga until the point that the first two levels of the game are very similar to some Akira's shots.
+* [Akira](https://es.wikipedia.org/wiki/Akira_(pel%C3%ADcula_de_1988)), although is not a game, it has been also an inspiration for Last Resort. Is an animated movie based on the manga until the point that the first two levels of the game are very similar to some Akira's shots.
 
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Arte%20Conceptual/Comparison/comp1.png)
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Arte%20Conceptual/Comparison/comp2.png)
