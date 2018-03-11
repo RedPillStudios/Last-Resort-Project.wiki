@@ -37,8 +37,8 @@ Katakis, similar to R-Type, has, multiple levels, power-ups and final bosses at 
 
 *Akira's and Last Resort's skylines*
 
-![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Arte%20Conceptual/Comparison/crater2.png)
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Arte%20Conceptual/Comparison/crater1.png)
+![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Arte%20Conceptual/Comparison/crater2.png)
 
 *Akira's and Last Resort's craters*
 
