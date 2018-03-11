@@ -1,12 +1,15 @@
 # Page Content
 
 * [Mood Analysis and Concept Art](#mood-analysis-and-concept-art)
+
   * [Covers](#covers)
   * [Game Manual](#game-manual)
   * [Cameos](#cameos)
-* [How we did it?](*How)
+
+* [How we did it?](#how-we-did-it-?)
 * [Sprites](#sprites)
 * [Level Art](#level-art)
+
   * [Level 1](#level-1)
   * [Level 2](#level-2)
   * [Level 3](#level-3)
