@@ -2,19 +2,23 @@
 
 * [Narrative structure](#narrative-structure)
 * [Analysis of each level](#analysis-of-each-level)
+
   * [Level 1](#level-1)
   * [Level 2](#level-2)
   * [Level 3](#level-3)
   * [Level 4](#level-4)
   * [Level 5](#level-5) 
+
 * [Gameplay](#gameplay)
 * [Mechanics](#mechanics)
+
   * [Difficulty](#difficulty)
   * [Movement](#movement)
   * [Chekpoints](#checkpoints)
   * [Shooting](#shooting)
   * [Power Ups](#power-ups)
   * [Hit Points, Score, and Lives](#hit-points-score-and-lives)
+
 * [Controls](#controls)
 
 # Narrative structure
