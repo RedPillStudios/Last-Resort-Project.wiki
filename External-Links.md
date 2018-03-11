@@ -55,4 +55,4 @@ This page is to gather, ordered by sections, the external links to pages that we
 * [Atomiswave](https://es.wikipedia.org/wiki/Atomiswave) and [Capcom](https://es.wikipedia.org/wiki/Capcom) Wikipedia pages.
 ***
 
-> Go [Up](#page-content) or Return [Home](https://github.com/RedPillStudios/Last-Resort-Project/wiki)
+> Go [Up](#external-links) or Return [Home](https://github.com/RedPillStudios/Last-Resort-Project/wiki)
