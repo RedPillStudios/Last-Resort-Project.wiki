@@ -4,6 +4,7 @@ This page is to gather, ordered by sections, the external links to pages that we
 
 * [SNK](https://es.wikipedia.org/wiki/SNK) Wikipedia page.
 * [Neo-Geo](https://es.wikipedia.org/wiki/Neo-Geo) Wikipedia Page.
+* [SNK Arcade Classics Vol. 1](https://en.wikipedia.org/wiki/SNK_Arcade_Classics_Vol._1) Wikipedia page.
 
 # General Analysis Section
 
