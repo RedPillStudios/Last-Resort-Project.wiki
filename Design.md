@@ -3,11 +3,11 @@
 * [Narrative structure](#narrative-structure)
 * [Analysis of each level](#analysis-of-each-level)
 
-  * [Level 1](#level-1)
-  * [Level 2](#level-2)
-  * [Level 3](#level-3)
-  * [Level 4](#level-4)
-  * [Level 5](#level-5) 
+  * [Stage 1](#stage-1)
+  * [Stage 2](#stage-2)
+  * [Stage 3](#stage-3)
+  * [Stage 4](#stage-4)
+  * [Stage 5](#stage-5) 
 
 * [Gameplay](#gameplay)
 * [Mechanics](#mechanics)
@@ -36,7 +36,7 @@ The hit points are based on the default shoot of the TZ-024 (non-power-up's appl
 
 `(We have put a name for each enemy invented by us in order to be able to identify them, due to we haven't found the original names )`
 
-## Level 1
+## Stage 1
 
 ### Items
 
@@ -62,7 +62,7 @@ The hit points are based on the default shoot of the TZ-024 (non-power-up's appl
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Boss_Enemy.gif)               |Unknown-`(Hunter's boss)`|10         |   300      |Similar physically to suicide, the hunter bosses use the same mechanics as the hunters, with the only difference, that these ones, only summon when the player is fighting with the final boss|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Boss_Stage_1.gif)               |Brucken|50          |   5000     | Giant robot with a determined pattern of attacks. The first one consists in throwing a fireball, the second one in charging forward in order to collide and kill the player's ship, and finally will throw a group of projectiles following a parabola trajectory |
 
-## Level 2
+## Stage 2
 
 ### Items
 
@@ -90,7 +90,7 @@ The hit points are based on the default shoot of the TZ-024 (non-power-up's appl
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/BossProtectorlvl2.png)               |Unknown-`(boss protectors)`|-          | -         | These enemies will be standing next to the final boss, and will throw green mines as the first mini-boss of the first level does|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/FinalBosslvl2.gif)               |Unknown-`(final boss)`|50         |   5000    | The final boss is a flying ship with a flamethrower cannon and with explosives projectiles with a short-range. The boss will be located in the middle-right part of the screen and it moves along with the side scroll movement|
 
-## Level 3
+## Stage 3
 
 ### Items
 
@@ -119,7 +119,7 @@ The hit points are based on the default shoot of the TZ-024 (non-power-up's appl
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/REDEYE.gif)               |Unknown-`(RedEye)`|50          |  2000       |This enemy is a mini-boss, which closes and opens in order to expose and protect his weak point, players will have to shoot the weak point to kill it, this one will shoot more than one laser beam simultaneously|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/FinalBosslvl3.png)               |Unknown-`(Boss) `|80          |  5000       |This boss is a giant robot which has two stages.The first one will consist in shooting the leg weak point of the robot until it falls, while the player is doing this, the boss will shoot you missiles from different directions, one from the lower-right part of the screen(will come out from the leg) and the other from above. Then when the robot had lost a leg, then starts the second part of the boss, another weak point will appear in the head of the robot, this one will be the last weak point, as before the boss will be shooting remote control missiles and blasters with a cannon that will come out of his chest|
 
-## Level 4
+## Stage 4
 
 ### Items
 
@@ -152,7 +152,7 @@ The hit points are based on the default shoot of the TZ-024 (non-power-up's appl
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/main%20core.png)| Unknown-`(Boss capsules)`|30          | 2500          |   Boss Weak Point        |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/secundary%20core.png)| Unknown-`(Boss capsules 2)` |1        |  200          |     Boss Weak Point          |
 
-## Level 5
+## Stage 5
 
 ### Items
 
