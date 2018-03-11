@@ -44,7 +44,7 @@ Katakis, similar to R-Type, has, multiple levels, power-ups and final bosses at 
 
 *Akira's and Last Resort's craters*
 
-We can see that, in level 1, the skyline of the city in the background and the crater from which the boss comes out have a resemblance with an Akira's skiline of a city and a crater.
+We can see that, in level 1, the skyline of the city in the background and the crater from which the boss comes out have a resemblance with an Akira's skyline of a city and a crater.
 
 Also we can see in the next images the last similarity between both works in the second level of the game and another skyline of a destroyed city in the animated movie.
 
@@ -53,7 +53,7 @@ Also we can see in the next images the last similarity between both works in the
 
 # Technical Profile
 
-All the information below is substracted from Neo Geo System wikipedia's page, both in [English](https://en.wikipedia.org/wiki/Neo_Geo_(system)) and [Spanish](https://es.wikipedia.org/wiki/Neo-Geo). We have used the technical profile for the Neo Geo system as is the supposed console that we are developing for and the first one for which the game was released. There's also a later release for [Neo Geo CD](https://en.wikipedia.org/wiki/Neo_Geo_CD) and also ports to different modern consoles. We'll see it later.
+All the information below is subtracted from Neo Geo System Wikipedia's page, both in [English](https://en.wikipedia.org/wiki/Neo_Geo_(system)) and [Spanish](https://es.wikipedia.org/wiki/Neo-Geo). We have used the technical profile for the Neo Geo system as is the supposed console that we are developing for and the first one for which the game was released. There's also a later release for [Neo Geo CD](https://en.wikipedia.org/wiki/Neo_Geo_CD) and also ports to different modern consoles. We'll see it later.
 
 **CPU:** Central Processor [Motorola 68000](https://en.wikipedia.org/wiki/Motorola_68000) running at 12MHz and Coprocessor [Zilog Z80](https://en.wikipedia.org/wiki/Zilog_Z80) at 4MHz.
 
@@ -88,7 +88,7 @@ Neo-Geo Motherboard.
 
 **Dimensions:** Console dimensions are 325x237x60 mm and controller dimensions are 280x190x95 mm.
 
-**Hardware:** The arcade version of hardware is named MVS (Multi Video System), capable of loading up to 6 slots in the same machine. On the other hand, the console version of hardware is called AES (Advanced Entertainment System). Both can execute identical machine code, the difference was the price, and a pinout preventing the arcade machines operators from buying a cheaper home version.
+**Hardware:** The arcade version of the hardware is named MVS (Multi Video System), capable of loading up to 6 slots in the same machine. On the other hand, the console version of the hardware is called AES (Advanced Entertainment System). Both can execute identical machine code, the difference was the price, and a pinout preventing the arcade machines operators from buying a cheaper home version.
 
 ![](https://www.ingame.de/wp-content/blogs.dir/1/files/2016/01/Neo-Geo-AES-Console-Set.jpg)
 
@@ -97,21 +97,21 @@ Neo-Geo Motherboard.
 
 # History of the game
 
-Last Resort was released by [SNK](https://en.wikipedia.org/wiki/SNK) in 1992 with a month of difference between the releases for Neo Geo MVS (March) and Neo Geo AES (April). The company was a japanese video game hardware and software producer, and was founded on July 22,1978 by [Eikichi Kawasaki](http://snk.wikia.com/wiki/Eikichi_Kawasaki). 
+Last Resort was released by [SNK](https://en.wikipedia.org/wiki/SNK) in 1992 with a month of difference between the releases of Neo Geo MVS (March) and Neo Geo AES (April). The company was a Japanese video game hardware and software producer and was founded on July 22, 1978, by [Eikichi Kawasaki](http://snk.wikia.com/wiki/Eikichi_Kawasaki). 
  
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/SNK_logo.svg/400px-SNK_logo.svg.png)
 
-SNK (Shin Nihon Kikaku which literally is New Japan Project) is one of the best well known companies as were the creators of the  Neo Geo family of the arcade, home and handheld consoles. Unluckily were forced to close due to financial problems, but Kawasaki anticipated the crysis and founded Playmore Corporation, acquiring all the intellectual properties of SNK Corporation, accomplishing the company's continuity and brand legacy.
+SNK (Shin Nihon Kikaku which literally is New Japan Project) is one of the best well-known companies as were the creators of the  Neo Geo family of the arcade, home, and handheld consoles. Unluckily were forced to close due to financial problems, but Kawasaki anticipated the crysis and founded Playmore Corporation, acquiring all the intellectual properties of SNK Corporation, accomplishing the company's continuity and brand legacy.
 
-Last resort was released at first for the arcade machines and Neo Geo systems, as we said, in 1992 in Japan and also in USA. Two years later was also released for the Neo Geo CD console in Japan. USA didn't played it until 1995.
+Last resort was released at first for the arcade machines and Neo Geo systems, as we said, in 1992 in Japan and also in USA. Two years later was also released for the Neo Geo CD console in Japan. The USA didn't play it until 1995.
 
 There are also two ports for PS2, PSP and Wii (in Australia was only available in PS2) published worldwide in 2008, the [SNK Arcade Classics Vol. 1](https://en.wikipedia.org/wiki/SNK_Arcade_Classics_Vol._1) and for PS4, Xbox One and Nintendo Switch released, also worldwide, in 2017.
 
-All the game versions and ports released were released in the different countries mentioned in the same moment more or less but, as maximum with some months of difference (exept the Neo Geo CD version).
+All the game versions and ports released were released in the different countries mentioned in the same moment more or less but, as maximum with some months of difference (except the Neo Geo CD version).
 
 ![](https://www.arcadeworks.net/image/data/original_neo_geo_arcade_machine.jpg)
 
 ***
-> Go [Up](#page-content) or Return [Home]()
+> Go [Up](#page-content) or Return [Home](https://github.com/RedPillStudios/Last-Resort-Project/wiki)
 
-> We don't own any of the information or images of this wiki. Last Resort and all of the content used for the wiki is property of SNK. Every piece of content is used and can be used by anyone for non-commercial projects.
+> We don't own any of the information or images of this wiki. Last Resort and all of the content used for the wiki is a property of SNK. Every piece of content is used and can be used by anyone for non-commercial projects.
