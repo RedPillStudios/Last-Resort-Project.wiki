@@ -110,3 +110,6 @@ There are also two ports for PS2, PSP and Wii (in Australia was only available i
 All the game versions and ports released were released in the different countries mentioned in the same moment more or less but, as maximum with some months of difference (exept the Neo Geo CD version).
 
 ![](https://www.arcadeworks.net/image/data/original_neo_geo_arcade_machine.jpg)
+
+***
+> We don't own any of the information or images of this wiki. Last Resort and all of the content used for the wiki is property of SNK. Every piece of content is used and can be used by anyone for non-commercial projects.
