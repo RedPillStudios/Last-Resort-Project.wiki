@@ -9,6 +9,7 @@
   * [Level 5](#level-5) 
 * [Gameplay](#gameplay)
 * [Mechanics](#mechanics)
+  * [Difficulty](#difficulty)
   * [Movement](#movement)
   * [Chekpoints](#checkpoints)
   * [Shooting](#shooting)
