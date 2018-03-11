@@ -1,6 +1,7 @@
 * Music: List of each music track with a screenshot of the area where it plays (use ogg format).
 # Page content
 * [FX: List of effects](#fx-list-of-effects)
+
    * [Special Sounds](##special-sounds)
    * [Special Sounds](##special-sounds)
    * [Pick up sound](##pick-up-sound)
