@@ -62,7 +62,7 @@ Click [here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/S
 - [Laser Shoot Lvl 3](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/015.%20Lasser_3-Center.WAV)
 - [Rockets Shoot](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/016.%20Rocket%20launcher%20-%20fire%20-%20center.WAV)
 - [Rocket Explosion](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/017.%20Rocket%20launcher%20-%20explotding.wav)
-- [ Bomb Drop Sound](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/010.%20Bomb%20-%20center.WAV)
+- [Bomb Drop Sound](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/010.%20Bomb%20-%20center.WAV)
 
 ## Pick-Up Sounds
 
