@@ -85,9 +85,9 @@
 - Roquet launcher launching sound:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_5/Rocket%20launcher/rocket.wav)
 - Roquet launcher rocked explosion:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_5/Rocket%20launcher/rocket.wav)
 - Torpedo:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_5/Torpedo/torpedo.wav)
--
--
--
+- Meteorite spawn:[link ](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_5/Meteor/appear.wav)
+- Meteorite destruction:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_5/Meteor/destroy.wav)
+- Canon wall fireball:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_5/fireball%20glass/fireball.wav)
 -
 -
 -
