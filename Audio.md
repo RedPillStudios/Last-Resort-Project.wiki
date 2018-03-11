@@ -101,12 +101,9 @@
 - [Meteorite spawn ](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_5/Meteor/appear.wav)
 - [Meteorite destruction](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_5/Meteor/destroy.wav)
 - [Canon wall fireball](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_5/fireball%20glass/fireball.wav)
--
--
--
--
-* Individual links to all the files in wav and ogg format
 
+## LINK TO THE GENERAL SOUNDS FOLDER
+[FOLDER HERE](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/SFX%26AUDIOS/SFX)
 ***
 
 > Go [Up](#page-content) or Return [Home](https://github.com/RedPillStudios/Last-Resort-Project/wiki)
