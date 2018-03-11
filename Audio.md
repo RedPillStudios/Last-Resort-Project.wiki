@@ -30,9 +30,9 @@
 |Level 5 |[Don't touch me baby](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/5thStage/Last%20Resort%20-%20Dont%20Touch%20Me%20Baby%20%5BSTAGE%205-1%5D%20(NEO%20GEO%20AES).ogg)| ![]() |
 |Level 5(part2)|[Fear](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/5thStage/Last%20Resort%20-%20Fear%20%5BSTAGE%205-2%5D%20(NEO%20GEO%20AES).ogg)                         | ![]() |
 |Level 5-Boss|[Legend of the king](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/5thStage/Last%20Resort%20-%20Legend%20of%20King%20%5BBOSS%205%5D%20(NEO%20GEO%20AES).ogg)| ![]() |
-|Continue| Unknown |[](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/Continue.ogg)|![]()|
+|Continue|[Unknown](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/Continue.ogg)|![]()|
 |Ending|[The Sunset Sky part II](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/Ending.ogg)|![]()|
-|High Score | Flower Dancing  |[](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/HighScore.ogg)|![]()|
+|High Score |[ Flower Dancing ](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/HighScore.ogg)|![]()|
 
 
 #  FX-List of effects
