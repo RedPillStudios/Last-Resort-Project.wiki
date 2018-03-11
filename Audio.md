@@ -93,3 +93,7 @@
 -
 -
 * Individual links to all the files in wav and ogg format
+
+***
+
+> Go [Up](#page-content) or Return [Home](https://github.com/RedPillStudios/Last-Resort-Project/wiki)
