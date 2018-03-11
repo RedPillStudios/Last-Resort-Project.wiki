@@ -245,8 +245,6 @@ You can see the level tilemap [here]() **LINK**
 
 
 
-> * Sprites: All spritesheets as png with transparency: characters, items explosions, etc. This
-
 ***
 
 > Go [Up](#page-content) or Return [Home](https://github.com/RedPillStudios/Last-Resort-Project/wiki)
