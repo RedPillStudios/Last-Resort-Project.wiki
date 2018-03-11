@@ -78,20 +78,20 @@ Click [here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/S
 
 ## Level 1:
 
--  [Robot sound](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_1/101.%20Robot%20(mini%20boss).wav)(First mini boss)
+-  [Robot sound](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_1/101.%20Robot%20(mini%20boss).wav) (first mini boss)
 - [Lamella enemy](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_1/102.%20Flying%20samurais.wav)
-- [Tank engine](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_1/104.%20Tank%20-%20Engine.wav)(Second mini boss)
-- [Tank shoot](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_1/105.%20Tank%20-%20Shot.wav)(Second mini boss)
+- [Tank engine](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_1/104.%20Tank%20-%20Engine.wav) (second mini boss)
+- [Tank shoot](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_1/105.%20Tank%20-%20Shot.wav) (second mini boss)
 - [Final boss spawn](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_1/106.%20Boss1%20-%20Growing.wav)
-- [Final boss atack sound 1](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_1/107.%20Boss1%20-%20Attack%201.wav)(fireball)
-- [Final boss enemy spawn]() (Hunters boss):
-- [Final boss atack sounds 3]()(blue fireballs):
+- [Final boss atack sound 1](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_1/107.%20Boss1%20-%20Attack%201.wav) (fireball)
+- [Final boss enemy spawn]() (hunters boss):
+- [Final boss atack sounds 3]() (blue fireballs):
 - [Final Boss atack sounds 4]() (mini laser):
 
 ## Level 2:
 
 - [Enemy Ship human](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_2/201.%20Kamikaze%20(spawn).wav) (spawn)
-- [Enemy Ship human](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_2/202.%20Kamikaze%20(combustion).wav)(combustion)
+- [Enemy Ship human](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_2/202.%20Kamikaze%20(combustion).wav) (combustion)
 - [Space Ship inmersion under watter](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_2/203.%20Ship%20immersion.wav)          
 - [Ship getting out of the watter](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_2/204.%20Ship%20getting%20out%20of%20the%20water.wav)
 - [Gustav spawn](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_2/206.%20Snake%20(spawn).wav)
