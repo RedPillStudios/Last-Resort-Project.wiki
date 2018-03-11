@@ -13,8 +13,8 @@
 
 Last Resort is an arcade shoot 'em up (a horizontal scrolling shooter) developed by [SNK](https://en.wikipedia.org/wiki/SNK) and released in 1992 for the [Neo-Geo](https://es.wikipedia.org/wiki/Neo-Geo) and Neo Geo CD systems, as well as [SNK Arcade Classics Vol. 1](https://en.wikipedia.org/wiki/SNK_Arcade_Classics_Vol._1) for *PS2*, *PSP* and *Wii*. 
 
-The objective of the game is to fight against a huge number of enemies at the same time that you move forward on the map, passing through different stages and his corresponded levels. At the end of each level, you will have to destroy a boss. Progressively, the difficulty of each level along with the enemies will be tougher.
-In order to beat your enemies, the player will drive a jet along with a robot ball which will help the player attack and defend himself against the enemies.       
+The objective of the game is to fight against a huge number of enemies at the same time that the player moves forward on the map, passing through different stages. At the end of each level, it will have to destroy a boss. Progressively, the difficulty of each level along with the enemies will be tougher.
+In order to beat the enemies, the player will drive a jet along with a robot ball which will help the player attack and defend himself.       
 
 ![](http://www.texturemonkey.com/HCG/blog/LastResort_%2814%29.png)
 ![](http://www.texturemonkey.com/HCG/blog/LastResort_%2815%29.jpeg)
