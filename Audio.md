@@ -16,7 +16,9 @@
 
 |Level| Music                   |image  | 
 |:----| :---------------------- |:-----:|
-| Title |  [Title music](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/Title.ogg)                       | ![]() |
+|Intro Neo-Geo|[Intro Neo-Geo](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/Intro%20Neo%20Geo.ogg) |![]()       |
+| Title |  [Last Resort](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/Title.ogg) | ![]() |
+|Stage clear|[Unknown](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/Stage%20clear.ogg)  |![]()     | 
 | Level 1    | [Jack to the metro](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/1rst%20STage/Last%20Resort%20-%20Vice%20%5BBOSS%201%5D%20(NEO%20GEO%20AES).ogg)                        | ![]() |
 | Level 1-Boss    | [Vice](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game-Music/1rst%20STage/Last%20Resort%20-%20Vice%20%5BBOSS%201%5D%20(NEO%20GEO%20AES).ogg)                        |![]()  |
 | Level 2 |[The Ruins of metro](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/2nd%20Stage/Last%20Resort%20-%20The%20Ruins%20of%20Metro%20%5BSTAGE%202%5D%20(NEO%20GEO%20AES).ogg)                         | ![]() |
@@ -28,9 +30,9 @@
 |Level 5 |[Don't touch me baby](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/5thStage/Last%20Resort%20-%20Dont%20Touch%20Me%20Baby%20%5BSTAGE%205-1%5D%20(NEO%20GEO%20AES).ogg)| ![]() |
 |Level 5(part2)|[Fear](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/5thStage/Last%20Resort%20-%20Fear%20%5BSTAGE%205-2%5D%20(NEO%20GEO%20AES).ogg)                         | ![]() |
 |Level 5-Boss|[Legend of the king](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/5thStage/Last%20Resort%20-%20Legend%20of%20King%20%5BBOSS%205%5D%20(NEO%20GEO%20AES).ogg)| ![]() |
-
-
-
+|Continue| Unknown |[](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/Continue.ogg)|![]()|
+|Ending|[The Sunset Sky part II](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/Ending.ogg)|![]()|
+|High Score | Flower Dancing  |[](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/HighScore.ogg)|![]()|
 
 
 #  FX-List of effects
