@@ -1,12 +1,12 @@
 # Page content
 
 * [Game music](#game-music)
-* [FX: List of effects](#fx-list-of-effects)
+* [SFX: List of effects](#sfx-list-of-effects)
  
   * [General Sounds Folder](#general-sounds-folder)
   * [Special Sounds](##special-sounds)
   * [Spaceship Shoots](##spaceship-shoots)
-  * [Pick-Up Sounds](##pick-up-sounds)
+  * [Pick-Up Sounds](##pick---up-sounds)
   * [Explosions](##explosions)
   * [Level 1](#level-1)
   * [Level 2](#level-2)
@@ -24,22 +24,22 @@ Click [here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/G
 | Title |  [Last Resort](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/Title.ogg) | ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/Last_Resort_Intro.png) |
 |Stage clear|[Unknown](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/Stage%20clear.ogg)  |![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/Clear_Stage.png)     | 
 | Level 1    | [Jack to the metro](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/1rst%20STage/Last%20Resort%20-%20Vice%20%5BBOSS%201%5D%20(NEO%20GEO%20AES).ogg)                        | ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/Stage1.png) |
-| Level 1-Boss    | [Vice](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game-Music/1rst%20STage/Last%20Resort%20-%20Vice%20%5BBOSS%201%5D%20(NEO%20GEO%20AES).ogg)                        |![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/Boss_Stage1.png)  |
+| Level 1 - Boss    | [Vice](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game-Music/1rst%20STage/Last%20Resort%20-%20Vice%20%5BBOSS%201%5D%20(NEO%20GEO%20AES).ogg)                        |![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/Boss_Stage1.png)  |
 | Level 2 |[The Ruins of metro](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/2nd%20Stage/Last%20Resort%20-%20The%20Ruins%20of%20Metro%20%5BSTAGE%202%5D%20(NEO%20GEO%20AES).ogg)                         | ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/Stage2.png) |
-|Level 2-Boss|[Tyrannical](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/2nd%20Stage/Last%20Resort%20-Tyrannical%20%5BBOSS%202%5D%20(NEO%20GEO%20AES).ogg)                         | ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/Boss_Stage2.png) |
+|Level 2 - Boss|[Tyrannical](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/2nd%20Stage/Last%20Resort%20-Tyrannical%20%5BBOSS%202%5D%20(NEO%20GEO%20AES).ogg)                         | ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/Boss_Stage2.png) |
 |Level 3 |[Sonar](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/3rd%20Stage/Last%20Resort%20-%20Sonar%20%5BSTAGE%203%5D%20(NEO%20GEO%20AES).ogg)                         | ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/Stage3.png) |
-|Level 3-Boss|[Cold machine](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/3rd%20Stage/Last%20Resort%20-%20Cold%20Machine%20%5BBOSS%203%5D%20(NEO%20GEO%20AES).ogg)| ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/Boss_Stage3.png) |
+|Level 3 - Boss|[Cold machine](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/3rd%20Stage/Last%20Resort%20-%20Cold%20Machine%20%5BBOSS%203%5D%20(NEO%20GEO%20AES).ogg)| ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/Boss_Stage3.png) |
 |Level 4|[The melting point](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/4thStage/Last%20Resort%20-%20The%20Melting%20Point%20%5BSTAGE%204%5D%20(NEO%20GEO%20AES).ogg)| ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/Stage4.png) |
-|Level 4-Boss|[Dusky](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/4thStage/Last%20Resort%20-%20Dusky%20%5BBOSS%204%5D%20(NEO%20GEO%20AES).ogg)                         | ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/Boss_Stage4.png) |
+|Level 4 - Boss|[Dusky](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/4thStage/Last%20Resort%20-%20Dusky%20%5BBOSS%204%5D%20(NEO%20GEO%20AES).ogg)                         | ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/Boss_Stage4.png) |
 |Level 5 |[Don't touch me baby](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/5thStage/Last%20Resort%20-%20Dont%20Touch%20Me%20Baby%20%5BSTAGE%205-1%5D%20(NEO%20GEO%20AES).ogg)| ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/Stage5.png) |
-|Level 5(part2)|[Fear](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/5thStage/Last%20Resort%20-%20Fear%20%5BSTAGE%205-2%5D%20(NEO%20GEO%20AES).ogg)                         | ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/Stage5_pt2.png) |
-|Level 5-Boss|[Legend of the king](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/5thStage/Last%20Resort%20-%20Legend%20of%20King%20%5BBOSS%205%5D%20(NEO%20GEO%20AES).ogg)| ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/Boss_Stage5.png) |
+|Level 5 (part2)|[Fear](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/5thStage/Last%20Resort%20-%20Fear%20%5BSTAGE%205-2%5D%20(NEO%20GEO%20AES).ogg)                         | ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/Stage5_pt2.png) |
+|Level 5 - Boss|[Legend of the king](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/5thStage/Last%20Resort%20-%20Legend%20of%20King%20%5BBOSS%205%5D%20(NEO%20GEO%20AES).ogg)| ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/Boss_Stage5.png) |
 |Continue|[Unknown](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/Continue.ogg)|![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/Continue.png)|
 |Ending|[The Sunset Sky part II](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/Ending.ogg)|![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/GameOver.png)|
-|High Score |[ Flower Dancing ](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/HighScore.ogg)|![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/HighScore.png)|
+|High Score|[ Flower Dancing ](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/HighScore.ogg)|![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/HighScore.png)|
 
 
-#  FX-List of effects
+#  SFX - List of effects
 
  NOTE: You have all links to specific sounds, but as they are wav format sounds, you can only listen to them if you download them. You also have a final link to the folder where there are all game sounds organized in sounds.
 
