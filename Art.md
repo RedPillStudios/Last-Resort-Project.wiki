@@ -6,7 +6,7 @@
   * [Game Manual](#game-manual)
   * [Cameos](#cameos)
 
-* [How we did it?](#how-we-did-it-?)
+* [How we did it?](#how-we-did-it)
 * [Sprites](#sprites)
 * [Level Art](#level-art)
 
