@@ -3,7 +3,7 @@
 * [FX: List of effects](#fx-list-of-effects)
 
    * [Special Sounds](##special-sounds)
-   * [Special Sounds](##special-sounds)
+   * [Space ship sounds](##special-sounds)
    * [Pick up sound](##pick-up-sound)
    * [Explosions](##explosions)
    * [Level 1](#level-1)
