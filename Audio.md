@@ -1,6 +1,6 @@
 * Music: List of each music track with a screenshot of the area where it plays (use ogg format).
 #  FX: List of effects that the game use and the events that fire them (use wav format).
-- NOTE: You have all links to specific sounds, but as they are wav format sounds, you can only listen to them if you download them in your github desktop. You also have a final link to the folder where there are all game sounds organized in sounds.
+ NOTE: You have all links to specific sounds, but as they are wav format sounds, you can only listen to them if you download them. You also have a final link to the folder where there are all game sounds organized in sounds.
 
 ## Special Sounds:
 -  [Refill coin sound](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/001.%20Coin%20inserted.wav)
