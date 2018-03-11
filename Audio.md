@@ -49,7 +49,7 @@ Click [here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/S
 ## Special Sounds
 
 -  [Refill coin sound](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/001.%20Coin%20inserted.wav)
-- Continue?
+- Continue
 
 ## Spaceship Shoots
 
@@ -154,4 +154,4 @@ Click [here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/S
 > Go [Up](#page-content) or Return [Home](https://github.com/RedPillStudios/Last-Resort-Project/wiki)
 
 
-> We don't own any of the information or images of this wiki. Last Resort and all of the content used for the wiki is property of SNK. Every piece of content is used and can be used by anyone for non-commercial projects.
+> We don't own any of the information or images of this wiki. Last Resort and all of the content used for the wiki is the property of SNK. Every piece of content is used and can be used by anyone for non-commercial projects.
