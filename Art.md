@@ -153,7 +153,7 @@ We divided the sections Sequences in the sprites of the intro of NEO GEO, the Ma
 
 ## Common and Ship
 
-In the Common&ship we can find all the sprites from the ship and the HOB together in a 512x512, the enemies that appear in almost all stages, the explosion that appears everywhere and the powerUps.
+In the Common&ship we can find all the sprites from the ship and the HOU together in a 512x512, the enemies that appear in almost all stages, the explosion that appears everywhere and the powerUps.
 
 [Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/Common%26Ship) to see the Common&Ship sprites.
 
