@@ -80,6 +80,11 @@ And the other one is a cameo of the game in [SNK vs. Capcom: Card Fighters Clash
  The program we have used [Winkawaks](http://www.winkawaks.org/downloads.htm), an emulator that let us separate the layer
  layout betwen all the sprites, was the better option, so let's begin!
 
+ A little recommendation is try to get the cheats for the game we are preparing, if not, it will be so dificult achieve 
+ all the perfect positions that we need.
+
+![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/Gifs/How_To/Cheats.png)
+
  The first step is disable the HUD layer, to not interfere with the getting sprites process. We have to select in Video 
  option "Disable" and then select 8x8 Layer.
 
@@ -103,11 +108,20 @@ Now we have to prepare an .PSD were we will put and order all of our sprites, on
 
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/Gifs/How_To/Actions.png)
 
-The next step is do an automatize. so In archive go to automatize and select lote. Choose the same options we have selected.
+The next step is do an automatize. so In archive go to automatize and select lote.
 
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/Gifs/How_To/Creation_Lote.gif)
 
+ Choose the same options we have selected to not ovewritte the odd files.
 
+![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/Gifs/How_To/Lote.png)
+
+ This will be the last step. Once we have all sprites in that Sprite.psd Draw a rectangle of 128x128, 256x256 or 512x512 
+and here is were we start with the puzzle!. Draw rectangles or squares fitting all you can with the sprites and use the max space u can to prevent Memory dump!. This is a little example and if you see now we can know the size and the position of the x and y to make easy the set up later in the programming step.
+
+![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/Gifs/How_To/SPrite_Sheet_Demo.png)
+
+This is all Our proces to get the sprites, wish this will help you.
 
 # Sprites
 
