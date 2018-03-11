@@ -92,5 +92,5 @@ Finally, you can see the screen flow (or navigation map) in the next image. Also
 ***
 
 > Go [Up](#page-content) or Return [Home](https://github.com/RedPillStudios/Last-Resort-Project/wiki)
-***
+
 > We don't own any of the information or images of this wiki. Last Resort and all of the content used for the wiki is property of SNK. Every piece of content is used and can be used by anyone for non-commercial projects.
