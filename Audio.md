@@ -6,7 +6,7 @@
   * [General Sounds Folder](#general-sounds-folder)
   * [Special Sounds](#special-sounds)
   * [Spaceship Shoots](#spaceship-shoots)
-  * [Pick-Up Sounds](#pickup-sounds)
+  * [Pick-Up Sounds](#pick-up-sounds)
   * [Explosions](#explosions)
   * [Stage 1](#stage-1)
   * [Stage 2](#stage-2)
