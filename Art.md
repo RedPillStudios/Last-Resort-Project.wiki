@@ -72,7 +72,14 @@ And the other one is a cameo of the game in [SNK vs. Capcom: Card Fighters Clash
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Arte%20Conceptual/Cameos/cfc2.png)
 
 # How we did it? 
+ After a lot of hours searching documentation in internet we found the better way to get all the sprites. 
+ The program we have used [Winkawaks](http://www.winkawaks.org/downloads.htm), an emulator that let us separate the layer
+ layout betwen all the sprites, was the better option, so let's begin!
 
+ The first step is disable the HUD layer, to not interfere with the getting sprites process. We have to select in Video 
+ option "Disable" and then select 8x8 Layer.
+
+ ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/Gifs/How_To/Disable_Layer8x8.png)
 
 
 # Sprites
