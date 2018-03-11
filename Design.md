@@ -12,8 +12,8 @@
   * [Movement](#movement)
   * [Shooting](#shooting)
   * [Upgrades](#upgrades)
-  * [Power Ups](#power-ups)
-  * [Hit Points, Score and Lives](#hit-points-score-and-lives)
+  * [Power Ups](#power--ups)
+  * [Hit Points, Score, and Lives](#hit-points-score-and-lives)
 * [Controls](#controls)
 
 # Narrative structure
@@ -26,7 +26,7 @@ The last hope of the humanity resides in two combat spaceships. They will try to
 
 # Analysis of each level
 
-The game have five levels in total. You can find an analysis of each one above.
+The game has five levels in total. You can find an analysis of each one above.
 
 `(We have put a name for each enemy invented by us in order to be able to identify them, due to we haven't found the original names )`
 
@@ -45,8 +45,8 @@ The game have five levels in total. You can find an analysis of each one above.
 
 | Sprites       | Name          |Hits       | points      | description|
 |:-------------:|:--------------|:---------:|:-----------:|:-----------|
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Cars.gif)               |    Cars       |     1     |        100    | This enemy does not attack, they are just in the first level as part of the environment. If the player hits them, will gain points.| 
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/First_MiniBoss.gif)               | Iron Craw|    50    |  1000       |This enemy is the first mini-boss of the game. His attacks deppend on his health. There are two different stages, the first one consists in throwing to the players four green mines. The second one, executed when at low health, consists on charging forward in order to collide with the player's ship.|
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Cars.gif)               |    Cars       |     1     |        100    | This enemy does not attack, they are just on the first level as part of the environment. If the player hits them, will gain points.| 
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/First_MiniBoss.gif)               | Iron Craw|    50    |  1000       |This enemy is the first mini-boss of the game. His attacks depend on his health. There are two different stages, the first one consists in throwing to the players four green mines. The second one, executed when at low health, consists of charging forward in order to collide with the player's ship.|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Wasp.gif)               |  Unknown-`(Wasp)`|     1     |   100       |Basic enemy. They just pass through the screen without shooting, following a linear trajectory.|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Rinho.gif)               | Unknown-`(Rhino) ` |5|   300      |The Rhino follows a [sinusoidal](https://en.wikipedia.org/wiki/Sine_wave) trajectory. They do not shoot, they act as an obstacle that the player has to dodge or kill.              |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/ZigZag.gif)               |Unknown-`(Zigzag)`|1       |   100       |They follow a zigzag movement. They do not shoot either, they are only an obstacle to dodge or kill.|
@@ -77,7 +77,7 @@ The game have five levels in total. You can find an analysis of each one above.
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/human%20enemyship.gif)|Unknown-(EnemyShip) |1          |  100        |This ship will enter into the screen flying throw the background and will charge against us as most of the ships do|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/enemyship2.gif)    |Unknown-`(EnemyShip2)`|1         |   200      |This type of ship as the others which appear in this level, charging forward trying to collide with the player|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/worm.gif)               | Gustav|?          |  300    |This enemy appears from the water, moves and physically is similar to a worm, it has a weak point in the top of the body, if the players shoot directly there they will kill it faster, also you can  shoot to the body and destroy the worm part by part, but it takes more time.The worm will harras you as the hunters do, in order to charge against you         |
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/rotatorPlat.gif)               |Unknown-`(RotatorsPlat.)`| 2         |  300        |This platforms act as an obstacle that can be dodge or destroy, but the player must be careful due to there are enemies on top of this platforms that will shot them|
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/rotatorPlat.gif)               |Unknown-`(RotatorsPlat.)`| 2         |  300        | These platforms act as an obstacle that can be dodge or destroy, but the player must be careful due to there are enemies on top of this platforms that will shot them|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/mini-torret.gif)               | Unknown-`(min-Turrets) `| 7        |  200        |As the name says, this enemy is small turret located in the walls of the entire level. The turrets will shoot smalls projectile which the player will have to dodge or hit with the HOU in order to avoid them|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Boss_Enemy.gif)               | Unknown-`(hunters boss)`|10          |   300      |Similar physically to suicide, the hunter bosses use the same mechanics as the hunters, with the only difference, that these ones, only summon when the player is fighting with the final boss|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/mini-tank.gif)               |Unknown-`(mini-Tank)`|17          |  500        |This small tank moves on the floor and on the ceiling, and will shoot missiles to the player |
@@ -105,7 +105,7 @@ The game have five levels in total. You can find an analysis of each one above.
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/scuba.gif)               | Unknown-`(LaunchedRobot) `|?          |  300        |These are the enemies which come out from the indestructible ship when comes out of the water, these ones will we gliding and shooting the player|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/shipminiturrets.gif)      |Unknown-`(TorretShip-(mini))`|5          |   200         |Small turret located on the big ship surface. The turrets will shoot smalls projectile which the player will have to dodge or hit with the HOU in order to avoid them||
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/suicide%20mine.gif)               |Unknown-`(SuicideMine)`|?          |   200       |This mines will jump to the player and blow in front of them |
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Spawn_Enemy.gif)               |Unknown-Lamella|1      |   100       |Appears in the middle of the screen and immediately after appearing, they track the last position of the ship in order to move there, collide and killing the player.|
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Spawn_Enemy.gif)               |Lamella|1      |   100       |Appears in the middle of the screen and immediately after appearing, they track the last position of the ship in order to move there, collide and killing the player.|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/mini-tank.gif)                |Unknown-`(mini-Tank)`| 7         | 500         |This small tank moves on the floor and on the ceiling, and will shoot to the player missiles|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Hunter.gif)               |Metal Bee| 6       |  300        |Hunter will track your position and will hunt you, the player has to be careful because hunters won't stop moving toward the player until he/she is dead |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Boss_Enemy.gif)               |Unknown-`(hunters boss)` |10          |   300       |Similar physically to suicide, the hunter bosses use the same mechanics as the hunters, with the only difference, that these ones, only summon when the player is fighting with the final boss|
@@ -139,7 +139,7 @@ The game have five levels in total. You can find an analysis of each one above.
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Hunter.gif)               |Metal bee | 6        |  300        |Hunter will track your position and will hunt you, the player has to be careful because hunters won't stop moving toward the player until he/she is dead |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Spawn_Enemy.gif)               |Lamella|1      |   100       |Appears in the middle of the screen and immediately after appearing, they track the last position of the ship in order to move there, collide and killing the player.|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Rinho.gif)               | Unknown-`(rhinos) `       |5|   300      | The Rhino follows a [sinusoidal](https://en.wikipedia.org/wiki/Sine_wave) trajectory. They do not shoot, they act as an obstacle that the player has to dodge or kill. |
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Boss_Enemy.gif)               | Unknown-`(hunters boss)`  |10         |   300       | Similar physically to suiciders, the hunter bosses use the same mechanics as the hunters, with the only difference, that these ones, only summon when the player is fighting with the final boss|
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Boss_Enemy.gif)               | Unknown-`(hunters boss)`  |10         |   300       | Similar physically to suicides, the hunter bosses use the same mechanics as the hunters, with the only difference, that these ones, only summon when the player is fighting with the final boss|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/stalkerMine.gif)        | Unknown-`(StalkerMine)`|2         |  200        |This mine harras the player and when it is next to this one explodes      |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/bosslvl3.png)| Unknown-`(Boss) `         |60          | 5000       |The boss has the same mechanics of exposing and protecting his weak point compared with the RedEye mini-boss. The boss has to main weak cores in his lateral parts, next to this point there are small capsules which if the players destroy it will grant points. The enemy boss will shoot an energy wave that is unstoppable not even the HOU can block it|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/three%20cannons.png)              | Unknown-`(mini-boss)`|-          |  -          |This robotic gun will be located almost at the end of the level and in the top and lower part of the screen, it will start to shoot laser beams|
@@ -172,7 +172,7 @@ The game have five levels in total. You can find an analysis of each one above.
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/octopus.gif)|Unknown-`(Octopus)`|?          | 300         |Will harras the player and at the same time will shoot slow projectiles(same projectiles that mini-turrets shoot)|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/core.gif)     |Unknown-`(energy"Core")`|?         |  ?          |Element we can destroy in order to stop the launching of missiles in a determined part of the level|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/asteroid.gif)   |Unknown-`(asteroids) `|?          | -          |The asteroids will obstacle that the player will have to dodge or destroy|
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Hunter.gif)               |Unknown-> (Hunters)| 6     |  300        |Hunter will track your position and will hunt you, the player has to be careful because hunters won't stop moving toward the player until he/she is dead |
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Hunter.gif)               |Metal Bee)| 6     |  300        |Hunter will track your position and will hunt you, the player has to be careful because hunters won't stop moving toward the player until he/she is dead |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Spawn_Enemy.gif)               |Lamella`|1      |   100       |Appears in the middle of the screen and immediately after appearing, they track the last position of the ship in order to move there, collide and killing the player.|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Rinho.gif)               | Unknown-`(rhinos)`|5|   300      |The Rhino follows a [sinusoidal](https://en.wikipedia.org/wiki/Sine_wave) trajectory. They do not shoot, they act as an obstacle that the player has to dodge or kill.|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Boss_Enemy.gif)               | Unknown-`(hunters boss)`|10         |   300       |Similar physically to suicide, the hunter bosses use the same mechanics as the hunters, with the only difference, that these ones, only summon when the player is fighting with the final boss|
@@ -194,7 +194,7 @@ The ship can be upgraded with three different types of firepower and speed by co
 
 ### Ship and HOU's movement
 
-By moving the joystick, the jet moves around freely. When the player obtains the robot drone (HOU), this can be moved. It rotates around the ship in the opposite direction of the player's movement, meaning that if the movement is upwards, the ball will rotate around you until get to a downward position and aiming also downwards, so it follows the opposite movement direction of the ship. The same rule applies for the other directions. 
+By moving the joystick, the jet moves around freely. When the player obtains the robot drone (HOU), this can be moved. It rotates around the ship in the opposite direction of the player's movement, meaning that if the movement is upwards, the ball will rotate around you until get to a downward position and aiming also downwards, so it follows the opposite movement direction of the ship. The same rule applies to the other directions. 
 
 ### Enemies' movement
 
@@ -202,7 +202,7 @@ There are different enemies, some of them will just move in a straight line, as 
 
 ## Shooting
 
-The player's ship has a default shoot; everytime that the player press A, a laser bullet will be shot. Also, when the player gets the HOU, he can keep pressed the A button to shoot off the HOU in the direction that the own robot drone is aiming. The strength with which is fired it can be controlled by a bar in the lower left corner of the screen. The more time pressing and holding the A button, the more the bar grows and, therefore, the stronger the shot. This is a very powerful attack, can kill almost all the enemies with a single hit if the player throws the HOU with the maximum strength as possible.
+The player's ship has a default shoot; everytime that the player presses A, a laser bullet will be shot. Also, when the player gets the HOU, he can keep pressing the A button to shoot off the HOU in the direction that the own robot drone is aiming. The strength with which is fired it can be controlled by a bar in the lower left corner of the screen. The more time pressing and holding the A button, the more the bar grows and, therefore, the stronger the shot. This is a very powerful attack, can kill almost all the enemies with a single hit if the player throws the HOU with the maximum strength as possible.
 
 Also, the HOU brings more advantages. For example, it has a default shot by itself, a green laser that is controlled with the default ship's shoot, meaning that each time that the player fires, the HOU does it too.
 
@@ -210,7 +210,7 @@ And finally, by upgrading the ship (see [here](#ship) the ship upgrade mechanics
  
 ## Upgrades
 
-The ship can be upgraded along the match, by  picking up the different powers in the level. There are 4 levels of upgrade:
+The ship can be upgraded along the match, by picking up the different powers in the level. There are 4 levels of upgrade:
 
  | Levels|Description|
  |:-----:|:----------|
@@ -219,9 +219,9 @@ The ship can be upgraded along the match, by  picking up the different powers in
  |3      |The orb with and lasers/missiles(depends on power)|
  |4      |The orb with max.level of lasers/missiles|
 
-## Power Ups
+## Power-Ups
 
-The powers distributed in all the game, are indispensable if players want to pass through the game. The next tables show and describes the different powers.
+The powers distributed in all the game, are indispensable if players want to pass through the game. The next tables show and describe the different powers.
 
 |Power |Description|
 |:----:|:---------|
@@ -233,7 +233,7 @@ The powers distributed in all the game, are indispensable if players want to pas
 | S    |Boost the ship's speed and maneuverability|
 |inverse S    |Slows the ship down|
 
-## Hit points, Score and Lives
+## Hit points, Score, and Lives
 
 The player has three lives per credit that are shown in the upper-left corner of the screen. When the player loses all lives, he will have the chance of continuing the game in the last checkpoint. If he chooses this option, he will lose one credit (with no credits he won't be able to continue), all the points scored and will start again at the last checkpoint of the current level.
 
