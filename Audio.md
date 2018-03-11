@@ -1,5 +1,6 @@
 
 # Page content
+* [Game music](#game-music)
 * [FX: List of effects](#fx-list-of-effects)
 
    * [Special Sounds](##special-sounds)
