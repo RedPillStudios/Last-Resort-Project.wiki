@@ -3,7 +3,7 @@ This page is to gather, ordered by sections, the external links to pages that we
 # Homepage Section
 
 * [SNK Wikipedia page](https://es.wikipedia.org/wiki/SNK).
-* Neo-Geo Wikipedia Page(https://es.wikipedia.org/wiki/Neo-Geo).
+* [Neo-Geo](https://es.wikipedia.org/wiki/Neo-Geo) Wikipedia Page.
 
 # General Analysis Section
 
