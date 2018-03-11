@@ -4,6 +4,7 @@
   * [Covers](#covers)
   * [Game Manual](#game-manual)
   * [Cameos](#cameos)
+* [How we did it?](*How)
 * [Sprites](#sprites)
 * [Level Art](#level-art)
   * [Level 1](#level-1)
@@ -69,6 +70,10 @@ This one is a cameo in the [Neo Geo Battle Colisseum](https://es.wikipedia.org/w
 And the other one is a cameo of the game in [SNK vs. Capcom: Card Fighters Clash](https://en.wikipedia.org/wiki/SNK_vs._Capcom:_Card_Fighters_Clash) game for [Neo Geo Pocket](https://es.wikipedia.org/wiki/Neo_Geo_Pocket), also developed by SNK but together with [Capcom](https://es.wikipedia.org/wiki/Capcom).
 
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Arte%20Conceptual/Cameos/cfc2.png)
+
+# How we did it? 
+
+
 
 # Sprites
 
