@@ -53,3 +53,6 @@ This page is to gather, ordered by sections, the external links to pages that we
 * [Hardcore Gaming 101: Last Resort](https://hg101.kontek.net/lastresort/lastresort.htm) page.
 * [Neo-Geo Battle Colisseum](https://es.wikipedia.org/wiki/Neo_Geo_Battle_Coliseum), [SNK vs Capcom: Card Fighters Clash](https://en.wikipedia.org/wiki/SNK_vs._Capcom:_Card_Fighters_Clash), and [Neo-Geo Pocket](https://es.wikipedia.org/wiki/Neo_Geo_Pocket) console  Wikipedia pages.
 * [Atomiswave](https://es.wikipedia.org/wiki/Atomiswave) and [Capcom](https://es.wikipedia.org/wiki/Capcom) Wikipedia pages.
+***
+
+> Go [Up](#page-content) or Return [Home](https://github.com/RedPillStudios/Last-Resort-Project/wiki)
