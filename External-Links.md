@@ -44,6 +44,7 @@ This page is to gather, ordered by sections, the external links to pages that we
 * [Last Resort](https://www.giantbomb.com/last-resort/3030-13714/) GiantBomb Page.
 * [Last Resort Manual](https://archive.org/details/Last_Resort_1994_SNK_JP).
 * [Hardcore Gaming 101: Last Resort](https://hg101.kontek.net/lastresort/lastresort.htm) page.
+* [Ondulatory](https://es.wikiversity.org/wiki/Movimiento_ondulatorio) and [Sinusoidal](https://es.wikipedia.org/wiki/Sinusoide) movements Wikipedia pages.
 
 # Audio Section
 
