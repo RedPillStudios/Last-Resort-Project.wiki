@@ -198,8 +198,7 @@ By moving the joystick, the jet moves around freely. When the player obtains the
 
 ### Enemies' movement
 
-There are different enemies, some of them will just move in a straight line, as the first enemies you come across with, the [wasps](##level-1). Others like the [rhinos](##level-1) move following a sinusoidal function. [Hunters](##level-1) and [suicide](##level-1) enemies track your position and harass you, and the [zig-zag](##level-1) will move with a simple zigzag movement. Finally, each boss and mini-boss has its own movement mechanic. **//Hay q describirlo aqui**
-
+There are different enemies, some of them will just move in a straight line, as the first enemies you come across with, the [wasps](##level-1). Others like the [rhinos](##level-1) move following a sinusoidal function. [Hunters](##level-1) and [suicide](##level-1) enemies track your position and harass you, and the [zig-zag](##level-1) will move with a simple zigzag movement. Finally, each boss and mini-boss has its own movement mechanic. 
 ## Shooting
 
 The player's ship has a default shoot; everytime that the player presses A, a laser bullet will be shot. Also, when the player gets the HOU, he can keep pressing the A button to shoot off the HOU in the direction that the own robot drone is aiming. The strength with which is fired it can be controlled by a bar in the lower left corner of the screen. The more time pressing and holding the A button, the more the bar grows and, therefore, the stronger the shot. This is a very powerful attack, can kill almost all the enemies with a single hit if the player throws the HOU with the maximum strength as possible.
