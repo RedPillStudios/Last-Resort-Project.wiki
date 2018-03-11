@@ -76,7 +76,7 @@
 - Final Boss opening:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_4/Boss/opening%20large.wav)
 - Final Boss opening & closing:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_4/Boss/opening_and_closing.wav)
 ## LEVEL 5
--
-
+- Lasers spawning:[link ](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_5/Lasers/lasers%20spawning.wav)
+- Lasers travelling:[link](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_5/Lasers/lasers%20traveling.wav)
 
 * Individual links to all the files in wav and ogg format
