@@ -75,7 +75,7 @@ Click [here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/S
 - [Standart Explosion 1](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/006.%20Explosion%201%20-%20center.wav)
 - [Standart Explosion 2](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/007.%20Explosion%202%20-%20center.WAV)
 
-## Level 1:
+## Stage 1:
 
 -  [Robot](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_1/101.%20Robot%20(mini%20boss).wav) (first mini boss)
 - [Lamella Enemy](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_1/102.%20Flying%20samurais.wav)
@@ -87,7 +87,7 @@ Click [here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/S
 - [Final Boss Attack 3]() (blue fireballs):
 - [Final Boss Attack 4]() (mini laser):
 
-## Level 2:
+## Stage 2:
 
 - [Enemy Ship Human](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_2/201.%20Kamikaze%20(spawn).wav) (spawn)
 - [Enemy Ship Human](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_2/202.%20Kamikaze%20(combustion).wav) (combustion)
@@ -102,7 +102,7 @@ Click [here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/S
 - [Final Boss 2 Atack 1](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_2/211.%20Boss%202%20-%20Attack%201.wav)
 - [Final Boss 2 Atack 2](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_2/212.%20Boss%202%20-%20Attack%202.WAV)
 
- ## Level 3:
+ ## Stage 3:
 
 - [Docked Ship Emerging from Water](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_3/3lvl/battleship/emerge%20from%20the%20water/EMERGE.wav)
 - [Docked Ship Missile Launch](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_3/3lvl/battleship/grey%20missiles/launch.wav)
@@ -120,7 +120,7 @@ Click [here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/S
 - [Final Boss Blue Lasser Attack 1](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_3/3lvl/FINAL%20BOSS/Second%20phate/BLUE%20ATACK%20FLYING%20SOUND.wav) (Phase 2)
 -  [Final Boss Flying](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_3/3lvl/FINAL%20BOSS/Second%20phate/when%20the%20boss%20moves%20himself%20from%20right%20to%20left%20and%20reverse%20flying.wav) (Phase 2)
 
-## Level 4:
+## Stage 4:
 
 - [Rock Cannon Opening](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_4/VAina_Laser/opening.wav)
 - [Rock Cannon Laser Shoot](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_4/VAina_Laser/Shooting_Laser.wav)
@@ -134,7 +134,7 @@ Click [here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/S
 - [Final Boss Opening](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_4/Boss/opening%20large.wav)
 - [Final Boss Opening & Closing](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_4/Boss/opening_and_closing.wav)
 
-## Level 5
+## Stage 5
 
 -  [Structure Falling](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_5/structure/structure%20falling.wav)
 - [Exhaust Pipe](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_5/back%20motor/back%20motor%20shooting.wav) 
