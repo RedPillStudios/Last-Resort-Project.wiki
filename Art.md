@@ -123,6 +123,14 @@ This is all Our process to get the sprites, wish this will help you.
 
 # Sprites
 
+Our Spritesheets are separated by Stages, Common&Ship, Sequences like intro videos or the tutorial of our game and the UI(user interface).
+
+In the Common&ship we can find all the sprites from the ship and the HOB togheter in a 512x512, the enemies that appears in almost all stages,the explosion that appears everywhere and the powerUps.
+
+[Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/Common%26Ship) to see the Common&Ship sprites.
+
+
+
 
 
 # Level art
