@@ -84,6 +84,29 @@ And the other one is a cameo of the game in [SNK vs. Capcom: Card Fighters Clash
  option "Disable" and then select 8x8 Layer.
 
  ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/Gifs/How_To/Disable_Layer8x8.png)
+ 
+ Now we can see that we have all sprites on top so its tons of times easier to get all those sprites!.
+
+ ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/Gifs/How_To/Last_Resort_BackGround_Pink.png)
+
+ The second step is search the position of the sprite we want to get and use the most powerfull tool that Winkawaks give 
+ us. Go to Tools option, select Shoot Factory and a window will apear with tons of layers, search the one that you need 
+ and disable the other layers. Once we have prepared we have to choose the option "ScreenShoot"(it doesn't matter if it's Unfiltered or Filtered") and if we want to get more frames from that object select the option "Step Frame" and repeat all the process.
+
+![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/Gifs/How_To/Shot_Fact.gif) 
+
+Then when we have some images like this it's time to get our sprites separtatly! : 
+
+![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/Gifs/How_To/captures.png)
+
+Now we have to prepare an .PSD were we will put and order all of our sprites, once we have created and closed open One of the captures we have take and we will create an action :0-> Get the Action windows and press the rec button and put it a name. 1-> Selection/ColorsGamma/ and choose the magenta option. 2->Selection/invert. 3->Control+X(cortar)  3-> Then we have to close that sprite (don't save) and open the Sprites.PSD. 4-> Press Control+V. 5-> Close the document saving it. And that's all with the action.
+
+![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/Gifs/How_To/Actions.png)
+
+The next step is do an automatize. so In archive go to automatize and select lote. Choose the same options we have selected.
+
+![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/Gifs/How_To/Creation_Lote.gif)
+
 
 
 # Sprites
