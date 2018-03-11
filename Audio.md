@@ -71,7 +71,7 @@ Click [here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/S
 - [Downgrade Velocity Pick-Up](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/024.%20Move%20speed%20downgrade.wav)
 
 ## Explosions
-
+- [Player explosion](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/005.%20Death.wav)
 - [Standart Explosion 1](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/006.%20Explosion%201%20-%20center.wav)
 - [Standart Explosion 2](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/007.%20Explosion%202%20-%20center.WAV)
 
