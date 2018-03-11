@@ -18,7 +18,7 @@
 
 Click [here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Game%20Music) to check the entire music folder.
 
-|Level| Music                   |image  | 
+|Level| Music                   |Image of when it starts  | 
 |:----| :---------------------- |:-----:|
 |Intro Neo-Geo|[Intro Neo-Geo](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/Intro%20Neo%20Geo.ogg) |![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/Neo_Geo_intro.png)       |
 | Title |  [Last Resort](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/Title.ogg) | ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/Last_Resort_Intro.png) |
