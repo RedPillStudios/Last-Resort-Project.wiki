@@ -127,25 +127,25 @@ Our Spritesheets are separated by Stages, Common&Ship, Sequences and the UI(user
 
 We divided the sections Sequences in the sptrites of the intro of NEO GEO, the Main title Screen of the game, the Tutorial that is spamed at the beggining and the intro that is showed at start the gameplay.
 
-[Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/Sequences/Intro_Neogeo) to see the Intro of NeoGeo sprites.
+      [Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/Sequences/Intro_Neogeo) to see the Intro of NeoGeo sprites.
 
-[Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/Sequences/Intro_LogoLastResort) to see the Main title screen sprites.
+      [Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/Sequences/Intro_LogoLastResort) to see the Main title screen sprites.
 
-[Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/Sequences/Tutorial) to see the Tutorial sprites.
+      [Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/Sequences/Tutorial) to see the Tutorial sprites.
   
-[Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/Sequences/Initial%20Cutscene) to see the Intro of the gameplay Sprites.
+      [Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/Sequences/Initial%20Cutscene) to see the Intro of the gameplay Sprites.
 
 In the Common&ship we can find all the sprites from the ship and the HOB togheter in a 512x512, the enemies that appears in almost all stages,the explosion that appears everywhere and the powerUps.
 
-[Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/Common%26Ship) to see the Common&Ship sprites.
+      [Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/Common%26Ship) to see the Common&Ship sprites.
 
 In the UI we can find all the Sprites that shapes the interface of the game, the menu selection mode, the HUD from the main game, the game over sprites and the letters used for the highscore.
 
-[Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/UI/Continue%26GameOver) to see the continue and game over Sprites.
+      [Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/UI/Continue%26GameOver) to see the continue and game over Sprites.
 
-[Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/UI/Menu_Select_Screen) to see the Menu selection mode sprites.
+      [Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/UI/Menu_Select_Screen) to see the Menu selection mode sprites.
 
-[Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/UI) to see the HUD from the game and the letters.
+      [Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/UI) to see the HUD from the game and the letters.
 
 
 
