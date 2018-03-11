@@ -9,13 +9,18 @@
 * [How we did it?](#how-we-did-it)
 * [Sprites](#sprites)
 
+  * [Sequences](#sequences)
+  * [Common and Ship](#common-and-ship)
+  * [UI](#ui)
+  * [Stages](#stages)
+
 * [Level Art](#level-art)
 
-  * [Level 1](#level-1)
-  * [Level 2](#level-2)
-  * [Level 3](#level-3)
-  * [Level 4](#level-4)
-  * [Level 5](#level-5)
+  * [Stage 1](#stage-1)
+  * [Stage 2](#stage-2)
+  * [Stage 3](#stage-3)
+  * [Stage 4](#stage-4)
+  * [Stage 5](#stage-5)
 
 # Mood analysis and Concept Art
  
@@ -74,9 +79,11 @@ This one is a cameo in the [Neo Geo Battle Colisseum](https://es.wikipedia.org/w
 And the other one is a cameo of the game in [SNK vs. Capcom: Card Fighters Clash](https://en.wikipedia.org/wiki/SNK_vs._Capcom:_Card_Fighters_Clash) game for [Neo Geo Pocket](https://es.wikipedia.org/wiki/Neo_Geo_Pocket), also developed by SNK but together with [Capcom](https://es.wikipedia.org/wiki/Capcom).
 
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Arte%20Conceptual/Cameos/cfc2.png)
+
 ***
 
 > Go [Up](#page-content) or Return [Home](https://github.com/RedPillStudios/Last-Resort-Project/wiki)
+
 # How we did it? 
 
  After a lot of hours searching documentation on the internet, we found the better way to get all the sprites. 
@@ -123,6 +130,7 @@ and here is where we start with the puzzle!. Draw rectangles or squares fitting 
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/Gifs/How_To/SPrite_Sheet_Demo.png)
 
 This is all Our process to get the sprites, wish this will help you.
+
 ***
 
 > Go [Up](#page-content) or Return [Home](https://github.com/RedPillStudios/Last-Resort-Project/wiki)
@@ -131,7 +139,7 @@ This is all Our process to get the sprites, wish this will help you.
 
 Our Spritesheets are separated by Stages, Common&Ship, Sequences and the UI(user interface).
 
-**Sequences**
+## Sequences
 
 We divided the sections Sequences in the sptrites of the intro of NEO GEO, the Main title Screen of the game, the Tutorial that is spamed at the beggining and the intro that is showed at start the gameplay.
 
@@ -143,13 +151,13 @@ We divided the sections Sequences in the sptrites of the intro of NEO GEO, the M
   
 [Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/Sequences/Initial%20Cutscene) to see the Intro of the gameplay Sprites.
 
-**Common&ship**
+## Common and Ship
 
 In the Common&ship we can find all the sprites from the ship and the HOB togheter in a 512x512, the enemies that appears in almost all stages,the explosion that appears everywhere and the powerUps.
 
 [Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/Common%26Ship) to see the Common&Ship sprites.
 
-**UI**
+## UI
 
 In the UI we can find all the Sprites that shapes the interface of the game, the menu selection mode, the HUD from the main game, the game over sprites and the letters used for the highscore.
 
@@ -159,11 +167,11 @@ In the UI we can find all the Sprites that shapes the interface of the game, the
 
 [Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/UI) to see the HUD from the game and the letters.
 
-**Stages**
+## Stages
 
 The stages are divided by the stages and the backrounds. The backrounds are separated in diferent spritesheets becouse we have diferent levels of paralax and some has little animations so it's not possible to do a entire tilemap, but we have done one simulation how will be each lvl.
 
-  **Stage1**
+  **Stage 1**
 
 [Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/Stage1) to see Stage 1 Sprites.
 
@@ -171,7 +179,7 @@ The stages are divided by the stages and the backrounds. The backrounds are sepa
 
 [Click here](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/Sprite_Sheet/TileMap_PreviewBackgrounds/Stage1_Tilemap.png) to see Stage 1 Tilemap.
 
-  **Stage2**
+  **Stage 2**
 
 [Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/Stage2) to see Stage 2 sprites.
 
@@ -179,7 +187,7 @@ The stages are divided by the stages and the backrounds. The backrounds are sepa
 
 [Click Here](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/Sprite_Sheet/TileMap_PreviewBackgrounds/Stage2_tilemap.png) to see Stage 2 Tilemap.
 
-  **Stage3**
+  **Stage 3**
 
 [Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/Stage3) too see Stage 3 Sprites.
 
@@ -187,7 +195,7 @@ The stages are divided by the stages and the backrounds. The backrounds are sepa
 
 [Click Here](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/Sprite_Sheet/TileMap_PreviewBackgrounds/Stage3_Tilemap.png) to see Stage 3 Tilemap.
 
-  **Stage4**
+  **Stage 4**
 
 [Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/Stage4) too see Stage 4 Sprites.
 
@@ -202,16 +210,18 @@ The stages are divided by the stages and the backrounds. The backrounds are sepa
 [Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/Stage5/Background) to see Stage 5 Backgrounds.
 
 [Click Here](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/Sprite_Sheet/TileMap_PreviewBackgrounds/Stage5_Tilemap.png) to see Stage 5 Tilemap.
+
 ***
 
 > Go [Up](#page-content) or Return [Home](https://github.com/RedPillStudios/Last-Resort-Project/wiki)
+
 # Level art
 
 The art of the game, and so, of each level, it has to be related with the narrative structure of the game in order to succesfully express what the game is saying, so we will see how both have a logical connection and how the art is made in order to achieve a good implementation to represent the story that follows the same line during all the game.
 
 Before starting level by level, it must be said that, generally, the contrast between background and the foreground sprites it's well achieved either by the difference in luminosity or saturation and by the difference in colors.
 
-## Level 1
+## Stage 1
 
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%201/Captura%20de%20pantalla%20(39).png)
 
@@ -227,7 +237,7 @@ Then, when the ship leaves the tunnel, everything has a black and grey tone, is 
 
 You can see the level tilemap [here](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/Sprite_Sheet/TileMap_PreviewBackgrounds/Stage1_Tilemap.png) **LINK**
 
-## Level 2
+## Stage 2
 
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%202/Sin%20t%C3%ADtulo-1.png)
 
@@ -241,7 +251,7 @@ The ship travels through some kind of ruins or headquarter and has to survive to
 
 You can see the level tilemap [here](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/Sprite_Sheet/TileMap_PreviewBackgrounds/Stage2_tilemap.png) **LINK**
 
-## Level 3
+## Stage 3
 
 This level, at first sight, seems to have two or three different locations, but after analyzing it, it's easy to see that it's some kind of dock or an important operations center for the invading machines in the Earth.
 
@@ -263,7 +273,7 @@ This guess it's confirmed when this leg is destroyed because a robotic giant bod
 
 You can see the level tilemap [here](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/Sprite_Sheet/TileMap_PreviewBackgrounds/Stage3_Tilemap.png) **LINK**
 
-## Level 4
+## Stage 4
 
 In this level it seems that the player's ship has gone deeper into the Earth, to an important headquarter of the invasors. Let's go step by step. The background of the first part of the level is like a huge trench of lava, and in the foreground we see something similar to a headquarter wall with its cables and typicall yellow marks. Obviously reddish and orange tones are appreciated behind this grey-white walls.
 
@@ -281,7 +291,7 @@ About this boss, is a strip that occupies the top of the room and is a mix betwe
 
 You can see the level tilemap [here](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/Sprite_Sheet/TileMap_PreviewBackgrounds/Stage4_tilemap.png) **LINK**
 
-## Level 5
+## Stage 5
 
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%205/Lvl%205_5.png)
 
