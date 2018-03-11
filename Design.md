@@ -23,7 +23,7 @@
 
 # Narrative structure
 
-The history of “LAST RESORT” take us to a faraway future in which the humanity has done incredible technological advances allowing them to start the colonization of the space. After the construction of an important highly armed space station near the Earth, the electronic system suffers a computer attack that exposes all the system to a virus which makes the defense and attack system go crazy and try to destroy the Earth. The occupants of this station are on the virus side and they attempt to invade the Blue Planet.
+The story of “LAST RESORT” take us to a faraway future in which the humanity has done incredible technological advances allowing them to start the colonization of the space. After the construction of an important highly armed space station near the Earth, the electronic system suffers a computer attack that exposes all the system to a virus which makes the defense and attack system go crazy and try to destroy the Earth. The occupants of this station are on the virus side and they attempt to invade the Blue Planet.
 
 The last hope of the humanity resides in two combat spaceships TZ-024 and YS-024. They will try to destroy the powerful and well-defended central computer. In order to get it, the airmen piloting those ships will have to fight the strong army of invaders that seek to destroy the human being.
 
@@ -31,10 +31,7 @@ The last hope of the humanity resides in two combat spaceships TZ-024 and YS-024
 
 # Analysis of each level
 
-The game has five levels in total. You can find an analysis of each one above.
-The hit points are based on the default shoot of the TZ-024 (non-power-up's applied)
-
-`(We have put a name for each enemy invented by us in order to be able to identify them, due to we haven't found the original names )`
+The game has five levels in total. An analysis of each one can be found below. The hit points are based on the default shoot of the TZ-024 (non-power-up's applied). Also we have put a name for each enemy in order to be able to identify them and because of organization matter, due to we haven't found the original names. Those names are put in brackets.
 
 ## Stage 1
 
