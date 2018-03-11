@@ -328,3 +328,5 @@ You can see the level tilemap [here](https://github.com/RedPillStudios/Last-Reso
 ***
 
 > Go [Up](#page-content) or Return [Home](https://github.com/RedPillStudios/Last-Resort-Project/wiki)
+***
+> We don't own any of the information or images of this wiki. Last Resort and all of the content used for the wiki is property of SNK. Every piece of content is used and can be used by anyone for non-commercial projects.
