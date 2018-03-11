@@ -156,6 +156,7 @@ The game has five levels in total. You can find an analysis of each one above.
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/H_Power_Up.gif)               |    H power    |   -   |Provides the player cluster missiles|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/G_PowerUP.gif)               |    G power    |   -   |Provides the player two flying missiles|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/s%20inverse.png)               |  inverse S    |   -   |This power will slow the players velocity|
+
 ### Enemies
 
 | Sprites       | Name          |Hits       | points      | description|
@@ -199,6 +200,13 @@ By moving the joystick, the jet moves around freely. When the player obtains the
 ### Enemies' movement
 
 There are different enemies, some of them will just move in a straight line, as the first enemies you come across with, the [wasps](##level-1). Others like the [rhinos](##level-1) move following a sinusoidal function. [Hunters](##level-1) and [suicide](##level-1) enemies track your position and harass you, and the [zig-zag](##level-1) will move with a simple zigzag movement. Finally, each boss and mini-boss has its own movement mechanic. 
+
+## Checkpoints
+
+There are checkpoints in each level so when the player loses a life it has to start again from there and not from the beggining of the stage. More or less are located in the same position (before or after the mini-boss and before the end-level boss) in each level and there are two except in the 5th stage, that there's only one.
+
+**Level 1:** In this stage, the first checkpoint is located before entering the tunnel, just after killing all rhinos. The second one is when the player meets the tank, after facing the boss. Curiously, if the ship loses a life before killing the tank, it will reappear in the same place but the tank does not appear, it will only have to kill to 
+
 ## Shooting
 
 The player's ship has a default shoot; everytime that the player presses A, a laser bullet will be shot. Also, when the player gets the HOU, he can keep pressing the A button to shoot off the HOU in the direction that the own robot drone is aiming. The strength with which is fired it can be controlled by a bar in the lower left corner of the screen. The more time pressing and holding the A button, the more the bar grows and, therefore, the stronger the shot. This is a very powerful attack, can kill almost all the enemies with a single hit if the player throws the HOU with the maximum strength as possible.
@@ -207,31 +215,26 @@ Also, the HOU brings more advantages. For example, it has a default shot by itse
 
 And finally, by upgrading the ship (see [here](#ship) the ship upgrade mechanics) **//Complete with the other shoot mechanics (lasers/missiles)**
  
-## Upgrades
+## Power-Ups
 
-The ship can be upgraded along the match, by picking up the different powers in the level. There are 4 levels of upgrade:
+The ship can be upgraded along the match, by picking up the different powers in the level. There are 4 levels of upgrade (LoU):
 
  | Levels|Description|
  |:-----:|:----------|
- |1      |The ship without orb (default)|
- |2      |The orb and its green bullets|
- |3      |The orb with and lasers/missiles(depends on power)|
- |4      |The orb with max.level of lasers/missiles|
+ |1      | The ship without orb (default) |
+ |2      | The orb and its green bullets |
+ |3      | The orb with lasers/missiles (depending on the power) |
+ |4      | The orb with max. level of lasers/missiles |
 
-## Power-Ups
+If the player picks the blue color pick-up, when he throws the HOU, this one will bound on the walls. Instead, picking the red color will make that the HOU rolls along the walls. Also, picking the S boost will speed up the ship's speed and maneuverability, unlike the Inverse S pick-up, that will slow it down.
 
-The powers distributed in all the game, are indispensable if players want to pass through the game. The next tables show and describe the different powers.
+The remaining powers distributed throughout all the game, are indispensable if players want to pass through the game. The next tables show and describe the different powers, once the ship is in the second level of upgrade.
 
 |Power |Description|
 |:----:|:---------|
-|Blue  |The blue orb rebounds off walls|
-|Red   |Red orb rolls along walls hitting anything in the way|
-|H     |Adds the ship cluster missiles|
-| L    |Adds the ship lasers|
-| G    |Adds the ship two missiles that fly above and below you describing a parabola (like throwing a bomb)|
-| S    |Boost the ship's speed and maneuverability|
-|inverse S    |Slows the ship down|
-
+| H    | Adds the ship cluster missiles. In the 3rd LoU, adds one up and another one down the ship. In The 4th LoU, adds 3 per side |
+| L    | Adds the ship a laser shoot and, in the 4th LoU, adds to the whole a shoot that fires three laser circles |
+| G    |Adds the ship one bomb per side that fly above and below the ship describing a parabola in upwards and downwards direction (like throwing a bomb)|
 ## Hit points, Score, and Lives
 
 The player has three lives per credit that are shown in the upper-left corner of the screen. When the player loses all lives, he will have the chance of continuing the game in the last checkpoint. If he chooses this option, he will lose one credit (with no credits he won't be able to continue), all the points scored and will start again at the last checkpoint of the current level.
