@@ -53,3 +53,5 @@ Lucho Suaya
 4.[Audio](https://github.com/AdrianFR99/RedPill-Project1/wiki/Audio)  
 
 5.[Art](https://github.com/AdrianFR99/RedPill-Project1/wiki/Art) 
+
+6.[External links](https://github.com/RedPillStudios/Last-Resort-Project/wiki/External-links) 
