@@ -1,17 +1,19 @@
-
 # Page content
+
 * [Game music](#game-music)
 * [FX: List of effects](#fx-list-of-effects)
+ 
+  * [General Sounds Folder](#general-sounds-folder)
+  * [Special Sounds](##special-sounds)
+  * [Spaceship Shoots](##spaceship-shoots)
+  * [Pick-Up Sounds](##pick-up-sounds)
+  * [Explosions](##explosions)
+  * [Level 1](#level-1)
+  * [Level 2](#level-2)
+  * [Level 3](#level-3)
+  * [Level 4](#level-4)
+  * [Level 5](#level-5)
 
-   * [Special Sounds](##special-sounds)
-   * [Space ship sounds](##special-sounds)
-   * [Pick up sound](##pick-up-sound)
-   * [Explosions](##explosions)
-   * [Level 1](#level-1)
-   * [Level 2](#level-2)
-   * [Level 3](#level-3)
-   * [Level 4](#level-4)
-   * [Level 5](#level-5)
 # Game music
 
 Click [here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Game%20Music) to check the entire music folder.
@@ -38,15 +40,20 @@ Click [here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/G
 
 
 #  FX-List of effects
+
  NOTE: You have all links to specific sounds, but as they are wav format sounds, you can only listen to them if you download them. You also have a final link to the folder where there are all game sounds organized in sounds.
 
-## General sound folder 
+## General Sounds Folder
+ 
 Click [here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/SFX%26AUDIOS/SFX) to check the entire Sound effects folder.
 
 ## Special Sounds
+
 -  [Refill coin sound](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/001.%20Coin%20inserted.wav)
 - Continue?
-## Spaceship Shoots:
+
+## Spaceship Shoots
+
 - [Standart shoot](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/004.%20Shot%20-%20center.wav)
 - [charging Shied shoot](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/004.%20Shot%20-%20center.wav)
 - [charged shield shoot](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/008.%20Charging%20shot.wav):
@@ -58,14 +65,19 @@ Click [here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/S
 - [Rocked explosion sound](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/017.%20Rocket%20launcher%20-%20explotding.wav)
 - [ Bomb shoot sound](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/010.%20Bomb%20-%20center.WAV)
 
-## Pick up sound:
+## Pick-Up Sounds
+
 - [Damage Upgrade](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/018.%20Damage%20upgrade.wav)
 - [Upgrade velocity Pick Up](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/019.%20Move%20speed%20upgrade.wav)
 - [Downgrade velocity pick up](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/024.%20Move%20speed%20downgrade.wav)
-## Explosions:
+
+## Explosions
+
 - [Standart explosion-1](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/006.%20Explosion%201%20-%20center.wav)
 - [Standart explosion-2](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/007.%20Explosion%202%20-%20center.WAV)
+
 ## Level 1:
+
 -  [Robot sound](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_1/101.%20Robot%20(mini%20boss).wav)(First mini boss)
 - [Lamella enemy](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_1/102.%20Flying%20samurais.wav)
 - [Tank engine](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_1/104.%20Tank%20-%20Engine.wav)(Second mini boss)
@@ -75,7 +87,9 @@ Click [here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/S
 - [Final boss enemy spawn]() (Hunters boss):
 - [Final boss atack sounds 3]()(blue fireballs):
 - [Final Boss atack sounds 4]() (mini laser):
+
 ## Level 2:
+
 - [Enemy Ship human](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_2/201.%20Kamikaze%20(spawn).wav) (spawn)
 - [Enemy Ship human](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_2/202.%20Kamikaze%20(combustion).wav)(combustion)
 - [Space Ship inmersion under watter](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_2/203.%20Ship%20immersion.wav)          
@@ -88,7 +102,9 @@ Click [here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/S
 - [mini-Tank atack 2](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_2/210.%20Spider%20tank%20-%20Attack%20-%202.wav)
 - [Final Boss 2 atack 1](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_2/211.%20Boss%202%20-%20Attack%201.wav)
 - [Final Boss 2 atack 2](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_2/212.%20Boss%202%20-%20Attack%202.WAV)
+
  ## Level 3:
+
 - [Docked Ship emerginf from watter](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_3/3lvl/battleship/emerge%20from%20the%20water/EMERGE.wav)
 - [Docked Ship Missil launch](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_3/3lvl/battleship/grey%20missiles/launch.wav)
 - [Docked Ship Missil explosion](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_3/3lvl/battleship/grey%20missiles/explosion.wav)
@@ -104,7 +120,9 @@ Click [here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/S
 - Final boss Atack 2(Phase 1): UNKNOWN
 - [Final Boss Blue lasser atack 1](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_3/3lvl/FINAL%20BOSS/Second%20phate/BLUE%20ATACK%20FLYING%20SOUND.wav)(phase 2)
 -  [Final Boss flying](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_3/3lvl/FINAL%20BOSS/Second%20phate/when%20the%20boss%20moves%20himself%20from%20right%20to%20left%20and%20reverse%20flying.wav)(phase 2)
+
 ## Level 4:
+
 - [Rock Cannon opening](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_4/VAina_Laser/opening.wav)
 - [RockCannon laser shoot](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_4/VAina_Laser/Shooting_Laser.wav)
 - [Brain laser shoot](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_4/Bola%20con%20torretas%20laser/laser.wav)
@@ -116,7 +134,9 @@ Click [here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/S
 - [Final Boss atack 2](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_4/Boss/blue%20spheres.wav)(blue spheres)
 - [Final Boss opening](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_4/Boss/opening%20large.wav)
 - [Final Boss opening & closing](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_4/Boss/opening_and_closing.wav)
+
 ## Level 5
+
 -  [Structure falling](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_5/structure/structure%20falling.wav)
 - [Exhaust pipe](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_5/back%20motor/back%20motor%20shooting.wav) 
 - [Lasers spawning](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_5/Lasers/lasers%20spawning.wav)
