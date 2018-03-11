@@ -110,27 +110,3 @@ There are also two ports for PS2, PSP and Wii (in Australia was only available i
 All the game versions and ports released were released in the different countries mentioned in the same moment more or less but, as maximum with some months of difference (exept the Neo Geo CD version).
 
 ![](https://www.arcadeworks.net/image/data/original_neo_geo_arcade_machine.jpg)
-
-# External links
-
-All the links of the web pages where we obtain the information, are in the own text above (all the words with a link). Moreover, we added other links where we substracted some more important data.
-
-You have them in the next lines.
-
-*SNK Wiki of [Last Resort](http://snk.wikia.com/wiki/Last_Resort) and [Neo Geo](http://snk.wikia.com/wiki/Neo_Geo_(system)).
-
-*GiantBomb Page of [Last Resort](https://www.giantbomb.com/last-resort/3030-13714), [Neo Geo](https://www.giantbomb.com/neo-geo/3045-25/) and [Neo Geo CD](https://www.giantbomb.com/neo-geo-cd/3045-59/).
-
-*Arcade History page of [Last Resort](https://www.arcade-history.com/?n=last-resort&page=detail&id=1361).
-
-But one of the most important pages as information source has been [Neo Geo Development Wiki](https://wiki.neogeodev.org/index.php?title=Main_Page). Is really useful to find very specific information about the Neo Geo systems. Concretely, we have visited the next pages:
-
-*[Sprites](https://wiki.neogeodev.org/index.php?title=Sprites), [Sprites per line limit](https://wiki.neogeodev.org/index.php?title=Sprites_per_line_limit) and [Sprite graphics format](https://wiki.neogeodev.org/index.php?title=Sprite_graphics_format).
-
-*[Frame Size](https://wiki.neogeodev.org/index.php?title=Frame_size), [Framerate](https://wiki.neogeodev.org/index.php?title=Framerate) and [Display Timing](https://wiki.neogeodev.org/index.php?title=Display_timing).
-
-*[Palettes](https://wiki.neogeodev.org/index.php?title=Palettes).
-
-***
-
-> Go [Up](#page-content) or Return [Home](https://github.com/RedPillStudios/Last-Resort-Project/wiki)
