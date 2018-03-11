@@ -205,7 +205,15 @@ There are different enemies, some of them will just move in a straight line, as 
 
 There are checkpoints in each level so when the player loses a life it has to start again from there and not from the beggining of the stage. More or less are located in the same position (before or after the mini-boss and before the end-level boss) in each level and there are two except in the 5th stage, that there's only one.
 
-**Level 1:** In this stage, the first checkpoint is located before entering the tunnel, just after killing all rhinos. The second one is when the player meets the tank, after facing the boss. Curiously, if the ship loses a life before killing the tank, it will reappear in the same place but the tank does not appear, it will only have to kill to 
+**Level 1:** In this stage, the first checkpoint is located before entering the tunnel, just after killing all rhinos. The second one is when the player meets the tank, after facing the boss. Curiously, if the ship loses a life before killing the tank, it will reappear in the same place but the tank does not appear, it will only have to kill to two enemiy wasps. After this, he will have to survive some more enemies and face the boss.
+
+**Level 2:** Here, the first checkpoint we can find is after killing the two Gustav enemies (the worms) and passing through the Rotating Platforms. Then, the other checkpoint is after surviving to the corridor where a lot of turrets fires against the player and the corridor is filled of orange bullets.
+
+**Level 3:** The first checkpoint is after destroying the Docked Ship (when entering the dock area and the background changes) and the second one is before killing the Red Eye enemy, just before getting out from the building and facing the boss.
+
+**Level 4:** After the dead corridor where there are a lot of Rock Cannon enemies, is the first checkpoint. The second one is located before the facing the mini-boss that's before the boss, just after the part where a lot of Metal bees drop objects that if are destroyed, release power-ups.
+
+**Level 5:** In this stage there's only a checkpoint, just after facing the big ship
 
 ## Shooting
 
@@ -213,7 +221,7 @@ The player's ship has a default shoot; everytime that the player presses A, a la
 
 Also, the HOU brings more advantages. For example, it has a default shot by itself, a green laser that is controlled with the default ship's shoot, meaning that each time that the player fires, the HOU does it too.
 
-And finally, by upgrading the ship (see [here](#ship) the ship upgrade mechanics) **//Complete with the other shoot mechanics (lasers/missiles)**
+And finally, by upgrading the ship (see [here](#power-ups) the ship upgrade mechanics) the get more kind of shots.
  
 ## Power-Ups
 
@@ -235,6 +243,7 @@ The remaining powers distributed throughout all the game, are indispensable if p
 | H    | Adds the ship cluster missiles. In the 3rd LoU, adds one up and another one down the ship. In The 4th LoU, adds 3 per side |
 | L    | Adds the ship a laser shoot and, in the 4th LoU, adds to the whole a shoot that fires three laser circles |
 | G    |Adds the ship one bomb per side that fly above and below the ship describing a parabola in upwards and downwards direction (like throwing a bomb)|
+
 ## Hit points, Score, and Lives
 
 The player has three lives per credit that are shown in the upper-left corner of the screen. When the player loses all lives, he will have the chance of continuing the game in the last checkpoint. If he chooses this option, he will lose one credit (with no credits he won't be able to continue), all the points scored and will start again at the last checkpoint of the current level.
