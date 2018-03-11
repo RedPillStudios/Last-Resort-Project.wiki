@@ -40,6 +40,9 @@ Click [here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/G
 #  FX-List of effects
  NOTE: You have all links to specific sounds, but as they are wav format sounds, you can only listen to them if you download them. You also have a final link to the folder where there are all game sounds organized in sounds.
 
+## General sound folder 
+Click [here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/SFX%26AUDIOS/SFX) to check the entire Sound effects folder.
+
 ## Special Sounds
 -  [Refill coin sound](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/001.%20Coin%20inserted.wav)
 - Continue?
@@ -127,8 +130,6 @@ Click [here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/G
 - [Meteorite destruction](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_5/Meteor/destroy.wav)
 - [Canon wall fireball](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_5/fireball%20glass/fireball.wav)
 
-## General sound folder 
-Click[here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/SFX%26AUDIOS/SFX) to check the entire Sound effects folder.
 ***
 
 > Go [Up](#page-content) or Return [Home](https://github.com/RedPillStudios/Last-Resort-Project/wiki)
