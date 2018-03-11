@@ -56,4 +56,5 @@ Lucho Suaya
 
 6.[External links](https://github.com/RedPillStudios/Last-Resort-Project/wiki/External-links) 
 
+***
 > We don't own any of the information or images of this wiki. Gunbird and all of the content used for the wiki is property of Psyko. Every piece of content is used and can be used by anyone for non-commercial projects.
