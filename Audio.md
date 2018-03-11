@@ -1,8 +1,20 @@
 * Music: List of each music track with a screenshot of the area where it plays (use ogg format).
-#  FX: List of effects that the game use and the events that fire them (use wav format).
+# Page content
+* [FX: List of effects](#fx-list-of-effects)
+   * [Special Sounds](##special-sounds)
+   * [Special Sounds](##special-sounds)
+   * [Pick up sound](##pick-up-sound)
+   * [Explosions](##explosions)
+   * [Level 1](##level-1)
+   * [Level 2](##level-2)
+   * [Level 3](##level-3)
+   * [Level 4](##level-4)
+   * [Level 5](##level-5)
+
+#  FX-List of effects
  NOTE: You have all links to specific sounds, but as they are wav format sounds, you can only listen to them if you download them. You also have a final link to the folder where there are all game sounds organized in sounds.
 
-## Special Sounds:
+## Special Sounds
 -  [Refill coin sound](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/001.%20Coin%20inserted.wav)
 - Continue?
 ## Spaceship Shoots:
