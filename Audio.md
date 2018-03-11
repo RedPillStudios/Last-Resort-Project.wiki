@@ -16,18 +16,18 @@
 
 |Level| Music                   |image  | 
 |:----| :---------------------- |:-----:|
-| Title |  [Title music](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game-Music/Title.ogg)                       | ![]() |
-| Level 1    | [Jack to the metro](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game-Music/1rst%20STage/Last%20Resort%20-%20Jack%20to%20the%20Metro%20%5BSTAGE%201%5D%20(NEO%20GEO%20AES).ogg)                        | ![]() |
+| Title |  [Title music](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/Title.ogg)                       | ![]() |
+| Level 1    | [Jack to the metro](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/1rst%20STage/Last%20Resort%20-%20Vice%20%5BBOSS%201%5D%20(NEO%20GEO%20AES).ogg)                        | ![]() |
 | Level 1-Boss    | [Vice](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game-Music/1rst%20STage/Last%20Resort%20-%20Vice%20%5BBOSS%201%5D%20(NEO%20GEO%20AES).ogg)                        |![]()  |
-| Level 2 |[The Ruins of metro](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game-Music/2nd%20Stage/Last%20Resort%20-%20The%20Ruins%20of%20Metro%20%5BSTAGE%202%5D%20(NEO%20GEO%20AES).ogg)                         | ![]() |
-|Level 2-Boss|[Tyrannical](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game-Music/2nd%20Stage/Last%20Resort%20-Tyrannical%20%5BBOSS%202%5D%20(NEO%20GEO%20AES).ogg)                         | ![]() |
-|Level 3 |[Sonar](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game-Music/3rd%20Stage/Last%20Resort%20-%20Sonar%20%5BSTAGE%203%5D%20(NEO%20GEO%20AES).ogg)                         | ![]() |
-|Level 3-Boss|[Cold machine](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game-Music/3rd%20Stage/Last%20Resort%20-%20Cold%20Machine%20%5BBOSS%203%5D%20(NEO%20GEO%20AES).ogg)| ![]() |
-|Level 4|[The melting point](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game-Music/4thStage/Last%20Resort%20-%20The%20Melting%20Point%20%5BSTAGE%204%5D%20(NEO%20GEO%20AES).ogg)| ![]() |
-|Level 4-Boss|[Dusky](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game-Music/4thStage/Last%20Resort%20-%20Dusky%20%5BBOSS%204%5D%20(NEO%20GEO%20AES).ogg)                         | ![]() |
-|Level 5 |[Don't touch me baby](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game-Music/5thStage/Last%20Resort%20-%20Dont%20Touch%20Me%20Baby%20%5BSTAGE%205-1%5D%20(NEO%20GEO%20AES).ogg)| ![]() |
-|Level 5(part2)|[Fear](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game-Music/5thStage/Last%20Resort%20-%20Fear%20%5BSTAGE%205-2%5D%20(NEO%20GEO%20AES).ogg)                         | ![]() |
-|Level 5-Boss|[Leyend of the king](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game-Music/5thStage/Last%20Resort%20-%20Legend%20of%20King%20%5BBOSS%205%5D%20(NEO%20GEO%20AES).ogg)                        | ![]() |
+| Level 2 |[The Ruins of metro](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/2nd%20Stage/Last%20Resort%20-%20The%20Ruins%20of%20Metro%20%5BSTAGE%202%5D%20(NEO%20GEO%20AES).ogg)                         | ![]() |
+|Level 2-Boss|[Tyrannical](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/2nd%20Stage/Last%20Resort%20-Tyrannical%20%5BBOSS%202%5D%20(NEO%20GEO%20AES).ogg)                         | ![]() |
+|Level 3 |[Sonar](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/3rd%20Stage/Last%20Resort%20-%20Sonar%20%5BSTAGE%203%5D%20(NEO%20GEO%20AES).ogg)                         | ![]() |
+|Level 3-Boss|[Cold machine](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/3rd%20Stage/Last%20Resort%20-%20Cold%20Machine%20%5BBOSS%203%5D%20(NEO%20GEO%20AES).ogg)| ![]() |
+|Level 4|[The melting point](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/4thStage/Last%20Resort%20-%20The%20Melting%20Point%20%5BSTAGE%204%5D%20(NEO%20GEO%20AES).ogg)| ![]() |
+|Level 4-Boss|[Dusky](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/4thStage/Last%20Resort%20-%20Dusky%20%5BBOSS%204%5D%20(NEO%20GEO%20AES).ogg)                         | ![]() |
+|Level 5 |[Don't touch me baby](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/5thStage/Last%20Resort%20-%20Dont%20Touch%20Me%20Baby%20%5BSTAGE%205-1%5D%20(NEO%20GEO%20AES).ogg| ![]() |
+|Level 5(part2)|[Fear](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/5thStage/Last%20Resort%20-%20Fear%20%5BSTAGE%205-2%5D%20(NEO%20GEO%20AES).ogg)                         | ![]() |
+|Level 5-Boss|[https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/5thStage/Last%20Resort%20-%20Legend%20of%20King%20%5BBOSS%205%5D%20(NEO%20GEO%20AES).ogg)| ![]() |
 
 
 
