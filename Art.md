@@ -8,6 +8,9 @@
 
 * [How we did it?](#how-we-did-it)
 * [Sprites](#sprites)
+
+  *[Sequences](#sequences)
+
 * [Level Art](#level-art)
 
   * [Level 1](#level-1)
@@ -125,6 +128,8 @@ This is all Our process to get the sprites, wish this will help you.
 
 Our Spritesheets are separated by Stages, Common&Ship, Sequences and the UI(user interface).
 
+**Sequences**
+
 We divided the sections Sequences in the sptrites of the intro of NEO GEO, the Main title Screen of the game, the Tutorial that is spamed at the beggining and the intro that is showed at start the gameplay.
 
 [Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/Sequences/Intro_Neogeo) to see the Intro of NeoGeo sprites.
@@ -135,9 +140,13 @@ We divided the sections Sequences in the sptrites of the intro of NEO GEO, the M
   
 [Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/Sequences/Initial%20Cutscene) to see the Intro of the gameplay Sprites.
 
+**Common&ship**
+
 In the Common&ship we can find all the sprites from the ship and the HOB togheter in a 512x512, the enemies that appears in almost all stages,the explosion that appears everywhere and the powerUps.
 
 [Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/Common%26Ship) to see the Common&Ship sprites.
+
+**UI**
 
 In the UI we can find all the Sprites that shapes the interface of the game, the menu selection mode, the HUD from the main game, the game over sprites and the letters used for the highscore.
 
@@ -147,16 +156,19 @@ In the UI we can find all the Sprites that shapes the interface of the game, the
 
 [Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/UI) to see the HUD from the game and the letters.
 
+**Stages**
+
 The stages are divided by the stages and the backrounds. The backrounds are separated in diferent spritesheets becouse we have diferent levels of paralax and some has little animations so it's not possible to do a entire tilemap, but we have done one simulation how will be each lvl.
 
-STAGE 1
+  **Stage1**
+
 [Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/Stage1) to see Stage 1 Sprites.
 
 [Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/Stage1/BackGround) to see Stage 1 Backgrounds.
 
 [Click here](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/Sprite_Sheet/TileMap_PreviewBackgrounds/Stage1_Tilemap.png) to see Stage 1 Tilemap.
 
-STAGE 2
+  **Stage2**
 
 [Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/Stage2) to see Stage 2 sprites.
 
@@ -164,7 +176,7 @@ STAGE 2
 
 [Click Here](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/Sprite_Sheet/TileMap_PreviewBackgrounds/Stage2_tilemap.png) to see Stage 2 Tilemap.
 
-STAGE 3
+  **Stage3**
 
 [Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/Stage3) too see Stage 3 Sprites.
 
@@ -172,7 +184,7 @@ STAGE 3
 
 [Click Here](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/Sprite_Sheet/TileMap_PreviewBackgrounds/Stage3_Tilemap.png) to see Stage 3 Tilemap.
 
-STAGE 4
+  **Stage4**
 
 [Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/Stage4) too see Stage 4 Sprites.
 
@@ -180,7 +192,7 @@ STAGE 4
 
 [Click Here](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/Sprite_Sheet/TileMap_PreviewBackgrounds/Stage4_tilemap.png) to see Stage 4 Tilemap.
 
-STAGE 5
+  **Stage 5**
 
 [Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/Stage5) too see Stage 5 Sprites.
 
