@@ -72,6 +72,7 @@ And the other one is a cameo of the game in [SNK vs. Capcom: Card Fighters Clash
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Arte%20Conceptual/Cameos/cfc2.png)
 
 # How we did it? 
+
  After a lot of hours searching documentation in internet we found the better way to get all the sprites. 
  The program we have used [Winkawaks](http://www.winkawaks.org/downloads.htm), an emulator that let us separate the layer
  layout betwen all the sprites, was the better option, so let's begin!
@@ -174,9 +175,13 @@ This level has to centers of action. The first one is that we have to face a hug
 
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%205/Sin%20t%C3%ADtulo-7.png)
 
-The next image is a reconstruction of the whole ship made by us:
+The next image is a reconstruction of the whole ship with the destructible parts destroyed made by us:
 
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%205/Lvl_5_Ship.png)
+
+This one is an image of the ship with the entire ship with no destroyed parts, made by [Hardcore Gaming 101: Last Resort](https://hg101.kontek.net/lastresort/lastresort.htm) page:
+
+![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%205/bosses.png)
 
 As it can be seen, is a grey big ship and, as a cow, has brown spots all over its outside and small windows from which a yellow light comes out. The weapons of the ship are part of the own ship, with the same style. Then the player goes inside the ship to a room full of enemy machines on the walls and some enemy aliens that fire against the player. Inside the ship everything is electronic-like (full of wires, lights, industrial objects...).
 
