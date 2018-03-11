@@ -51,7 +51,7 @@ Also we can see in the next images the last similarity between both works in the
 
 # Technical Profile
 
-All the information below is subtracted from Neo Geo System Wikipedia's page, both in [English](https://en.wikipedia.org/wiki/Neo_Geo_(system)) and [Spanish](https://es.wikipedia.org/wiki/Neo-Geo), also from [Neo-Geo Development Wiki](https://wiki.neogeodev.org/index.php?title=Main_Page). We have used the technical profile for the Neo Geo system as is the supposed console that we are developing for and the first one for which the game was released. There's also a later release for [Neo Geo CD](https://en.wikipedia.org/wiki/Neo_Geo_CD) and also ports to different modern consoles. We'll see it later.
+We have used the technical profile for the Neo Geo system as is the supposed console that we are developing for and the first one for which the game was released. There's also a later release for [Neo Geo CD](https://en.wikipedia.org/wiki/Neo_Geo_CD) and also ports to different modern consoles. We'll see it later.
 
 **CPU:** Central Processor [Motorola 68000](https://en.wikipedia.org/wiki/Motorola_68000) running at 12MHz and Coprocessor [Zilog Z80](https://en.wikipedia.org/wiki/Zilog_Z80) at 4MHz.
 
