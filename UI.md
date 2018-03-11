@@ -34,13 +34,13 @@ After the tutorial, an introductory video will show up to make the player feel h
 
 ![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/6efb959fd3f1f2e9ea709ffd9ddf73fda58b8f83/Screenshots/Captura%20de%20pantalla%20(37).png)
 
-If the player's ship is destroyed but he has more lives to spend, the following screen emerge and he can keep playing from the last check-point in few seconds. This screen also appears when there's a change of stage after winning the previous one.
+If the player's ship is destroyed but he has more lives to spend, the following screen emerges and he can keep playing from the last checkpoint in few seconds. This screen also appears when there's a change of stage after winning the previous one.
 
 ![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/6efb959fd3f1f2e9ea709ffd9ddf73fda58b8f83/Screenshots/Captura%20de%20pantalla%20(46).png)
 
 ## Back to the Main Menu
 
-From the main gameplay screen, it appears the following screen if the ship of the user (or the ship of both users) is destroyed and he/she has no more lives. If the player has enough credits and press continue he/she will play again from the beginning of the stage. Else, he/she will move to the "Game Over" screen. The countdown is the seconds (9) available to put more coins -if there aren't enough- and to press the shoot button to continue.
+From the main gameplay screen, it appears the following screen if the ship of the user (or the ship of both users) is destroyed and no more lives remaining. If the player has enough credits and press continue it will play again from the beginning of the stage. Else, it will move to the "Game Over" screen. The countdown is the seconds (9) available to put more coins -if there aren't enough- and to press the shoot button to continue.
 
 ![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/6efb959fd3f1f2e9ea709ffd9ddf73fda58b8f83/Screenshots/Captura%20de%20pantalla%20(47).png)
 
