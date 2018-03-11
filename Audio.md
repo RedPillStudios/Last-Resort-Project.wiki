@@ -115,11 +115,11 @@ Click [here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/S
 - [Suicide Mine explosion](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_3/3lvl/jumper%20enemy%20zone%20with%20out%20water/His%20oen%20explosion.wav)
 - [RedEye spawn, jump and disapear](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_3/3lvl/Laser%20shoot's%20mini%20boss/APARECER%2C%20DESAPARECER%20Y%20SALTAR.wav)
 - [RedEye open + laser shoot](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_3/3lvl/Laser%20shoot's%20mini%20boss/ABRIRSE%2BLASER.wav)
-- [Final Boss spawn](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_3/3lvl/FINAL%20BOSS/First%20phase/contact%20with%20the%20ground%20when%20he%20fall.wav)(phase 1)
-- Final boss Atack 1(Phase 1): UNKNOWN
-- Final boss Atack 2(Phase 1): UNKNOWN
-- [Final Boss Blue lasser atack 1](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_3/3lvl/FINAL%20BOSS/Second%20phate/BLUE%20ATACK%20FLYING%20SOUND.wav)(phase 2)
--  [Final Boss flying](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_3/3lvl/FINAL%20BOSS/Second%20phate/when%20the%20boss%20moves%20himself%20from%20right%20to%20left%20and%20reverse%20flying.wav)(phase 2)
+- [Final Boss spawn](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_3/3lvl/FINAL%20BOSS/First%20phase/contact%20with%20the%20ground%20when%20he%20fall.wav) (phase 1)
+- Final boss Atack 1 (phase 1): UNKNOWN
+- Final boss Atack 2 (phase 1): UNKNOWN
+- [Final Boss Blue lasser atack 1](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_3/3lvl/FINAL%20BOSS/Second%20phate/BLUE%20ATACK%20FLYING%20SOUND.wav) (phase 2)
+-  [Final Boss flying](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_3/3lvl/FINAL%20BOSS/Second%20phate/when%20the%20boss%20moves%20himself%20from%20right%20to%20left%20and%20reverse%20flying.wav) (phase 2)
 
 ## Level 4:
 
@@ -130,8 +130,8 @@ Click [here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/S
 - [StickBlocker](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_4/pincho%20saliendo/pincho%20saliendo.wav)
 - [Mini Boss atack 1](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_4/torreta%20esfera%20de%20cristal/disparo%20torreta%20esfera%20de%20cristal%20central.wav)
 - [Mini Boss atack 2](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_4/torreta%20esfera%20de%20cristal/disparo%20torreta%20esfera%20de%20cristal.wav)
-- [Final Boss atack 1](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_4/Boss/3_shoots.wav)(three succesive shoots)
-- [Final Boss atack 2](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_4/Boss/blue%20spheres.wav)(blue spheres)
+- [Final Boss atack 1](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_4/Boss/3_shoots.wav) (three succesive shoots)
+- [Final Boss atack 2](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_4/Boss/blue%20spheres.wav) (blue spheres)
 - [Final Boss opening](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_4/Boss/opening%20large.wav)
 - [Final Boss opening & closing](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_4/Boss/opening_and_closing.wav)
 
