@@ -44,9 +44,9 @@
 - [Tank shoot](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_1/105.%20Tank%20-%20Shot.wav)(Second mini boss)
 - [Final boss spawn](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_1/106.%20Boss1%20-%20Growing.wav)
 - [Final boss atack sound 1](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_1/107.%20Boss1%20-%20Attack%201.wav)(fireball)
-- Final boss enemy spawn (Hunters boss):
-- Final boss atack sounds 3(blue fireballs):
-- Final Boss atack sounds 4 (mini laser):
+- [Final boss enemy spawn]() (Hunters boss):
+- [Final boss atack sounds 3]()(blue fireballs):
+- [Final Boss atack sounds 4]() (mini laser):
 ## Level 2:
 - [Enemy Ship human](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_2/201.%20Kamikaze%20(spawn).wav) (spawn)
 - [Enemy Ship human](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_2/202.%20Kamikaze%20(combustion).wav)(combustion)
