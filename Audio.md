@@ -83,10 +83,10 @@ Click [here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/S
 - [Tank Shoot](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_1/105.%20Tank%20-%20Shot.wav) (second mini boss)
 - [Final Boss Spawn](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_1/106.%20Boss1%20-%20Growing.wav)
 - [Final Boss Atack sound 1](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_1/107.%20Boss1%20-%20Attack%201.wav) (fireball)
-- [Final Boss Enemy Spawn]() (hunters boss):
-- [Final Boss Attack 3]() (blue fireballs):
-- [Final Boss Attack 4]() (mini laser):
-
+- [Final Boss Enemy Spawn](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_1/108.%20Boss1%20-%20Attack%202.wav) (hunters boss):
+- [Final Boss Attack 2](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_1/109.%20Boss%201%20-%20Attack%203%20(charge).wav) (blue fireballs):
+- [Final Boss Attack 3](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_1/109.%20Boss%201%20-%20Attack%203%20(charge).wav) (mini laser):
+- [Final Boss attack 4](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_1/111.%20Boss%201%20-%20Attack%203%20(explosion).wav)
 ## Stage 2:
 
 - [Enemy Ship Human](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/LVL_2/201.%20Kamikaze%20(spawn).wav) (spawn)
