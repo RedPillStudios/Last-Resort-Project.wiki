@@ -25,7 +25,7 @@
 
 The history of “LAST RESORT” take us to a faraway future in which the humanity has done incredible technological advances allowing them to start the colonization of the space. After the construction of an important highly armed space station near the Earth, the electronic system suffers a computer attack that exposes all the system to a virus which makes the defense and attack system go crazy and try to destroy the Earth. The occupants of this station are on the virus side and they attempt to invade the Blue Planet.
 
-The last hope of the humanity resides in two combat spaceships. They will try to destroy the powerful and well-defended central computer. In order to get it, the airmen piloting those ships will have to fight the strong army of invaders that seek to destroy the human being.
+The last hope of the humanity resides in two combat spaceships TZ-024 and YS-024. They will try to destroy the powerful and well-defended central computer. In order to get it, the airmen piloting those ships will have to fight the strong army of invaders that seek to destroy the human being.
 
 ![](http://www.neogeofun.com/thumbs/lresort.png)
 
@@ -147,7 +147,7 @@ The game has five levels in total. You can find an analysis of each one above.
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/Boss_Enemy.gif)               | Unknown-`(hunters boss)`  |10         |   300       | Similar physically to suicides, the hunter bosses use the same mechanics as the hunters, with the only difference, that these ones, only summon when the player is fighting with the final boss|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/stalkerMine.gif)        | Unknown-`(StalkerMine)`|2         |  200        |This mine harras the player and when it is next to this one explodes      |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/bosslvl3.png)| Unknown-`(Boss) `         |60          | 5000       |The boss has the same mechanics of exposing and protecting his weak point compared with the RedEye mini-boss. The boss has to main weak cores in his lateral parts, next to this point there are small capsules which if the players destroy it will grant points. The enemy boss will shoot an energy wave that is unstoppable not even the HOU can block it|
-|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/three%20cannons.png)              | Unknown-`(mini-boss)`|-          |  -          |This robotic gun will be located almost at the end of the level and in the top and lower part of the screen, it will start to shoot laser beams|
+|![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/three%20cannons.png)              | Unknown-`(mini-boss)`|?          |  ?          |This robotic gun will be located almost at the end of the level and in the top and lower part of the screen, it will start to shoot laser beams|
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/main%20core.png)| Unknown-`(Boss capsules)`|30          | 2500          |   Boss Weak Point        |
 |![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/master/Sprites/Gifs/secundary%20core.png)| Unknown-`(Boss capsules 2)` |1        |  200          |     Boss Weak Point          |
 
