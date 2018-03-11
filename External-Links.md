@@ -18,6 +18,7 @@ This page is to gather, ordered by sections, the external links to pages that we
 * [Scanline](https://en.wikipedia.org/wiki/Scan_line) (concept) Wikipedia page.
 * [NTSC](https://es.wikipedia.org/wiki/NTSC) and [PAL](https://es.wikipedia.org/wiki/PAL) Wikipedia pages.
 * [Neo-Geo Development Wiki](https://wiki.neogeodev.org/index.php?title=Main_Page) page:
+
   * [Framerate](https://wiki.neogeodev.org/index.php?title=Framerate)
   * [Frame Size](https://wiki.neogeodev.org/index.php?title=Frame_size)
   * [Display Timing](https://wiki.neogeodev.org/index.php?title=Display_timing)
@@ -25,6 +26,7 @@ This page is to gather, ordered by sections, the external links to pages that we
   * [Sprites](https://wiki.neogeodev.org/index.php?title=Sprites)
   * [Sprites Per Line Limit](https://wiki.neogeodev.org/index.php?title=Sprites_per_line_limit)
   * [Sprites Graphic Format](https://wiki.neogeodev.org/index.php?title=Sprite_graphics_format)
+
 * [System 16 Arcade Museum](http://www.system16.com/hardware.php?id=869) page.
 * [Neo-Geo Hardware Specification](https://archive.org/stream/NeoGeoHardwareSpecification/NeoGeoProgrammersGuide#page/n1/mode/2up)
 * [SNK Wikipedia page](https://es.wikipedia.org/wiki/SNK).
