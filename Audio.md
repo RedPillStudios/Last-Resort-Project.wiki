@@ -5,11 +5,11 @@
    * [Special Sounds](##special-sounds)
    * [Pick up sound](##pick-up-sound)
    * [Explosions](##explosions)
-   * [Level 1](##level-1)
-   * [Level 2](##level-2)
-   * [Level 3](##level-3)
-   * [Level 4](##level-4)
-   * [Level 5](##level-5)
+   * [Level 1](#level-1)
+   * [Level 2](#level-2)
+   * [Level 3](#level-3)
+   * [Level 4](#level-4)
+   * [Level 5](#level-5)
 
 #  FX-List of effects
  NOTE: You have all links to specific sounds, but as they are wav format sounds, you can only listen to them if you download them. You also have a final link to the folder where there are all game sounds organized in sounds.
