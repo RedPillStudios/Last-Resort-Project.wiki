@@ -222,11 +222,11 @@ There are checkpoints in each level so when the player loses a life it has to st
 
 ## Shooting
 
-The player's ship has a default shoot; everytime that the player presses A, a laser bullet will be shot. Also, when the player gets the HOU, he can keep pressing the A button to shoot off the HOU in the direction that the own robot drone is aiming. The strength with which is fired it can be controlled by a bar in the lower left corner of the screen. The more time pressing and holding the A button,, therefore, the more the bar grows and the stronger the shot. This is a very powerful attack, can kill almost all the enemies with a single hit if the player throws the HOU with the maximum strength as possible.
+The player's ship has a default shoot; everytime that the player presses A, a laser bullet will be shot. Also, when the player gets the HOU, he can hold the A button and release it to shoot off the HOU in the direction that the own robot drone is aiming. The strength with which is fired it can be controlled by a bar in the lower left corner of the screen. The more time pressing and holding the A button, the more the bar grows and the stronger the shot. This is a very powerful attack, can kill almost all the enemies with a single hit if the player throws the HOU with the maximum strength as possible.
 
-Also, the HOU brings more advantages. For example, it has a default shot by itself, a green laser that is controlled with the default ship's shoot, meaning that each time that the player fires, the HOU does it too.
+Also, the HOU has a default shot by itself, a green laser that is controlled with the default ship's shoot, meaning that each time that the player fires, the HOU does it too.
 
-And finally, by upgrading the ship (see [here](#power-ups) the ship upgrade mechanics) the get more kind of shots.
+And finally, by upgrading the ship (see [here](#power-ups) the ship upgrade mechanics) the player cant get more kind of shots, described below.
  
 ## Power-Ups
 
@@ -236,31 +236,31 @@ The ship can be upgraded along the match, by picking up the different powers in 
  |:-----:|:----------|
  |1      | The ship without orb (default) |
  |2      | The orb and its green bullets |
- |3      | The orb with lasers/missiles (depending on the power) |
- |4      | The orb with max. level of lasers/missiles |
+ |3      | The orb with lasers or missiles (depending on the power) |
+ |4      | The orb with max. level of lasers or missiles |
 
-If the player picks the blue color pick-up, when he throws the HOU, this one will bound on the walls. Instead, picking the red color will make that the HOU rolls along the walls. Also, picking the S boost will speed up the ship's speed and maneuverability, unlike the Inverse S pick-up, that will slow it down.
+If the player picks the blue color pick-up, when he throws the HOU, this one will bound on the walls. Instead, picking the red color will make the HOU roll along the walls. Also, picking the S boost will speed up the ship's speed and maneuverability, unlike the Inverse S pick-up, that will slow it down.
 
-The remaining powers distributed throughout all the game, are indispensable if players want to pass through the game. The next tables show and describe the different powers, once the ship is in the second level of upgrade.
+The remaining powers distributed throughout all the game, are indispensable if players want to pass through the game. The next tables show and describe the different powers once the ship is in the second level of upgrade.
 
 |Power |Description|
 |:----:|:---------|
-| H    | Adds the ship cluster missiles. In the 3rd LoU, adds one up and another one down the ship. In The 4th LoU, adds 3 per side |
+| H    | Adds the ship cluster missiles. In the 3rd LoU, adds one on top of the ship and another one underneath. In The 4th LoU, adds 3 per side |
 | L    | Adds the ship a laser shoot and, in the 4th LoU, adds to the whole a shoot that fires three laser circles |
 | G    |Adds the ship one bomb per side that fly above and below the ship describing a parabola in upwards and downwards direction (like throwing a bomb)|
 
 ## Hit points, Score, and Lives
 
-The player has three lives per credit that are shown in the upper-left corner of the screen. When the player loses all lives, he will have the chance of continuing the game in the last checkpoint. If he chooses this option, he will lose one credit (with no credits he won't be able to continue), all the points scored and will start again at the last checkpoint of the current level.
+The player has three lives per credit that are shown in the upper-left corner of the screen. When the player loses all lives, he will have the chance of continuing the game in the last checkpoint. If he chooses this option in less than 9 seconds, he will lose one credit (with no credits he won't be able to continue), all the points scored and will start again at the last checkpoint of the current level. Else, he will go back to the Main Menu.
 
 If the player receives one hit by a shoot of an enemy or crashes with a wall or any object in the game (enemies too),
-it will lose a life and will reappear in the last checkpoint with the same points than before losing the life. On the other hand, some enemies will need more than one hit to get killed, especially the bosses.
+he will lose a life and will reappear in the last checkpoint with the same points than before losing the life.
 
-Killing an enemy will grant points to the player. Depending on the enemy, the number of points will vary between 
-100-?(5000) and at the end of every level the player will see the total score achieved. He can also see it at the right left corner of the screen along with the lives remaining. Some enemies are killed by one hit, but some others will need more than one, especially the bosses. 
+Killing an enemy will grant points to the player and depending on the enemy, the number of points will vary. At the end of every level the player will see that, because of surpassig it, he has a 10 000 points bonus. He can see the total score that he has at the upper left corner of the screen along with the lives remaining and, in the center of the screen, he will see the highest score in the machine. Some enemies are killed by one hit, but some others will need more than one, especially the bosses.
 
 At the end of the whole match, the total score made can be seen in a ranking among with other player's scores. The more points the players have, the higher position will have.
-    
+
+In the [tables](#analysis-of-each-level) above it can be seen the number of hits needed to kill each enemy and the points given for killing it.
 
 # Controls
 
@@ -270,7 +270,7 @@ The game has 4 control inputs, those are:
 * Joystick 
 * Buttons A and B.
 
-The start button is a generic button with which, for example, he can jump from a screen to another, begin the game at the start when coins are inserted, be able to make another player join...
+The start button is a generic button with which, for example, begin the game at the start when coins are inserted, be able to make another player join...
 
 The joystick is to control the movement of the ship and the HOU.
 
